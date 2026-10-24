@@ -17,6 +17,7 @@ export const GAMES: GameDef[] = [
   { id: 'dollhouse', title: 'Trang trí nhà', blurb: 'Xếp đồ đạc, tô màu tường và sàn cho ngôi nhà của bé', route: '/dollhouse', emoji: '🏠', tint: 'var(--lilac)' },
   { id: 'coloring', title: 'Tô màu', blurb: 'Chọn màu và tô những bức tranh xinh xắn', route: '/creative/coloring', emoji: '🎨', tint: 'var(--sky)' },
   { id: 'nails', title: 'Tiệm Nail', blurb: 'Sơn móng tay, dán hình thật xinh', route: '/creative/nails', emoji: '💅', tint: 'var(--pink)' },
+  { id: 'bunny-race', title: 'Thỏ con vượt chướng ngại vật', blurb: 'Thỏ chạy thi, bé trả lời câu hỏi để nhảy qua chướng ngại vật', route: '/games/bunny-race', emoji: '🐰', tint: 'var(--sun)' },
   { id: 'statue', title: 'Tô tượng', blurb: 'Pha màu, chấm cọ và tô tượng thạch cao 3D', route: '/creative/statue', emoji: '🗿', tint: 'var(--mint)' },
 ];
 
