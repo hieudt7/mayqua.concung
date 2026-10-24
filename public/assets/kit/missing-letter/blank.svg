@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="505.4 797.3 60.7 18.9" width="60.7" height="18.9"><defs><style>.cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-22, .cls-23, .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40, .cls-41, .cls-42, .cls-43, .cls-44, .cls-45, .cls-46, .cls-47, .cls-48, .cls-49, .cls-50, .cls-51, .cls-52, .cls-53, .cls-54, .cls-55, .cls-56, .cls-57, .cls-58, .cls-59, .cls-60, .cls-61, .cls-62, .cls-63, .cls-64, .cls-65, .cls-66, .cls-67, .cls-68, .cls-69, .cls-70, .cls-71, .cls-72, .cls-73, .cls-74, .cls-75, .cls-76, .cls-77, .cls-78, .cls-79, .cls-80, .cls-81, .cls-82, .cls-83, .cls-84, .cls-85, .cls-86, .cls-87, .cls-88, .cls-89, .cls-90, .cls-91, .cls-92, .cls-93, .cls-94, .cls-95, .cls-96, .cls-97, .cls-98, .cls-99, .cls-100, .cls-101, .cls-102, .cls-103, .cls-104, .cls-105, .cls-106, .cls-107, .cls-108, .cls-109{
+        fill: none;
+      }.cls-1, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-10, .cls-11, .cls-12, .cls-13, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-21, .cls-22, .cls-23, .cls-26, .cls-27, .cls-29, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40, .cls-41, .cls-42, .cls-44, .cls-45, .cls-46, .cls-47, .cls-48, .cls-49, .cls-50, .cls-52, .cls-53, .cls-54, .cls-55, .cls-57, .cls-58, .cls-110, .cls-59, .cls-60, .cls-62, .cls-111, .cls-64, .cls-67, .cls-68, .cls-69, .cls-112, .cls-70, .cls-71, .cls-72, .cls-74, .cls-75, .cls-76, .cls-79, .cls-113, .cls-80, .cls-82, .cls-83, .cls-84, .cls-114, .cls-86, .cls-87, .cls-88, .cls-115, .cls-93, .cls-94, .cls-116, .cls-95, .cls-96, .cls-97, .cls-100, .cls-102, .cls-103, .cls-105, .cls-106, .cls-117, .cls-107, .cls-108, .cls-118, .cls-109{
+        stroke-linecap: round;
+      }.cls-1, .cls-119, .cls-4, .cls-5, .cls-8, .cls-10, .cls-11, .cls-12, .cls-13, .cls-15, .cls-16, .cls-17, .cls-21, .cls-23, .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-30, .cls-31, .cls-33, .cls-120, .cls-34, .cls-35, .cls-121, .cls-36, .cls-37, .cls-38, .cls-39, .cls-41, .cls-42, .cls-43, .cls-44, .cls-45, .cls-46, .cls-47, .cls-51, .cls-52, .cls-53, .cls-54, .cls-55, .cls-122, .cls-57, .cls-58, .cls-110, .cls-60, .cls-63, .cls-111, .cls-64, .cls-66, .cls-67, .cls-68, .cls-69, .cls-112, .cls-70, .cls-71, .cls-72, .cls-73, .cls-123, .cls-77, .cls-78, .cls-79, .cls-113, .cls-124, .cls-125, .cls-81, .cls-82, .cls-83, .cls-84, .cls-114, .cls-85, .cls-126, .cls-88, .cls-89, .cls-90, .cls-91, .cls-92, .cls-93, .cls-94, .cls-116, .cls-95, .cls-97, .cls-98, .cls-100, .cls-101, .cls-102, .cls-103, .cls-104, .cls-106, .cls-117, .cls-107, .cls-108, .cls-118, .cls-109{
+        stroke-linejoin: round;
+      }.cls-8, .cls-67, .cls-95, .cls-103{
+        stroke-width: 2.85px;
+      }.cls-13, .cls-23, .cls-28, .cls-36, .cls-45, .cls-53, .cls-111, .cls-71, .cls-78, .cls-90, .cls-92, .cls-108{
+        stroke-width: 1.71px;
+      }.cls-23, .cls-26{
+        stroke: #e5e7b8;
+      }.cls-53, .cls-54, .cls-85, .cls-88, .cls-92{
+        stroke: #879214;
+      }.cls-202{
+        fill: #d1d87b;
+      }.cls-94, .cls-95{
+        stroke: #ffffeb;
+      }</style></defs><g>
+      <path class="cls-202" d="M557.25,797.79c-33.23-1.28-43.66.15-44.74.32,0,0-7.93,1.64-7.08,9.88.86,8.38,9.89,8.16,9.89,8.16h-.07c.06,0,3.46-.45,12.53-.59l18.27.14c3.2.08,6.69.19,10.5.34.12,0,.24,0,.36,0,4.88,0,8.93-3.86,9.12-8.78.2-5.04-3.73-9.28-8.77-9.48Z"></path>
+      <path class="cls-92" d="M546.05,815.7c3.2.08,6.69.19,10.5.34.12,0,.24,0,.36,0,4.88,0,8.93-3.86,9.12-8.78.2-5.04-3.73-9.28-8.77-9.48-33.23-1.28-43.66.15-44.74.32,0,0-7.93,1.64-7.08,9.88.86,8.38,9.89,8.16,9.89,8.16h-.07c.06,0,3.46-.45,12.53-.59l18.27.14Z"></path>
+      <path class="cls-23" d="M508.39,807.88s-.82-2.84,1.83-5.26c1.88-1.72,4.47-1.81,8.97-2.15,4.94-.38,18.91-.27,24.28-.27"></path>
+      <path class="cls-95" d="M509.89,802.99s.97-1.29,3.17-1.72"></path>
+      <path class="cls-23" d="M555.93,800.9s6.23-.11,6.45,5.48"></path>
+    </g></svg>

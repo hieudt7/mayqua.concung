@@ -1,0 +1,1932 @@
+{
+ "_note": "Câu hỏi đơn giản về thế giới quanh bé (Trái Đất, thời tiết, biển và nước, động vật, cây cối, đồ vật) mà sách 'Con người' không có. Mục có answer: kiến thức lấy từ các trang trong sourceChecked (đã đọc nội dung), lời đáp do TECHVIFY (cùng tác nhân AI) viết lại cho bé 3-5 tuổi, CHƯA DUYỆT. Mục không có answer (status 'chưa có đáp án'): chưa tìm được nguồn đọc được, không tự viết. Mục có note: điểm người duyệt phải xem, gồm các cách hỏi (variants) mà nguồn chưa trả lời. Giấy phép: Wikipedia là CC BY-SA, cần ghi nguồn. NASA cho biết nội dung chung nói chung không thuộc bản quyền ở Mỹ, dùng cho giáo dục/thông tin nếu ghi nguồn NASA, nhưng cấm dùng nội dung để huấn luyện AI và cấm gán đầu ra AI cho NASA. Các trang NOAA, NWS và NASA Space Place đã đọc không hiển thị điều khoản sử dụng; cần pháp chế xác nhận trước khi phát hành.",
+ "searchEvidence": [
+  "Khảo sát trong một bài tư vấn phụ huynh xếp 'bầu trời màu xanh' vào top các câu trẻ hay hỏi (xếp thứ bảy); chưa tìm thấy danh sách có xếp hạng đáng tin cho các câu còn lại.",
+  "Các câu 'Trái Đất tròn', 'biển xanh', 'biển mặn', 'bầu trời xanh' có nhiều bài giải thích trên mạng. Câu 'trời mưa' không tìm được nội dung trong lần tìm này."
+ ],
+ "entries": [
+  {
+   "id": "trai-dat-hinh-tron",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao Trái Đất hình tròn?",
+   "variants": [
+    "Sao Trái Đất tròn như quả bóng?",
+    "Trái Đất có phải hình cầu không?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Trái Đất tròn như một quả bóng thật là to. Người ta biết điều này từ rất lâu rồi, và ảnh chụp từ trên cao cũng cho thấy Trái Đất tròn đó!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth-grades-k-4"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Trang nguồn chỉ khẳng định hình dạng và cách người ta biết; phần 'vì sao tròn' (lực hấp dẫn) chưa có trong nội dung đã đọc, nên lời đáp chưa giải thích lý do. Cần nguồn bổ sung nếu muốn trả lời đủ câu 'tại sao'."
+  },
+  {
+   "id": "trai-dat-quay",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao Trái Đất quay?",
+   "variants": [
+    "Sao mình không thấy Trái Đất quay?",
+    "Trái Đất quay để làm gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Lúc mới ra đời, Trái Đất được tạo từ một đám bụi khổng lồ đang xoay. Người ta nghĩ vì vậy mà Trái Đất cứ xoay, một vòng hết một ngày!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Earth%27s_rotation",
+    "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth-grades-k-4"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Wikipedia: vòng quay ban đầu là phần còn lại từ đám bụi hình thành Hệ Mặt Trời; giả thuyết va chạm Theia có thể đã 'đặt lại' tốc độ quay, nên nguồn nói có điều kiện (chưa chắc chắn); lời đáp đã đơn giản hóa. NASA K-4: một vòng quay mỗi 24 giờ. Chưa trả lời được 'sao mình không thấy Trái Đất quay' (variant) vì nguồn không nói. Credit gồm cả Wikipedia (CC BY-SA)."
+  },
+  {
+   "id": "ngay-dem",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao có ngày và đêm?",
+   "variants": [
+    "Sao ban đêm trời tối?",
+    "Sao mặt trời đi đâu vào ban đêm?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Trái Đất cứ xoay như con quay, một vòng hết một ngày. Nơi nào quay về phía mặt trời thì là ban ngày, nơi nào quay ra xa thì là ban đêm!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth-grades-k-4"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn không nói trực tiếp 'mặt trời đi đâu' ban đêm; lời đáp chỉ nêu mặt trời vẫn ở đó, nơi bé ở quay ra xa."
+  },
+  {
+   "id": "khong-roi-khoi-trai-dat",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao chúng ta không rơi khỏi Trái Đất?",
+   "variants": [
+    "Sao Trái Đất tròn mà mình không bị ngã?",
+    "Sao người ở bên kia Trái Đất không rơi xuống?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Trái Đất có một sức kéo vô hình, kéo mọi thứ về phía giữa của nó. Nhờ vậy bé đứng được trên mặt đất, và quả bóng thả ra sẽ rơi xuống!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://spaceplace.nasa.gov/what-is-gravity/en/"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn nói trọng lực kéo vật về phía tâm của vật thể, nhưng KHÔNG nhắc đến người ở phía bên kia Trái Đất (variant 2). Lời đáp chưa giải quyết trực tiếp ý đó; cần nguồn bổ sung nếu muốn."
+  },
+  {
+   "id": "mat-troi-moc-lan",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao mặt trời mọc và lặn?",
+   "variants": [
+    "Sao buổi sáng có mặt trời?",
+    "Mặt trời đi đâu lúc chiều tối?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Trái Đất cứ xoay mãi. Khi nơi bé ở xoay tới đối diện mặt trời thì bé thấy mặt trời mọc, xoay ra xa thì mặt trời lặn. Mặt trời đâu có chạy đi đâu!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Sunrise",
+    "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth-grades-k-4"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Wikipedia nói rõ mặt trời mọc là do Trái Đất xoay (bài nói Trái Đất quay còn Mặt Trời 'giữ nguyên' vị trí); trang không giải thích rõ hoàng hôn/lặn, phần 'lặn' là suy ra từ cùng cơ chế. NASA K-4 chỉ nói nơi hướng về mặt trời là ban ngày. Lời đáp không nói 'mặt trời đứng yên' tuyệt đối để tránh sai."
+  },
+  {
+   "id": "mat-troi-nong",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao mặt trời nóng?",
+   "variants": [
+    "Mặt trời làm bằng gì?",
+    "Sao mặt trời sáng và nóng thế?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Mặt trời là một quả cầu khí thật là to. Ở giữa nó, những hạt nhỏ xíu va vào nhau rất mạnh và tạo ra nhiều nhiệt và ánh sáng. Bé đừng nhìn thẳng vào mặt trời nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://spaceplace.nasa.gov/sun-heat/en/"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: Mặt trời là quả cầu hydro/khí; sức hút lớn tạo áp suất cao, hydro hợp nhất thành heli, giải phóng năng lượng. Đã bỏ thuật ngữ 'hợp hạch/hydro'. Chưa thêm dặn 'không nhìn thẳng vào mặt trời' vì nguồn không nói; người duyệt cân nhắc. | Lời dặn 'đừng nhìn thẳng vào mặt trời' do TECHVIFY thêm vì an toàn, không lấy từ nguồn."
+  },
+  {
+   "id": "mat-trang-di-theo",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao mặt trăng đi theo mình?",
+   "variants": [
+    "Sao con đi mà mặt trăng cũng đi?",
+    "Mặt trăng có đi theo xe không?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Mặt trăng ở rất xa bé. Cây và nhà ở gần thì lướt qua nhanh, còn mặt trăng gần như không đổi chỗ, nên bé thấy như mặt trăng đi theo mình. Mặt trăng không đi theo đâu!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://coolcosmos.ipac.caltech.edu/ask/177-Why-does-the-Moon-follow-me-when-I-move"
+   ],
+   "credit": "Caltech IPAC (Cool Cosmos)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn là Cool Cosmos của NASA IPAC/Caltech (liên kết NASA, không phải trang nasa.gov); cần người duyệt xác nhận credit. Câu 'mặt trăng không đi theo' là suy ra từ nội dung nguồn (chỉ 'có vẻ như đi theo'). | Nguồn là Caltech IPAC (liên kết với NASA) chứ không phải nasa.gov."
+  },
+  {
+   "id": "mat-trang-khuyet",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao mặt trăng lúc tròn lúc khuyết?",
+   "variants": [
+    "Sao có hôm trăng tròn hôm trăng cong?",
+    "Mặt trăng có bị ai cắn không?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Mặt trăng không tự phát sáng. Mặt trời chiếu sáng một nửa mặt trăng, và mặt trăng đi vòng quanh Trái Đất, nên bé thấy phần sáng lúc nhiều lúc ít. Mặt trăng vẫn tròn đó!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://spaceplace.nasa.gov/moon-phases/en/"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "sao-lap-lanh",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao các ngôi sao lấp lánh?",
+   "variants": [
+    "Sao ngôi sao trên trời nhấp nháy?",
+    "Ngôi sao là gì vậy?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Ngôi sao thật ra sáng đều đó bé. Nhưng không khí quanh Trái Đất luôn lay động, làm ánh sáng sao lắc lư một chút, nên bé thấy sao lấp lánh!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question26.html"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn nói hầu hết sao sáng ổn định; sao gần đường chân trời lấp lánh nhiều hơn (không đưa vào). Variant 'Ngôi sao là gì' chưa được nguồn này trả lời."
+  },
+  {
+   "id": "sao-bang",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao có sao băng?",
+   "variants": [
+    "Sao băng là gì?",
+    "Sao có ngôi sao rơi xuống?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Sao băng không phải ngôi sao đâu. Đó là hòn đá nhỏ từ ngoài vũ trụ bay vào gần Trái Đất, làm không khí quanh nó nóng lên và sáng thành một vệt dài!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://spaceplace.nasa.gov/meteor-shower/en/"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: vệt sáng là không khí nóng phát sáng quanh hòn đá, không phải bản thân hòn đá. Bỏ phần mưa sao băng/sao chổi cho bé nhỏ."
+  },
+  {
+   "id": "bon-mua",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao có bốn mùa?",
+   "variants": [
+    "Sao mùa hè nóng mùa đông lạnh?",
+    "Sao có mùa xuân mùa thu?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Trái Đất hơi nghiêng một bên khi đi vòng quanh mặt trời. Nửa nào nghiêng về phía mặt trời thì nóng, đó là mùa hè. Nửa nghiêng ra xa thì lạnh, đó là mùa đông!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://spaceplace.nasa.gov/seasons/en/"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn nhấn mạnh mùa không phải do Trái Đất gần hay xa mặt trời."
+  },
+  {
+   "id": "bau-troi-xanh",
+   "topic": "Bầu trời và thời tiết",
+   "question": "Tại sao bầu trời màu xanh?",
+   "variants": [
+    "Sao trời xanh mà không phải màu đỏ?",
+    "Bầu trời màu gì và vì sao?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Ánh sáng mặt trời có đủ các màu. Khi đi vào không khí, màu xanh bị tỏa ra khắp bầu trời nhiều nhất, nên bé nhìn lên là thấy trời màu xanh!",
+   "candidateSources": [],
+   "note": "Gần đường chân trời bầu trời nhạt hơn; không đưa vào lời đáp cho bé nhỏ.",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://spaceplace.nasa.gov/blue-sky/en/"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "may",
+   "topic": "Bầu trời và thời tiết",
+   "question": "Tại sao có mây?",
+   "variants": [
+    "Mây làm bằng gì?",
+    "Sao mây trắng bay trên trời?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Nước bay lên cao, gặp không khí mát thì gom lại thành những giọt nhỏ xíu hoặc hạt đá bé xíu. Rất nhiều giọt như thế bay lơ lửng, đó là mây của bé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.nasa.gov/learning-resources/for-kids-and-students/what-are-clouds-grades-k-4"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn không giải thích vì sao mây màu trắng; variant 'mây trắng' chưa được trả lời đầy đủ."
+  },
+  {
+   "id": "mua",
+   "topic": "Bầu trời và thời tiết",
+   "question": "Tại sao trời mưa?",
+   "variants": [
+    "Nước mưa từ đâu ra?",
+    "Sao mây lại rơi nước xuống?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Trong mây có rất nhiều giọt nước bé xíu. Chúng nhập lại với nhau, to dần lên, đến khi nặng quá không bay lơ lửng nổi thì rơi xuống thành mưa.",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-makes-it-rain"
+   ],
+   "credit": "NOAA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Đã lược bỏ 'gió bay lên giữ giọt nước' và các loại mưa đá/tuyết cho bé nhỏ."
+  },
+  {
+   "id": "cau-vong",
+   "topic": "Bầu trời và thời tiết",
+   "question": "Tại sao có cầu vồng?",
+   "variants": [
+    "Sao cầu vồng có nhiều màu?",
+    "Sao sau mưa mới có cầu vồng?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Ánh sáng mặt trời có nhiều màu. Khi chiếu vào những giọt nước nhỏ trong không khí, ánh sáng bị bẻ lại và tách ra thành các màu. Bé hay thấy khi mặt trời ở sau lưng.",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow"
+   ],
+   "credit": "NOAA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Lược bỏ góc 42 độ, cầu vồng đôi, 'bước sóng'. Nguồn nói cần có giọt nước trong không khí (thường sau mưa) và mặt trời ở sau lưng người nhìn."
+  },
+  {
+   "id": "sam-set",
+   "topic": "Bầu trời và thời tiết",
+   "question": "Tại sao có sấm sét?",
+   "variants": [
+    "Sao sấm kêu to thế?",
+    "Sét là gì vậy?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Tia sét làm không khí quanh nó nóng lên rất nhanh rồi lại nguội đi. Không khí phình ra rồi co lại thật nhanh, nên kêu thành tiếng sấm. Khi có sấm, bé ở trong nhà với người lớn nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.weather.gov/safety/lightning-science-thunder"
+   ],
+   "credit": "NWS",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn chỉ giải thích tiếng sấm, KHÔNG giải thích nguyên nhân tia sét; variant 'Sét là gì?' chưa được trả lời đầy đủ. Cần tìm thêm nguồn về sét. Nguồn khuyên khi nghe sấm thì vào nơi an toàn ngay."
+  },
+  {
+   "id": "gio",
+   "topic": "Bầu trời và thời tiết",
+   "question": "Tại sao có gió?",
+   "variants": [
+    "Gió từ đâu ra?",
+    "Sao gió thổi mát?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Mặt trời làm chỗ nóng chỗ mát. Không khí nóng bay lên, không khí mát chạy đến lấp chỗ đó. Không khí chạy như thế chính là gió bé cảm thấy trên da.",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.nesdis.noaa.gov/about/k-12-education/scijinks/why-does-wind-blow"
+   ],
+   "credit": "NOAA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Đơn giản hóa 'áp suất cao/thấp' thành 'không khí mát chạy đến lấp chỗ'. Nguồn nói không khí di chuyển từ nơi áp suất cao sang thấp. Variant 'gió mát' chưa được trả lời riêng."
+  },
+  {
+   "id": "tuyet",
+   "topic": "Bầu trời và thời tiết",
+   "question": "Tại sao có tuyết?",
+   "variants": [
+    "Sao tuyết màu trắng?",
+    "Tuyết làm bằng gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Trong mây, nước biến thành đá bé xíu bám vào một hạt bụi nhỏ rồi lớn dần thành bông tuyết có sáu cạnh. Mỗi bông đi qua những nơi khác nhau nên gần như không bông nào giống bông nào!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+    "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-makes-it-rain"
+   ],
+   "credit": "NOAA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn không giải thích vì sao tuyết màu trắng. Nguồn nói tuyết hình thành khi hơi nước hóa đá trực tiếp trên hạt nhỏ; không khí dưới mức đóng băng cho tuyết."
+  },
+  {
+   "id": "suong-mu",
+   "topic": "Bầu trời và thời tiết",
+   "question": "Tại sao buổi sáng có sương?",
+   "variants": [
+    "Sương là gì?",
+    "Sao sáng sớm trời có sương mù?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Đêm trời quang, ít gió, mặt đất nguội dần. Nước trong không khí sát đất thành những giọt nhỏ xíu bay lơ lửng, trông như một đám mây sát đất. Đó là sương mù!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.weather.gov/lmk/fog_tutorial"
+   ],
+   "credit": "NWS",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Câu gốc trộn 'sương' (giọt nước trên cỏ) và 'sương mù'; đáp án trả lời sương mù (radiation fog), giọt sương xem mục suong-dem mới. Nguồn có nhiều loại sương mù khác; chỉ nêu loại hình thành ban đêm."
+  },
+  {
+   "id": "hoang-hon-do",
+   "topic": "Bầu trời và thời tiết",
+   "question": "Tại sao hoàng hôn có màu đỏ cam?",
+   "variants": [
+    "Sao chiều tối trời đỏ?",
+    "Sao mặt trời lặn màu đỏ?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Lúc chiều, ánh sáng mặt trời phải đi qua rất nhiều không khí mới đến mắt bé. Trên đường đi, màu xanh bị tản đi mất, nên còn lại màu đỏ cam rất đẹp!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.spc.noaa.gov/publications/corfidi/sunset/"
+   ],
+   "credit": "NOAA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Trang NOAA SPC nói bụi và khói mù làm màu hoàng hôn nhạt đi, không rực hơn; không khí sạch mới cho màu rực. Kết quả tìm kiếm cho biết một trang NASA Space Place có thể nói khác về hạt bụi, nhưng chưa đọc được nên không dùng; người duyệt cần lưu ý."
+  },
+  {
+   "id": "bao",
+   "topic": "Bầu trời và thời tiết",
+   "question": "Tại sao có bão?",
+   "variants": [
+    "Bão là gì?",
+    "Sao gió to thổi mạnh vậy?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Bão hình thành trên biển ấm. Không khí ấm bay lên, gió xung quanh thổi vào, tạo thành những đám mây lớn xoay tròn. Khi có bão, bé ở trong nhà với người lớn nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://spaceplace.nasa.gov/hurricanes/en/"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn gọi chung là xoáy thuận nhiệt đới (bão/hurricane/typhoon). Đã lược bỏ cấp bão, mắt bão."
+  },
+  {
+   "id": "bien-xanh",
+   "topic": "Biển và nước",
+   "question": "Tại sao nước biển màu xanh?",
+   "variants": [
+    "Sao biển màu xanh mà nước mình múc lên lại trong?",
+    "Biển xanh vì sao?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Ánh sáng mặt trời có rất nhiều màu. Nước biển hút bớt màu đỏ đi, nên chỉ còn màu xanh đến mắt bé. Vì thế bé thấy biển màu xanh!",
+   "candidateSources": [],
+   "note": "Nguồn NOAA nói do nước hấp thụ ánh sáng; có khi biển còn ngả xanh lá hoặc màu khác vì hạt trôi trong nước. Một số bài tiếng Việt nói do phản chiếu bầu trời, không khớp nguồn này nên không dùng.",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://oceanservice.noaa.gov/facts/oceanblue.html"
+   ],
+   "credit": "NOAA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "bien-man",
+   "topic": "Biển và nước",
+   "question": "Tại sao nước biển mặn?",
+   "variants": [
+    "Sao nước biển có muối?",
+    "Muối trong biển từ đâu ra?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Mưa làm những hạt mặn nhỏ xíu trong đá trên đất liền hòa vào nước, rồi sông cuốn chúng ra biển. Lâu thật là lâu, biển có nhiều muối nên nước biển mặn!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://oceanservice.noaa.gov/facts/whysalty.html"
+   ],
+   "credit": "NOAA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn còn nêu thêm các nguồn muối khác dưới đáy biển; lời đáp dành cho bé 3-5 tuổi chỉ giữ ý chính. Đã thay giả thuyết 'biển từng rất chua' trong bài tiếng Việt vì nguồn NOAA không nêu."
+  },
+  {
+   "id": "song-bien",
+   "topic": "Biển và nước",
+   "question": "Tại sao biển có sóng?",
+   "variants": [
+    "Sóng biển từ đâu ra?",
+    "Sao sóng vỗ vào bờ?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Gió thổi lên mặt nước và đẩy nước gợn lên, tạo thành sóng. Sóng cứ lan đi xa rồi vỗ vào bờ. Bé chỉ chơi gần sóng khi có người lớn nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://oceanservice.noaa.gov/facts/wavesinocean.html"
+   ],
+   "credit": "NOAA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn nói gió là nguyên nhân phổ biến nhất; còn bão, động đất (sóng thần), sức hút mặt trăng/mặt trời. Lời đáp chỉ nêu gió. Nguồn nói sóng truyền năng lượng chứ không chở nước đi; đã bỏ qua cho bé nhỏ."
+  },
+  {
+   "id": "thuy-trieu",
+   "topic": "Biển và nước",
+   "question": "Tại sao biển lúc lên lúc xuống?",
+   "variants": [
+    "Thủy triều là gì?",
+    "Sao nước biển rút ra xa?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Mặt trăng và mặt trời kéo nhẹ nước biển, nên nước dâng lên rồi rút xuống đều đặn. Bé ra bờ biển chơi nhớ có người lớn bên cạnh nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://oceanservice.noaa.gov/facts/tides.html"
+   ],
+   "credit": "NOAA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn không giải thích cơ chế chi tiết của lực hấp dẫn; lời đáp chỉ nói 'kéo nhẹ'. Cần người duyệt xem mức đơn giản hóa có chấp nhận được không."
+  },
+  {
+   "id": "da-noi",
+   "topic": "Biển và nước",
+   "question": "Tại sao đá lạnh nổi trên nước?",
+   "variants": [
+    "Sao cục đá không chìm?",
+    "Băng nổi trên nước vì sao?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Khi nước đóng thành đá, những phần nhỏ xíu trong đó xếp thưa ra, chiếm nhiều chỗ hơn. Nên đá nhẹ hơn nước và nổi lên, như quả bóng nổi trên nước!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Properties_of_water"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: băng có mật độ thấp hơn nước lỏng (~9%) vì liên kết giữa phân tử tạo cấu trúc rỗng. Ví dụ quả bóng là so sánh của người viết, không có trong nguồn. Nên đối chiếu thêm nguồn USGS (trang USGS không đọc được)."
+  },
+  {
+   "id": "nuoc-soi",
+   "topic": "Biển và nước",
+   "question": "Tại sao nước sôi lên bọt?",
+   "variants": [
+    "Sao nấu nước có hơi bốc lên?",
+    "Nước sôi là sao?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Khi nước nóng lên thật nhiều, một phần nước biến thành hơi và tạo bọt nhỏ trong nước. Bọt nổi lên mặt nước rồi vỡ. Nước sôi rất nóng, bé đứng xa bếp nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Boiling"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: bọt là hơi của chính chất lỏng (hơi nước), nước sôi 100°C ở mực nước biển. Bỏ qua chi tiết kỹ thuật. Có dặn an toàn."
+  },
+  {
+   "id": "nuoc-song-chay",
+   "topic": "Biển và nước",
+   "question": "Tại sao nước sông chảy ra biển?",
+   "variants": [
+    "Sông chảy đi đâu?",
+    "Sao nước chảy từ cao xuống thấp?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Nước luôn chảy từ chỗ cao xuống chỗ thấp, như quả bóng lăn xuống dốc. Vì vậy sông chảy xuống thấp và thường đổ ra biển. Bé chỉ chơi gần sông khi có người lớn nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/River"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: trọng lực kéo nước xuống chỗ thấp; phần lớn sông đổ ra biển, hồ hoặc sông khác (không phải sông nào cũng ra biển). Lời đáp dùng 'thường'. Ví dụ quả bóng là của người viết."
+  },
+  {
+   "id": "chim-bay",
+   "topic": "Động vật",
+   "question": "Tại sao chim bay được?",
+   "variants": [
+    "Sao chim có cánh mà mình thì không?",
+    "Chim bay bằng cách nào?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Chim có đôi cánh phủ đầy lông. Khi chim vỗ cánh, không khí đỡ chú chim lên cao, nên chim bay được trên trời!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Bird_flight"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn Wikipedia ghi mục 'Adaptations for flight' còn thiếu trích dẫn; ý xương rỗng/nhẹ nên được người duyệt đối chiếu thêm. | Đã bỏ ý 'xương chim rỗng' vì mục này trong Wikipedia ghi thiếu trích dẫn; cần nguồn khác nếu muốn đưa lại."
+  },
+  {
+   "id": "ca-tho-nuoc",
+   "topic": "Động vật",
+   "question": "Tại sao cá thở được dưới nước?",
+   "variants": [
+    "Sao cá không bị chết đuối?",
+    "Cá thở bằng gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Cá thở bằng mang, ở hai bên đầu. Cá ngậm nước vào miệng rồi cho nước chảy qua mang, mang lấy khí oxy nhỏ xíu trong nước để cá thở.",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Gill"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "meo-keu",
+   "topic": "Động vật",
+   "question": "Tại sao mèo kêu meo meo?",
+   "variants": [
+    "Sao mèo kêu gừ gừ?",
+    "Mèo nói chuyện à?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Mèo kêu meo meo để nói với bé là mình muốn ăn, uống nước hay muốn chơi. Mèo con cũng kêu meo với mẹ như vậy đó. Bé nhờ người lớn khi muốn vuốt ve mèo nhé.",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Cat_communication"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn nói lý do mèo gừ gừ vẫn chưa chắc chắn nên đáp án chỉ trả lời phần meo meo; chưa giải thích gừ gừ."
+  },
+  {
+   "id": "cho-ve-duoi",
+   "topic": "Động vật",
+   "question": "Tại sao chó vẫy đuôi?",
+   "variants": [
+    "Sao chó vẫy đuôi khi gặp mình?",
+    "Chó vẫy đuôi là vui à?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Chó vẫy đuôi để cho mọi người biết cảm xúc của mình. Vẫy nhanh là chú chó đang háo hức, vẫy rộng là thân thiện. Bé nhờ người lớn trước khi vuốt chó lạ nhé.",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Dog_communication"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn nói ý nghĩa còn tùy tốc độ/hướng vẫy và giống chó, phần nguồn dựa chủ yếu vào ít nghiên cứu; đã bỏ chi tiết trái/phải. Nguồn không giải thích nguyên nhân sinh học."
+  },
+  {
+   "id": "ga-gay",
+   "topic": "Động vật",
+   "question": "Tại sao gà trống gáy buổi sáng?",
+   "variants": [
+    "Sao gà gáy ò ó o?",
+    "Gà gáy để làm gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Trong người gà trống có một chiếc đồng hồ nhỏ báo giờ. Gần sáng, đồng hồ ấy nhắc bạn gà gáy lên. Nên gà trống gáy trước khi trời sáng đó!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.asianscientist.com/2013/03/in-the-lab/circadian-rhythms-control-rooster-crowing-researchers-2013/",
+    "https://en.wikipedia.org/wiki/Rooster"
+   ],
+   "credit": "Asian Scientist (bản tin về nghiên cứu Current Biology 2013)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Wikipedia Rooster chỉ nói gáy là tín hiệu giữ lãnh thổ, không giải thích buổi sáng; ý đồng hồ sinh học lấy từ Asian Scientist (nguồn tin tức, không thuộc danh sách ưu tiên, credit chưa khớp danh sách). Nên đối chiếu bài gốc Current Biology (Shimmura & Yoshimura 2013). Livescience fetch không đọc được."
+  },
+  {
+   "id": "ong-dot",
+   "topic": "Động vật",
+   "question": "Tại sao ong đốt người?",
+   "variants": [
+    "Sao ong có kim?",
+    "Ong đốt có đau không, sao vậy?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Ong đốt để bảo vệ tổ của mình khi thấy tổ bị nguy hiểm. Ong thợ ngoài vườn ít khi đốt nếu không bị đụng vào. Bé đừng chạm vào ong, nhờ người lớn nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Bee_sting"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Đã lược chi tiết ong mật chết sau khi đốt (có thể làm bé sợ). Cần người duyệt xem có muốn thêm."
+  },
+  {
+   "id": "kien-hang",
+   "topic": "Động vật",
+   "question": "Tại sao kiến đi thành hàng?",
+   "variants": [
+    "Sao kiến gặp nhau thì chạm râu?",
+    "Kiến đi đâu vậy?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Kiến tìm thấy thức ăn sẽ để lại mùi trên đường về. Các bạn kiến khác ngửi mùi đó rồi đi theo, nên thành một hàng dài. Bé đừng chạm vào kiến, nhờ người lớn nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Ant"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Chỉ đọc được 100.000 ký tự đầu của trang. Nguồn không nói rõ vai trò của râu khi đi theo mùi nên không đề cập chuyện chạm râu (variant 1 chưa được trả lời)."
+  },
+  {
+   "id": "doi-treo-nguoc",
+   "topic": "Động vật",
+   "question": "Tại sao dơi treo ngược khi ngủ?",
+   "variants": [
+    "Sao dơi ngủ đầu chúc xuống?",
+    "Dơi ngủ ở đâu?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Khi không bay, dơi nghỉ ngơi bằng cách treo ngược mình bằng hai chân. Nhiều bạn dơi nghỉ trong hang. Chân dơi giữ chặt nên dơi treo mà không mỏi!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Bat"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn chỉ mô tả dơi treo ngược khi nghỉ (roosting) và gân giúp treo không tốn sức; không giải thích vì sao dơi chọn tư thế này. Trang không nói về giấc ngủ. Đáp án chưa trả lời trọn 'tại sao', cần nguồn bổ sung nếu muốn."
+  },
+  {
+   "id": "ech-keu",
+   "topic": "Động vật",
+   "question": "Tại sao ếch kêu ộp oạp?",
+   "variants": [
+    "Sao trời mưa ếch kêu to?",
+    "Ếch kêu để làm gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Ếch đực kêu để gọi bạn ếch cái đến chơi với mình. Cổ ếch phồng lên như quả bóng nhỏ để tiếng kêu vang xa. Có loại ếch còn kêu khi trời sắp mưa!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Frog"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Chỉ đọc được phần đầu trang. Nguồn nói 'rain call' ở một số loài ếch cây/ếch sống trên cạn khi độ ẩm tăng trước cơn mưa, không phải mọi loài."
+  },
+  {
+   "id": "voi-voi-dai",
+   "topic": "Động vật",
+   "question": "Tại sao voi có vòi dài?",
+   "variants": [
+    "Vòi voi để làm gì?",
+    "Sao voi to thế?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Vòi voi làm được nhiều việc: hít thở, hút nước để uống, ngửi mùi và nhặt thức ăn đưa lên miệng. Voi to nên vòi dài giúp voi với tới thức ăn và nước!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Elephant"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Ý 'vòi dài để với tới' là suy ra từ mô tả tiến hóa trong nguồn, không phải câu khẳng định trực tiếp. Chưa trả lời phần 'sao voi to thế'."
+  },
+  {
+   "id": "huou-co-dai",
+   "topic": "Động vật",
+   "question": "Tại sao hươu cao cổ có cổ dài?",
+   "variants": [
+    "Sao cổ hươu dài thế?",
+    "Hươu cao cổ ăn gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Các nhà khoa học vẫn đang tìm hiểu vì sao cổ hươu dài. Có thể cổ dài giúp hươu ăn lá trên cao. Hươu thích ăn lá cây, nhất là lá cây keo!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Giraffe"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Chưa có đồng thuận khoa học: nguồn nêu nhiều giả thuyết (tranh thức ăn, cạnh tranh giữa con đực, quan sát kẻ thù), một số giả thuyết đang bị thách thức. Đáp án chỉ nêu giả thuyết ăn lá trên cao. Cần người duyệt."
+  },
+  {
+   "id": "gau-ngu-dong",
+   "topic": "Động vật",
+   "question": "Tại sao gấu ngủ đông?",
+   "variants": [
+    "Sao mùa đông gấu ngủ lâu?",
+    "Gấu ngủ đông có đói không?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Mùa đông ít thức ăn nên gấu ngủ để tiết kiệm sức. Trước đó gấu ăn thật nhiều để người có mỡ. Khi ngủ đông, gấu không ăn gì, chỉ dùng mỡ đã dành dụm.",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Hibernation"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn nhắc nghiên cứu cho thấy mức giảm thân nhiệt của gấu nhỏ hơn nhiều loài khác và từng có tranh luận gấu có thật sự 'ngủ đông' hay không; đã lược. 'Có đói không' trả lời theo hướng dùng mỡ dự trữ."
+  },
+  {
+   "id": "buom-bay",
+   "topic": "Động vật",
+   "question": "Tại sao bướm có cánh nhiều màu?",
+   "variants": [
+    "Sao sâu hóa thành bướm?",
+    "Bướm từ đâu mà ra?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Cánh bướm phủ đầy vảy nhỏ xíu tạo nên màu sắc. Màu đẹp giúp bướm báo cho chim biết mình không ngon, hoặc ẩn mình như chiếc lá. Bướm cũng từng là sâu đó!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Butterfly"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn nêu nhiều chức năng của màu (cảnh báo, ngụy trang, tìm bạn); đáp án chọn ý cảnh báo/ngụy trang. Variant 2 (sâu hóa bướm) được nhắc 1 câu nhưng chưa giải thích; có thể tách thành câu riêng (trứng, sâu, nhộng, bướm). Ý 'báo cho chim' là diễn giải của 'kẻ săn mồi'."
+  },
+  {
+   "id": "dom-dom-sang",
+   "topic": "Động vật",
+   "question": "Tại sao đom đóm phát sáng?",
+   "variants": [
+    "Sao đom đóm có đèn?",
+    "Đom đóm sáng để làm gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Đom đóm tự tạo ra ánh sáng ở phần bụng, như một chiếc đèn nhỏ. Chúng nhấp nháy để các bạn đom đóm tìm thấy nhau. Ánh sáng ấy không nóng đâu!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Firefly"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Đã lược cảnh con đom đóm ăn con khác. Trang nói ánh sáng là 'cold light' (không có hồng ngoại/tử ngoại); 'không nóng' là diễn giải đơn giản hóa, cần người duyệt khoa học xem xét."
+  },
+  {
+   "id": "ca-voi-phun-nuoc",
+   "topic": "Động vật",
+   "question": "Tại sao cá voi phun nước?",
+   "variants": [
+    "Cá voi có phải là cá không?",
+    "Sao cá voi to thế?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Cá voi không phải cá, mà là loài thú sống dưới biển và thở bằng phổi. Cá voi nổi lên, thở hơi ra qua lỗ trên đầu, và hơi ấy bay lên như vòi nước!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Whale"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn nói 'spout' là hơi thở ra tạo thành cột hơi nước, nhưng không giải thích vì sao trông như nước; đã diễn đạt 'như vòi nước'. Chưa trả lời 'sao cá voi to thế'."
+  },
+  {
+   "id": "cay-xanh",
+   "topic": "Cây cối",
+   "question": "Tại sao lá cây màu xanh?",
+   "variants": [
+    "Sao lá cây xanh mà không đỏ?",
+    "Lá cây để làm gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Lá có chất màu xanh để lấy ánh sáng mặt trời làm thức ăn cho cây. Chất này ít hút màu xanh lá, nên mắt bé thấy lá màu xanh!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Chlorophyll",
+    "https://en.wikipedia.org/wiki/Autumn_leaf_color"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn nói chất diệp lục hút chủ yếu ánh sáng đỏ và xanh dương, ánh sáng lục bị tán xạ nên lá trông xanh. Đã bỏ qua chi tiết phức tạp. Trang NASA (mynasadata) và USDA không đọc được (lỗi/403)."
+  },
+  {
+   "id": "hoa-no",
+   "topic": "Cây cối",
+   "question": "Tại sao hoa nở?",
+   "variants": [
+    "Sao hoa có nhiều màu?",
+    "Hoa nở khi nào?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Hoa nở ra để ong, bướm và các bạn côn trùng nhìn thấy rồi ghé thăm. Màu sắc và mùi thơm là lời mời của hoa. Có hoa nở ban ngày, có hoa chỉ nở buổi tối cho bướm đêm!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Flower"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn nói hoa nở đúng lúc côn trùng thụ phấn hoạt động, một số hoa nở ban đêm (ví dụ kim ngân Nhật Bản cho bướm đêm). Chỉ dùng Wikipedia, nên cân nhắc thêm nguồn chính thống khi duyệt."
+  },
+  {
+   "id": "la-rung",
+   "topic": "Cây cối",
+   "question": "Tại sao lá rụng vào mùa thu?",
+   "variants": [
+    "Sao lá vàng rồi rơi xuống?",
+    "Cây có đau khi rụng lá không?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Khi ngày ngắn lại và trời mát, cây thu lại chất tốt từ lá. Chất xanh mất đi nên lá hiện màu vàng, cam. Rồi lá rời cây và rơi xuống.",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Autumn_leaf_color"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn không nói rõ cây có đau hay không (mô tả là cây thu hồi dưỡng chất), nên đáp án không khẳng định điều này; người duyệt cân nhắc câu variant về đau. Nguồn USDA Forest Service không đọc được (403). Nguồn cũng nói giải thích 'tốn kém giữ lá qua đông' là quá đơn giản. | Nguồn không nói cây có đau không; đáp án không khẳng định điều này, cách hỏi 'Cây có đau khi rụng lá không?' chưa được trả lời."
+  },
+  {
+   "id": "hat-nay-mam",
+   "topic": "Cây cối",
+   "question": "Tại sao hạt nảy mầm thành cây?",
+   "variants": [
+    "Sao gieo hạt thì mọc cây?",
+    "Hạt giống làm sao mọc lên?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Hạt hút nước rồi phồng lên, vỏ hạt nứt ra. Rễ nhỏ chui ra trước để giữ chặt và uống nước, rồi mầm mới nhú lên. Hạt còn cần không khí và độ ấm vừa phải.",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Germination"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Trang Wikipedia có một vài đoạn gắn thẻ 'clarification needed' (phần thức ăn dự trữ, hạt ngủ); đáp án không dùng các đoạn đó."
+  },
+  {
+   "id": "cay-can-nuoc",
+   "topic": "Cây cối",
+   "question": "Tại sao cây cần tưới nước?",
+   "variants": [
+    "Sao cây không uống nước thì chết?",
+    "Cây uống nước bằng cách nào?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Rễ cây hút nước từ đất. Cây cần nước để làm thức ăn từ ánh sáng mặt trời, và để đứng thẳng. Thiếu nước thì lá và thân mềm rũ xuống.",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Root",
+    "https://en.wikipedia.org/wiki/Photosynthesis",
+    "https://en.wikipedia.org/wiki/Turgor_pressure"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Tổng hợp từ 3 trang Wikipedia (rễ hút nước, nước dùng trong quang hợp, áp suất trương giữ mô cứng/héo khi thiếu). Nguồn không nói trực tiếp 'không có nước thì cây chết' nên đáp án chỉ nói héo rũ. Nên bổ sung nguồn chính thống (USDA/extension) khi duyệt."
+  },
+  {
+   "id": "qua-chin",
+   "topic": "Cây cối",
+   "question": "Tại sao quả chín thì ngọt?",
+   "variants": [
+    "Sao quả xanh chua mà quả chín ngọt?",
+    "Quả chín như thế nào?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Khi quả chín, chất bột trong quả biến thành đường nên ngọt hơn. Quả cũng mềm hơn, bớt xanh, và bớt chua. Hỏi người lớn trước khi ăn nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Ripening"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn tự mâu thuẫn: phần mở đầu nói độ acid tăng khi chín, phần sau nói acid bị phân hủy. Đáp án dùng ý acid giảm (cho vị ngọt hơn, ít gắt) - cần người duyệt xác nhận. Nguồn nói quả xanh có chất ngăn thú ăn khi hạt chưa chín, không đưa vào đáp án."
+  },
+  {
+   "id": "hoa-thom",
+   "topic": "Cây cối",
+   "question": "Tại sao hoa có mùi thơm?",
+   "variants": [
+    "Sao hoa hồng thơm thế?",
+    "Hoa thơm để làm gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Mùi thơm của hoa là tín hiệu gọi ong, bướm tới. Các bạn ấy ngửi mùi để tìm đúng bông hoa. Có hoa thơm nhiều ban ngày, có hoa thơm nhất ban đêm.",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Floral_scent"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn còn nói mùi hương có thể xua côn trùng ăn lá; không đưa vào đáp án cho bé. Trang USDA Forest Service (scent.shtml) trả 403 nên chỉ dùng Wikipedia."
+  },
+  {
+   "id": "lua-nong",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao lửa nóng?",
+   "variants": [
+    "Sao lửa làm bỏng tay?",
+    "Lửa là gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Khi đồ vật như gỗ cháy, nó biến đổi rất nhanh và tỏa ra nhiệt, nên lửa nóng và sáng. Lửa rất nguy hiểm, bé đừng tự chạm, nhờ người lớn nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Fire"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: cháy là phản ứng nhanh của nhiên liệu với oxy, tỏa nhiệt và ánh sáng. Cách hỏi 'làm bỏng tay' nguồn chưa nói trực tiếp. Lời dặn an toàn do người viết thêm. Chỉ đọc 100.000 ký tự đầu của trang."
+  },
+  {
+   "id": "xa-phong",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao xà phòng làm sạch tay?",
+   "variants": [
+    "Sao phải rửa tay bằng xà phòng?",
+    "Xà phòng có bọt để làm gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Xà phòng giữ lấy chất bẩn dầu mỡ trên tay, rồi nước cuốn trôi đi. Xà phòng còn làm vi khuẩn bé xíu yếu đi. Bé xoa bọt rồi rửa nước thật sạch nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Soap"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: xà phòng bao lấy dầu mỡ trong các hạt nhỏ để nước rửa trôi; khi tạo bọt với ít nước thì diệt vi sinh. Cách hỏi 'bọt để làm gì' nguồn chỉ nói có bọt khi dùng với nước, chưa nói rõ vai trò của bọt. 'Vi khuẩn bé xíu' là cách nói đơn giản của 'vi sinh vật'. Lời dặn cuối do người viết thêm."
+  },
+  {
+   "id": "tu-lanh",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao tủ lạnh làm lạnh đồ ăn?",
+   "variants": [
+    "Sao tủ lạnh lạnh thế?",
+    "Sao đồ ăn để tủ lạnh không hỏng?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Tủ lạnh lấy hơi nóng từ bên trong đưa ra ngoài, nên bên trong mát lạnh. Lạnh làm vi khuẩn lớn chậm, nên đồ ăn lâu hỏng. Bé nhờ người lớn mở tủ nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Refrigerator"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: tủ lạnh là hộp cách nhiệt + bơm nhiệt chuyển nhiệt ra phòng; nhiệt độ thấp làm vi khuẩn sinh sản chậm. Bỏ chi tiết kỹ thuật. Lời dặn an toàn do người viết thêm. Chỉ đọc 100.000 ký tự đầu."
+  },
+  {
+   "id": "may-bay-bay",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao máy bay bay được?",
+   "variants": [
+    "Sao máy bay to mà không rơi?",
+    "Máy bay bay bằng cách nào?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Khi máy bay lướt nhanh trong không khí, cánh đẩy không khí xuống, và không khí đẩy cánh lên. Lực đẩy lên đó giữ máy bay trên trời. Không có không khí thì không bay được!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/lift1.html"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn NASA: lực nâng sinh ra khi vật làm lệch dòng khí, cần không khí và chuyển động tương đối; trang cảnh báo nhiều giải thích phổ biến là sai và một số lý thuyết còn tranh cãi nên chỉ dùng ý 'đẩy khí xuống thì khí đẩy lên'. Cách hỏi 'to mà không rơi' dùng cùng ý. Câu 'không có không khí thì không bay' lấy từ ý 'không có chất lưu thì không có lực nâng'. Cần người duyệt khoa học."
+  },
+  {
+   "id": "tau-noi",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao tàu to nặng mà vẫn nổi?",
+   "variants": [
+    "Sao con thuyền nổi trên nước?",
+    "Sao sắt nặng mà tàu không chìm?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Tàu làm bằng sắt thép nhưng bên trong có nhiều chỗ chứa đầy không khí, nên cả con tàu nhẹ hơn nước. Nước đẩy tàu lên, giống bé thấy trái bóng nổi trên nước!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Buoyancy"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: lực đẩy Archimedes; thân tàu chứa nhiều không khí nên khối lượng riêng trung bình nhỏ hơn nước. Ví dụ trái bóng là minh họa người viết thêm (nguồn không nhắc). Cách hỏi 'con thuyền' dùng cùng nguyên lý. Chỉ đọc nội dung được tóm tắt từ trang."
+  },
+  {
+   "id": "dien",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao có điện?",
+   "variants": [
+    "Điện từ đâu ra?",
+    "Sao cắm điện thì đèn sáng?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Điện là những hạt cực nhỏ mang điện chạy đi. Người ta dùng máy phát điện quay để làm ra điện, hoặc lấy từ pin. Điện rất nguy hiểm, bé đừng tự nghịch ổ cắm, nhờ người lớn nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Electricity"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: điện liên quan đến điện tích chuyển động; máy phát đầu tiên của Faraday (1831) biến chuyển động quay thành điện; pin cho dòng điện một chiều. Phần 'Production' chưa đọc được, nên chưa nói về nhà máy điện. Câu 'cắm điện thì đèn sáng' nguồn chưa trả lời trực tiếp (xem bong-den-sang). 'Hạt cực nhỏ' là cách đơn giản hóa. Lời dặn an toàn do người viết thêm. Cần người duyệt."
+  },
+  {
+   "id": "guong-phan-chieu",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao gương nhìn thấy mình?",
+   "variants": [
+    "Sao trong gương có hình con?",
+    "Gương phản chiếu là gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Ánh sáng từ bé chiếu vào gương rồi bật ngược lại tới mắt bé, nên bé thấy hình mình trong gương. Mặt gương rất phẳng và nhẵn nên hình rõ. Gương dễ vỡ, bé nhờ người lớn nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Mirror"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: ánh sáng phản xạ tạo ảnh; bề mặt đủ nhẵn thì ảnh rõ, nhám thì tán xạ. Đã đọc 100000 ký tự đầu. Bỏ chi tiết ảnh nằm sau mặt kính, lớp kim loại. Lời dặn kính vỡ do người viết thêm (nguồn có nói gương kính có thể vỡ). Cách hỏi 'Gương phản chiếu là gì' được trả lời gián tiếp."
+  },
+  {
+   "id": "nam-cham",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao nam châm hút sắt?",
+   "variants": [
+    "Sao nam châm dính vào tủ lạnh?",
+    "Nam châm làm sao hút được?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Nam châm có lực kéo vô hình, kéo những thứ làm bằng sắt hay thép lại gần. Nam châm nhỏ rất nguy hiểm nếu nuốt, bé đừng cho vào miệng, nhờ người lớn nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Magnet"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: nam châm hút vật liệu sắt từ (sắt, thép, niken, coban); nam châm tủ lạnh là ví dụ nam châm vĩnh cửu dán giấy lên tủ; nuốt từ 2 nam châm trở lên có thể nguy hiểm. Nguồn KHÔNG nói cửa tủ lạnh làm bằng thép nên cách hỏi 'dính vào tủ lạnh' chưa được trả lời trực tiếp. Chưa giải thích 'làm sao hút được' (cơ chế). Đã đọc 100000 ký tự đầu. Lời dặn an toàn đã đơn giản hóa, cần người duyệt."
+  },
+  {
+   "id": "pin",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao pin làm đồ chơi chạy?",
+   "variants": [
+    "Sao cho pin vào là xe chạy?",
+    "Pin là gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Pin chứa sẵn năng lượng. Khi nối pin vào đồ chơi, năng lượng ấy biến thành điện làm đồ chơi chạy. Pin nhỏ rất nguy hiểm nếu nuốt, bé đừng cho vào miệng, nhờ người lớn nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Battery_(electricity)"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: pin biến năng lượng hóa học thành năng lượng điện cấp cho thiết bị; nuốt pin (đặc biệt pin cúc áo) có thể nguy hiểm. Đã bỏ chi tiết oxy hóa khử, NaOH. 'Chứa sẵn năng lượng' là cách nói đơn giản của người viết. Phần Hazards của trang bị gắn thẻ thiếu trích dẫn. Chưa đọc 45000 ký tự cuối. Lời dặn an toàn cần người duyệt."
+  },
+  {
+   "id": "xe-chay",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao xe chạy được?",
+   "variants": [
+    "Sao ô tô chạy mà không cần đẩy?",
+    "Xe chạy bằng gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Xe có động cơ, thường đốt xăng để chạy. Có xe chạy bằng điện lấy từ pin. Nhờ vậy xe tự chạy mà không cần ai đẩy. Qua đường, bé nhớ nắm tay người lớn nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Car"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: ô tô là xe có bánh tự di chuyển; đa số chạy xăng đốt trong động cơ đốt trong, còn có xe điện dùng pin. Nguồn KHÔNG giải thích cách động cơ làm bánh quay nên đáp án không nói phần này. Bỏ chi tiết diesel, hybrid, hydro. 'Nhờ vậy xe tự chạy' dựa trên định nghĩa self-propelled. Lời dặn qua đường do người viết thêm. Đã đọc 100000 ký tự đầu."
+  },
+  {
+   "id": "long-ban-tay-nhan",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao ngâm nước lâu tay nhăn nheo?",
+   "variants": [
+    "Sao tắm lâu ngón tay nhăn?",
+    "Sao ngón tay nhăn như quả nho khô?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Ngâm nước lâu, những mạch máu nhỏ ở đầu ngón tay co lại, da chùng xuống và nhăn lại. Khi tay khô ráo, da sẽ phẳng lại như cũ. Bé đừng lo nhé!",
+   "candidateSources": [],
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Wrinkle"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Nguồn: hiện được giải thích bằng co mạch máu do hệ thần kinh điều khiển, làm giảm dịch dưới da nên da nhăn. Quan điểm cũ là da hút nước nở ra; còn giả thuyết tăng độ bám trên bề mặt ướt thì các nghiên cứu mâu thuẫn (2014 không thấy lợi ích, 2021 thấy giảm 20% lực nắm) nên không dùng. Ý 'khô thì phẳng lại' do người viết thêm, nguồn trang này không nói trực tiếp, cần người duyệt đối chiếu. Cách hỏi 'như quả nho khô' là hình ảnh của bé."
+  },
+  {
+   "id": "nui-lua-phun-trao",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao núi lửa phun lửa?",
+   "variants": [
+    "Sao núi lửa phun ra nước nóng đỏ?",
+    "Núi lửa là gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Núi lửa là một lỗ hở trên mặt đất. Dưới lòng đất có đá nóng chảy và khí, chúng đẩy ra ngoài thành dòng đỏ nóng. Bé chỉ xem núi lửa qua tranh, hoặc nhờ người lớn đưa đi xem nhé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Volcano"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Đã đọc phần đầu 100.000 ký tự đầu của bài. Nguồn nói núi lửa là lỗ/khe nứt để dung nham, tro, khí thoát ra từ buồng magma; phun trào chủ yếu do khí thoát ra khi áp suất giảm. Dùng 'phun lửa' theo cách bé hỏi nhưng nguồn nói là dung nham/đá nóng chảy, không phải lửa. NASA Space Place (volcanoes) chủ yếu nói về thiên thể khác nên không dùng; trang USGS không đọc được."
+  },
+  {
+   "id": "dong-dat",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao có động đất?",
+   "variants": [
+    "Sao đất lại rung lên?",
+    "Động đất là gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Lớp đất đá ngoài cùng của Trái Đất gồm những mảng thật to, trôi rất chậm. Khi chúng đẩy nhau mạnh quá, đất bỗng rung lên. Nếu bé thấy đất rung, hãy ở gần người lớn nhé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://spaceplace.nasa.gov/earthquakes/en/",
+    "https://en.wikipedia.org/wiki/Earthquake"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "NASA: lớp vỏ ngoài chia thành các mảng kiến tạo, chuyển động gây căng thẳng, vỏ đất dịch chuyển đột ngột ở đường đứt gãy. Wikipedia xác nhận (hầu hết do đứt gãy). Dặn 'ở gần người lớn' là lời dặn an toàn chung, không lấy từ nguồn; người duyệt nên xem lại."
+  },
+  {
+   "id": "sa-mac-kho",
+   "topic": "Trái Đất và vũ trụ",
+   "question": "Tại sao sa mạc khô?",
+   "variants": [
+    "Sao ở sa mạc không có mưa?",
+    "Sa mạc là gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Sa mạc là nơi rất ít khi có mưa, nên đất rất khô và ít cây. Có sa mạc nóng, và cũng có sa mạc lạnh nữa đó bé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Desert"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn: sa mạc là vùng đất rất khô vì lượng mưa thấp (thường dưới 250 mm/năm), có sa mạc nóng và lạnh, một số do 'bóng mưa' của núi. Đã bỏ chi tiết núi chắn mây cho bé nhỏ. Đã đọc 100.000 ký tự đầu."
+  },
+  {
+   "id": "mua-da",
+   "topic": "Bầu trời và thời tiết",
+   "question": "Tại sao có mưa đá?",
+   "variants": [
+    "Sao có đá rơi từ trời?",
+    "Mưa đá là gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Trong mây giông, gió bay lên đưa hạt đá bé lên nơi rất lạnh. Nước dính vào rồi đóng thành đá, hạt đá lớn dần. Nặng quá thì rơi xuống. Bé ở trong nhà nhé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.noaa.gov/jetstream/hail"
+   ],
+   "credit": "NOAA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Câu mới. Nguồn nói mưa đá hình thành trong giông bão, gây hại cho nhà cửa/xe cộ; đã lược bỏ phần nguy hiểm và các kiểu tăng trưởng ướt/khô."
+  },
+  {
+   "id": "suong-dem",
+   "topic": "Bầu trời và thời tiết",
+   "question": "Tại sao buổi sáng cỏ có giọt nước?",
+   "variants": [
+    "Giọt sương là gì?",
+    "Sao lá cây ướt buổi sáng dù không mưa?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Ban đêm trời quang, cỏ và lá nguội đi trước. Nước trong không khí chạm vào chỗ mát thì thành những giọt nhỏ bám trên lá. Đó là giọt sương đó bé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm"
+   ],
+   "credit": "NWS",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Câu mới. Nguồn là trang đào tạo của NWS Houston; đã lược bỏ 'điểm sương'. Nguồn nói sương đọng trên cỏ, kính xe, kim loại."
+  },
+  {
+   "id": "bien-khong-uong-duoc",
+   "topic": "Biển và nước",
+   "question": "Tại sao không uống được nước biển?",
+   "variants": [
+    "Sao nước biển mặn mà không uống được?",
+    "Uống nước biển thì sao?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Nước biển có rất nhiều muối, nhiều hơn cơ thể bé xử lý được. Uống vào, bé sẽ càng khát hơn. Bé chỉ uống nước sạch người lớn đưa nhé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://oceanservice.noaa.gov/facts/drinksw.html"
+   ],
+   "credit": "NOAA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn nói uống nước biển có thể gây mất nước nghiêm trọng, thậm chí tử vong; đã bỏ phần đáng sợ, chỉ giữ 'càng khát hơn'."
+  },
+  {
+   "id": "thac-nuoc",
+   "topic": "Biển và nước",
+   "question": "Tại sao có thác nước?",
+   "variants": [
+    "Nước đổ từ trên cao xuống là sao?",
+    "Thác nước từ đâu ra?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Sông chảy qua đá cứng ở trên và đá mềm ở dưới. Nước làm mòn đá mềm nhanh hơn, nên chỗ đó thành bậc cao và nước đổ xuống thành thác. Bé ngắm thác từ xa, có người lớn bên cạnh nhé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Waterfall"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Đây là nguyên nhân phổ biến nhất theo nguồn; còn nhiều nguyên nhân khác (đứt gãy, thung lũng băng hà, động đất...). Trang USGS không đọc được nên dùng Wikipedia."
+  },
+  {
+   "id": "cat",
+   "topic": "Biển và nước",
+   "question": "Tại sao có cát?",
+   "variants": [
+    "Cát từ đâu ra?",
+    "Sao bãi biển có cát?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Đá to bị nước và gió làm vỡ dần, qua thật nhiều năm. Mảnh vỡ nhỏ dần cho tới khi thành những hạt cát bé xíu. Cát còn có thể từ vỏ sò, san hô vỡ nhỏ!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Sand"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn nói cát gồm chủ yếu thạch anh (từ đá) và canxi cacbonat (từ san hô, vỏ sò) tùy nơi."
+  },
+  {
+   "id": "ngua-van-soc",
+   "topic": "Động vật",
+   "question": "Tại sao ngựa vằn có sọc?",
+   "variants": [
+    "Sao ngựa vằn có vằn trắng đen?",
+    "Ngựa vằn mặc áo sọc à?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Các nhà khoa học vẫn đang tìm hiểu vì sao ngựa vằn có sọc. Nhiều bằng chứng cho thấy sọc giúp ruồi khó đậu lên ngựa vằn hơn.",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Zebra"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Chưa có giải thích được chấp nhận hoàn toàn; nguồn nêu 6 giả thuyết, giả thuyết ruồi cắn (ví dụ ruồi trâu) có nhiều bằng chứng nhất. Cần người duyệt khoa học."
+  },
+  {
+   "id": "lac-da-buou",
+   "topic": "Động vật",
+   "question": "Tại sao lạc đà có bướu?",
+   "variants": [
+    "Sao lưng lạc đà nhô lên?",
+    "Bướu lạc đà đựng gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Bướu lạc đà chứa mỡ, không phải nước. Khi thiếu thức ăn, lạc đà dùng mỡ này để có sức. Dùng nhiều mỡ thì bướu xẹp xuống.",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Camel"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Câu 'bướu xẹp khi dùng mỡ' lấy từ chú thích ảnh trong nguồn. Cần người duyệt khoa học."
+  },
+  {
+   "id": "rua-co-mai",
+   "topic": "Động vật",
+   "question": "Tại sao rùa có mai?",
+   "variants": [
+    "Sao rùa mang nhà trên lưng?",
+    "Rùa có cởi mai ra được không?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Mai rùa giống như ngôi nhà của rùa, bảo vệ rùa an toàn. Mai là một phần cơ thể của rùa, rùa không cởi ra được đâu!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Turtle"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn nói mai chủ yếu là xương (50-60 mảnh), gắn với xương sống và xương sườn; 'không cởi ra được' là suy ra từ đó (nguồn không nói trực tiếp). Cần người duyệt."
+  },
+  {
+   "id": "cay-can-anh-sang",
+   "topic": "Cây cối",
+   "question": "Tại sao cây cần ánh sáng mặt trời?",
+   "variants": [
+    "Sao cây phải để ngoài nắng?",
+    "Cây ăn gì để lớn lên?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Cây dùng ánh sáng mặt trời, nước và một loại khí trong không khí để tự làm thức ăn ngọt cho mình. Làm xong, cây còn thả ra khí oxy nữa đó!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Photosynthesis"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn: quang hợp tạo đường và giải phóng oxy. Đáp án không nói 'oxy cho bé thở' vì phần đã đọc không nêu rõ. Chỉ đọc 100.000 ký tự đầu của trang."
+  },
+  {
+   "id": "re-duoi-dat",
+   "topic": "Cây cối",
+   "question": "Tại sao rễ cây mọc dưới đất?",
+   "variants": [
+    "Sao rễ cây mọc xuống chứ không mọc lên?",
+    "Rễ cây để làm gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Rễ giữ cho cây đứng vững và hút nước từ đất. Rễ cảm nhận được sức kéo của Trái Đất nên mọc xuống dưới, còn thân cây mọc lên trên.",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Root"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "'Sức kéo của Trái Đất' là cách nói đơn giản cho trọng lực (gravitropism). Chỉ đọc 100.000 ký tự đầu của trang."
+  },
+  {
+   "id": "xuong-rong-gai",
+   "topic": "Cây cối",
+   "question": "Tại sao cây xương rồng có gai?",
+   "variants": [
+    "Sao xương rồng không có lá mà có gai?",
+    "Gai xương rồng để làm gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Gai giúp xương rồng tránh bị con vật ăn mất. Gai còn tạo bóng mát nhỏ cho cây đỡ mất nước. Bé đừng sờ vào gai nhé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Cactus"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn nói gai là lá biến đổi, nhiều chức năng; đáp án chọn 3 ý dễ hiểu. An toàn: nên dặn bé không sờ gai (có thể thêm khi duyệt). Chỉ đọc 100.000 ký tự đầu. | Lời dặn 'đừng sờ vào gai' do TECHVIFY thêm vì an toàn, không lấy từ nguồn. Bỏ ý 'hứng sương' cho dễ hiểu với bé nhỏ."
+  },
+  {
+   "id": "bong-den-sang",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao bóng đèn sáng?",
+   "variants": [
+    "Sao bật công tắc là đèn sáng?",
+    "Trong bóng đèn có gì mà sáng?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Điện chạy qua sợi dây nhỏ xíu trong bóng đèn làm nó nóng lên và phát sáng. Bóng đèn cũng nóng, nên bé đừng sờ vào, nhờ người lớn nhé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Incandescent_light_bulb"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn nói về bóng đèn sợi đốt (dây tóc vonfram nóng 2.000-3.300 K, phần lớn năng lượng thành nhiệt). Đèn LED hiện nay hoạt động khác, nguồn này chưa nói. Cách hỏi 'bật công tắc' nguồn chưa trả lời. Lời dặn an toàn do người viết thêm. Chỉ đọc 100.000 ký tự đầu."
+  },
+  {
+   "id": "quat-thoi-mat",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao quạt thổi mát?",
+   "variants": [
+    "Sao bật quạt thì bé thấy mát?",
+    "Quạt làm gió ở đâu ra?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Cánh quạt quay làm không khí chuyển động thành gió. Gió mang bớt hơi nóng và mồ hôi trên da bé đi, nên bé thấy mát. Cánh quạt quay, bé đừng thò tay vào nhé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Electric_fan"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn: cánh quạt đẩy không khí; quạt làm mát người nhờ tăng bay hơi mồ hôi và đối lưu, không làm giảm nhiệt độ không khí. 'Hơi nóng' là cách nói đơn giản của đối lưu. Lời dặn an toàn do người viết thêm. Chỉ đọc 100.000 ký tự đầu."
+  },
+  {
+   "id": "kem-tan",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao kem bị tan?",
+   "variants": [
+    "Sao kem để ngoài nắng là chảy?",
+    "Kem đang cứng sao lại thành nước?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Khi kem nóng lên, nó mềm ra rồi chảy thành nước. Đồ cứng gặp đủ nóng sẽ biến thành nước, nên bé ăn kem nhanh nhé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Melting",
+    "https://en.wikipedia.org/wiki/Ice_cream"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn Melting: chất rắn nhận nhiệt đến điểm nóng chảy thì thành lỏng; trang không nói riêng về nước đá. Nguồn Ice cream: kem rắn ở nhiệt độ rất thấp và mềm hơn khi nhiệt độ tăng, không giải thích vì sao kem tan. Kết nối 'kem tan do nóng' là suy ra từ hai nguồn, cần người duyệt. 'Nắng' là ví dụ người viết thêm."
+  },
+  {
+   "id": "bong-bay-lo-lung",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao bóng bay lơ lửng?",
+   "variants": [
+    "Sao bóng bay bay lên trời?",
+    "Sao bóng bay bơm hơi bay được mà bóng thường thì không?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Bóng bay chứa khí heli, nhẹ hơn không khí xung quanh, nên bị không khí đẩy lên cao. Bóng bay sẽ xì dần và xẹp xuống. Bé giữ chặt dây nhé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Lifting_gas",
+    "https://en.wikipedia.org/wiki/Balloon"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn Lifting gas: heli nhẹ hơn không khí (khoảng 14% khối lượng riêng của không khí), lực nâng phụ thuộc chênh lệch khối lượng riêng. Nguồn Balloon: heli thoát qua lỗ nhỏ của cao su nên bóng chỉ nổi khoảng một ngày. Cách hỏi 'bóng thường thì không' nguồn chưa trả lời (bóng thổi bằng hơi miệng chứa không khí, ý này người viết chưa đưa vào). Lời dặn cuối là ý thêm."
+  },
+  {
+   "id": "chuong-keu",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao chuông kêu?",
+   "variants": [
+    "Sao gõ vào chuông thì nghe tiếng ting?",
+    "Chuông reo bằng cách nào?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Khi bé gõ vào chuông, thân chuông rung lên rất nhanh. Chuông rung làm không khí xung quanh rung theo, và tai bé nghe thành tiếng chuông!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Bell",
+    "https://en.wikipedia.org/wiki/Sound"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn Bell: gõ vào chuông làm thân chuông rung; nguồn Sound: vật rung làm môi trường (không khí) nhiễu động và lan ra. 'Tai bé nghe' là ý nối của người viết. Cách hỏi về chuông reo bằng quả lắc/chuông nhỏ có bi bên trong: nguồn Bell có nhắc quả bi trong chuông. Chỉ đọc 100.000 ký tự đầu."
+  },
+  {
+   "id": "vat-roi",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao đồ vật rơi xuống đất?",
+   "variants": [
+    "Sao con buông tay là đồ chơi rơi?",
+    "Sao đồ vật không bay lên mà rơi xuống?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Trái Đất kéo mọi thứ về phía mình, giống như một cái ôm vô hình. Vì thế khi bé buông tay, đồ chơi rơi xuống đất.",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://spaceplace.nasa.gov/what-is-gravity/en/"
+   ],
+   "credit": "NASA",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn NASA: trọng lực là lực kéo của hành tinh, giữ mọi thứ trên mặt đất và làm đồ vật rơi. Ví von 'cái ôm vô hình' là do người viết tự thêm. Cách hỏi 'sao không bay lên' nguồn chỉ trả lời gián tiếp."
+  },
+  {
+   "id": "qua-bong-nay",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao quả bóng nảy lên?",
+   "variants": [
+    "Sao đập bóng xuống đất là bóng nảy lên?",
+    "Sao bóng nảy mãi rồi lại thấp dần?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Khi bóng đập xuống đất, bóng bị ép bẹp một chút rồi bật lại tròn như cũ, nên đẩy bóng nảy lên. Mỗi lần nảy, bóng mất bớt sức, nên nảy thấp dần.",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Bouncing_ball"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn: bóng bị nén rồi bung lại; mỗi lần va chạm mất năng lượng (thành tiếng động và nhiệt), lực cản không khí cũng làm thấp dần. Nguồn không nói thẳng 'vì sao dừng hẳn', chỉ suy ra từ phần mất năng lượng. Bỏ qua công thức. Dùng 'mất bớt sức' là cách nói đơn giản của người viết."
+  },
+  {
+   "id": "tau-hoa-duong-ray",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao tàu hỏa chạy trên đường ray không bị trượt ra ngoài?",
+   "variants": [
+    "Sao tàu hỏa cứ đi theo đường ray?",
+    "Sao tàu hỏa không rơi khỏi đường ray?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Bánh tàu hỏa có hình dáng đặc biệt giúp tàu tự nằm đúng giữa đường ray, và còn có gờ nhỏ ở mép giữ cho chắc. Bé đứng xa đường ray và đi cùng người lớn nhé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Flange"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn nói tàu giữ được đường ray chủ yếu nhờ bánh hình nón; gờ (flange) là dự phòng khi có sự cố hoặc cua gắt. Đã đơn giản hóa thành 'hình dáng đặc biệt' và 'gờ giữ tàu' (gờ giữ là đúng nhưng không phải cơ chế chính). Cần người duyệt. Lời dặn an toàn do người viết thêm. Nguồn không nói về lý do tàu chạy được, chỉ về việc ở trên ray. | Đã sửa để nêu cơ chế chính theo nguồn (bánh hình nón giữ tàu ở giữa ray, gờ chỉ là phần giữ thêm). Nguồn không giải thích vì sao tàu chạy được."
+  },
+  {
+   "id": "banh-mi-no",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao bánh mì phồng lên khi nướng?",
+   "variants": [
+    "Sao bột bánh mì to ra?",
+    "Sao trong ruột bánh mì có nhiều lỗ nhỏ?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Trong bột có men, men tạo ra khí nhỏ xíu bị giữ lại trong bột như những bong bóng, nên bột phồng lên. Vào lò nướng, hơi nước làm bánh phồng thêm nữa.",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Bread"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn: men (yeast) lên men đường tạo CO2 và ethanol, mạng gluten giữ khí tạo các lỗ; khi nướng, hơi nước nở ra là yếu tố chính làm bánh phồng thêm. Đã bỏ chi tiết men chết vì nhiệt, bột nở bằng bột nở hóa học. Đã đọc 100000 ký tự đầu của trang. Ví von 'bong bóng' do người viết thêm."
+  },
+  {
+   "id": "kinh-trong-suot",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao nhìn xuyên qua kính được?",
+   "variants": [
+    "Sao kính trong veo vậy?",
+    "Sao nhìn qua cửa sổ kính thấy bên ngoài?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Ánh sáng đi xuyên qua kính dễ dàng, hầu như không bị chặn lại hay bị hút mất, nên bé nhìn thấy đồ vật bên kia. Kính dễ vỡ, bé nhờ người lớn khi cầm nhé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Transparency_and_translucency"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn: thủy tinh hấp thụ rất ít và tán xạ rất ít ánh sáng nhìn thấy. Trang có phần thiếu trích dẫn, cần người duyệt đối chiếu. Lời dặn kính dễ vỡ do người viết thêm (không từ nguồn). Bỏ chi tiết electron, chỉ số khúc xạ."
+  },
+  {
+   "id": "tieng-vang",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao gọi to lại nghe tiếng vang?",
+   "variants": [
+    "Sao con la trong hang nghe lại giọng mình?",
+    "Tiếng vang là gì?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Tiếng bé gọi đập vào tường hay vách núi rồi dội ngược lại, giống quả bóng nảy ra từ tường. Bé nghe lại giọng mình, đó là tiếng vang!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Echo"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn: tiếng vang là âm thanh phản xạ từ bề mặt cứng như tường, núi, và phải đủ to và đủ trễ (trên khoảng 1/10 giây, vật phản xạ xa khoảng 17 m) mới nghe tách biệt. Đã bỏ chi tiết số. Ví von 'quả bóng nảy' do người viết thêm. Cách hỏi 'trong hang' nguồn chưa nói riêng. Trang có số liệu hơi lệch nhau (343 m so với 341 m) nhưng không dùng."
+  },
+  {
+   "id": "cai-bong",
+   "topic": "Đồ vật và đời sống",
+   "question": "Tại sao có cái bóng của bé khi ra nắng?",
+   "variants": [
+    "Sao con đi đâu cũng có cái bóng theo?",
+    "Sao dưới nắng có hình đen trên đất?"
+   ],
+   "status": "chưa duyệt",
+   "answer": "Ánh nắng chiếu xuống và bị người bé che mất. Chỗ ánh sáng không chiếu tới sẽ tối hơn, đó chính là cái bóng của bé!",
+   "ageGroup": "3-5",
+   "sourceChecked": [
+    "https://en.wikipedia.org/wiki/Shadow"
+   ],
+   "credit": "Wikipedia (CC BY-SA)",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "candidateSources": [],
+   "note": "Nguồn: bóng là vùng tối trên bề mặt nơi ánh sáng từ nguồn bị vật cản che; ánh sáng khuếch tán (trời âm u) làm bóng mờ gần như biến mất. Chi tiết 'đi theo' chỉ là nhận xét của bé, nguồn không nói; đã bỏ chi tiết nửa tối."
+  }
+ ]
+}

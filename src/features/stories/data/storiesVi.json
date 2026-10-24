@@ -1,0 +1,226 @@
+{
+  "_note": "Truyện cổ tích và ngụ ngôn dân gian cho bé nghe. Lời kể do TECHVIFY viết lại bằng lời riêng từ cốt truyện dân gian (khuyết danh / ngụ ngôn Ê-dốp, không lấy lời của sách có tác giả nào). Cả 6 truyện được người dùng (chủ sản phẩm) duyệt bằng lời ngày 2026-10-24 để dùng cho bản chính thức; đây là xác nhận của người dùng, chưa có biên tập viên hay chuyên gia ngôn ngữ độc lập kiểm tra. Truyện mới thêm vào phải để 'chưa duyệt' cho đến khi được duyệt (xem allowUnreviewed trong stories.ts). Không truyện nào mang cờ nội dung (contentFlags rỗng).",
+  "entries": [
+    {
+      "id": "banh-chung-banh-giay",
+      "title": "Sự tích bánh chưng, bánh giầy",
+      "type": "cổ tích",
+      "text": [
+        "Ngày xửa ngày xưa, vua Hùng đã già và muốn chọn một người con nối ngôi.",
+        "Vua bảo các hoàng tử: Dịp Tết này, ai tìm được món ăn ngon nhất dâng lên tổ tiên, ta sẽ truyền ngôi cho người đó.",
+        "Các anh đi khắp nơi tìm những món ăn quý và lạ.",
+        "Chỉ có Lang Liêu, người con út, là buồn nhất. Chàng nghèo, từ nhỏ chỉ biết làm ruộng, chẳng có gì quý để dâng vua cha.",
+        "Đêm đó, một vị thần hiện ra trong giấc mơ và nói: Trên đời, không gì quý bằng hạt gạo, vì gạo nuôi sống con người.",
+        "Sáng ra, Lang Liêu chọn gạo nếp thơm, thêm đậu xanh và thịt, gói trong lá xanh thành chiếc bánh vuông vức. Đó là bánh chưng, giống như mặt đất.",
+        "Chàng lại giã gạo nếp thật nhuyễn, nặn thành chiếc bánh tròn. Đó là bánh giầy, giống như bầu trời.",
+        "Vua Hùng nếm thử, thấy bánh vừa thơm vừa dẻo, lại hiểu tấm lòng của Lang Liêu, nên chọn chàng nối ngôi.",
+        "Từ đó, mỗi dịp Tết, nhà nhà đều gói bánh chưng, bánh giầy để nhớ ơn trời đất và tổ tiên."
+      ],
+      "themes": [
+        "tết",
+        "bánh",
+        "gạo",
+        "vua",
+        "hiếu thảo",
+        "ruộng",
+        "đồ ăn",
+        "trời đất",
+        "ngày tết"
+      ],
+      "contentFlags": [],
+      "credit": "Dân gian",
+      "status": "đã duyệt",
+      "review": {
+        "science": "approved",
+        "language": "approved",
+        "approvedBy": "người dùng (xác nhận bằng lời)",
+        "approvedOn": "2026-10-24"
+      }
+    },
+    {
+      "id": "cay-tre-tram-dot",
+      "title": "Cây tre trăm đốt",
+      "type": "cổ tích",
+      "text": [
+        "Ngày xưa có một anh nông dân hiền lành, thật thà nhưng rất nghèo. Anh làm thuê cho một ông phú ông giàu có.",
+        "Phú ông hứa: Con làm cho ta ba năm, ta sẽ gả con gái và chia cho con nửa gia tài.",
+        "Ba năm trôi qua, anh làm việc chăm chỉ. Nhưng đến ngày hẹn, phú ông lại nói: Con hãy đi tìm cho ta một cây tre trăm đốt, ta mới gả con gái.",
+        "Anh vào rừng, đi mãi mà không thấy cây tre nào có trăm đốt. Anh ngồi xuống khóc.",
+        "Bỗng ông Bụt hiện lên, hiền từ hỏi: Con khóc vì sao thế? Nghe xong, Bụt bảo anh chặt một trăm đốt tre, rồi đọc: Khắc nhập, khắc nhập.",
+        "Anh làm theo, và lạ thay, các đốt tre dính liền lại với nhau thành một cây tre trăm đốt.",
+        "Anh vui mừng kéo cây tre về. Phú ông ra xem, anh đọc: Khắc nhập, khắc nhập! Thế là phú ông bị dính chặt vào cây tre, không rời ra được.",
+        "Phú ông sợ quá, xin lỗi và hứa sẽ giữ lời. Anh liền đọc: Khắc xuất, khắc xuất! Cây tre rời ra, phú ông được thả.",
+        "Từ đó, phú ông giữ đúng lời hứa, gả con gái cho anh nông dân. Hai người sống với nhau thật hạnh phúc."
+      ],
+      "themes": [
+        "cây",
+        "cây tre",
+        "tre",
+        "ông bụt",
+        "bụt",
+        "thật thà",
+        "nông dân",
+        "phép màu",
+        "lời hứa",
+        "chăm chỉ"
+      ],
+      "contentFlags": [],
+      "credit": "Dân gian",
+      "status": "đã duyệt",
+      "review": {
+        "science": "approved",
+        "language": "approved",
+        "approvedBy": "người dùng (xác nhận bằng lời)",
+        "approvedOn": "2026-10-24"
+      }
+    },
+    {
+      "id": "chu-cuoi-cung-trang",
+      "title": "Chú Cuội cung trăng",
+      "type": "cổ tích",
+      "text": [
+        "Ngày xưa có chú Cuội làm nghề đốn củi. Một hôm, chú thấy một chú hổ con bị rắn cắn, nằm li bì không dậy nổi.",
+        "Hổ mẹ chạy đến, ngậm một nắm lá cây lạ, nhai nhỏ rồi đắp lên vết cắn. Chỉ lát sau, hổ con tỉnh lại, khỏe mạnh như cũ.",
+        "Cuội thấy lạ lắm. Chú nhổ cây thuốc quý ấy, đem về trồng bên gốc đa cạnh nhà.",
+        "Nhờ cây thuốc, Cuội chữa khỏi bệnh cho rất nhiều người trong làng. Ai cũng quý mến chú.",
+        "Cuội dặn vợ: Cây này quý lắm, nhớ đừng tưới nước bẩn vào gốc nhé.",
+        "Nhưng một hôm, vợ Cuội quên mất lời dặn, đổ nước bẩn vào gốc cây. Cây rung rinh, rồi từ từ bay lên trời.",
+        "Cuội chạy tới, vội níu lấy rễ cây. Cây cứ bay lên mãi, mang theo Cuội lên tận cung trăng.",
+        "Mỗi đêm rằm, nếu bé ngước lên nhìn trăng, có thể sẽ thấy chú Cuội ngồi dưới gốc cây đa, nhìn xuống làng quê."
+      ],
+      "themes": [
+        "trăng",
+        "mặt trăng",
+        "trung thu",
+        "cây đa",
+        "cây",
+        "hổ",
+        "cung trăng",
+        "đêm",
+        "con vật",
+        "cây thuốc"
+      ],
+      "contentFlags": [],
+      "credit": "Dân gian",
+      "status": "đã duyệt",
+      "review": {
+        "science": "approved",
+        "language": "approved",
+        "approvedBy": "người dùng (xác nhận bằng lời)",
+        "approvedOn": "2026-10-24"
+      }
+    },
+    {
+      "id": "tho-va-rua",
+      "title": "Thỏ và Rùa",
+      "type": "ngụ ngôn",
+      "text": [
+        "Ngày xưa, trong khu rừng nọ có một chú Thỏ chạy rất nhanh. Thỏ hay khoe khoang và chê bác Rùa đi chậm.",
+        "Một hôm, Rùa cười hiền và nói: Thỏ ơi, chúng ta thi chạy nhé!",
+        "Thỏ cười vang: Cậu mà đòi thi chạy với tớ à? Được thôi!",
+        "Tiếng hô vang lên, Thỏ vút đi như gió. Còn Rùa bước từng bước chậm rãi, không dừng lại.",
+        "Thỏ chạy một lúc đã ở rất xa. Nhìn lại không thấy Rùa đâu, Thỏ nghĩ: Rùa chậm thế, mình nghỉ một chút cũng được.",
+        "Thỏ nằm dưới gốc cây, và ngủ thiếp đi.",
+        "Rùa vẫn bò đều đều, từng bước một. Rùa đi qua chỗ Thỏ đang ngủ mà không hề dừng lại.",
+        "Khi Thỏ tỉnh dậy, Rùa đã gần tới đích. Thỏ chạy thật nhanh nhưng đã muộn mất rồi. Rùa về đích trước.",
+        "Thỏ xấu hổ nói: Tớ xin lỗi, tớ không nên chê cậu. Từ đó, Thỏ biết rằng ai chăm chỉ và kiên trì thì sẽ thành công."
+      ],
+      "themes": [
+        "con vật",
+        "thỏ",
+        "rùa",
+        "chạy thi",
+        "đua",
+        "chăm chỉ",
+        "kiên trì",
+        "khoe khoang",
+        "rừng"
+      ],
+      "contentFlags": [],
+      "credit": "Truyện ngụ ngôn Ê-dốp",
+      "status": "đã duyệt",
+      "review": {
+        "science": "approved",
+        "language": "approved",
+        "approvedBy": "người dùng (xác nhận bằng lời)",
+        "approvedOn": "2026-10-24"
+      }
+    },
+    {
+      "id": "coc-kien-troi",
+      "title": "Cóc kiện trời",
+      "type": "cổ tích",
+      "text": [
+        "Ngày xửa ngày xưa, trời hạn hán rất lâu, không có một giọt mưa. Cây cối khô héo, ruộng đồng nứt nẻ, các con vật đều khát nước.",
+        "Cóc thương muôn loài lắm. Cóc quyết định: Ta sẽ lên trời, xin Ngọc Hoàng cho mưa xuống.",
+        "Đường lên trời rất xa. Cóc rủ thêm Cua, Gấu, Cọp, Ong và Cáo cùng đi, vì đông bạn thì đỡ sợ hơn.",
+        "Đến cổng trời, Cóc đánh trống thật to: Tùng, tùng, tùng!",
+        "Ngọc Hoàng nghe tiếng trống, ngạc nhiên hỏi: Ai gõ trống giữa trời thế này?",
+        "Cóc bước lên, kể rằng dưới đất đã lâu không có mưa, cây khô, đất nứt, ai cũng khát. Cóc xin Ngọc Hoàng thương mà cho mưa.",
+        "Ngọc Hoàng nghe xong thì cảm động. Ngài thấy Cóc nhỏ bé mà dũng cảm, lại thương bạn bè như vậy.",
+        "Ngài nói: Ta sẽ cho mưa. Từ nay, khi nào cần mưa, con chỉ cần nghiến răng, ta nghe thấy sẽ cho mưa xuống.",
+        "Cóc vui mừng trở về. Chẳng bao lâu, mưa rơi ào ào, cây cối xanh tươi trở lại, muôn loài reo vui."
+      ],
+      "themes": [
+        "con vật",
+        "cóc",
+        "mưa",
+        "trời",
+        "hạn hán",
+        "cua",
+        "gấu",
+        "cọp",
+        "ong",
+        "cáo",
+        "bạn bè",
+        "dũng cảm"
+      ],
+      "contentFlags": [],
+      "credit": "Dân gian",
+      "status": "đã duyệt",
+      "review": {
+        "science": "approved",
+        "language": "approved",
+        "approvedBy": "người dùng (xác nhận bằng lời)",
+        "approvedOn": "2026-10-24"
+      }
+    },
+    {
+      "id": "su-tich-dua-hau",
+      "title": "Sự tích quả dưa hấu",
+      "type": "cổ tích",
+      "text": [
+        "Ngày xưa có một chàng trai tên là Mai An Tiêm, làm việc cho vua Hùng. Chàng rất chăm chỉ và tự hào về sức lao động của mình.",
+        "Một hôm, An Tiêm nói: Của cải của chúng ta là do chính tay mình làm ra.",
+        "Vua nghe vậy thì không hài lòng, liền cho đưa vợ chồng và con của An Tiêm ra một hòn đảo xa, chỉ có biển và cát.",
+        "Tưởng rằng sẽ vất vả lắm, nhưng An Tiêm không nản lòng. Chàng nói với vợ: Còn người là còn hy vọng, mình cố gắng nhé.",
+        "Một ngày, có một đàn chim lạ bay đến, thả xuống bãi cát những hạt đen nhỏ. Không lâu sau, những hạt ấy mọc thành dây xanh mướt.",
+        "Dây mọc ra những quả tròn, vỏ xanh. Bổ ra, bên trong đỏ tươi, mọng nước, ăn vừa ngọt vừa mát.",
+        "An Tiêm đặt tên là quả dưa hấu. Chàng trồng thêm thật nhiều, rồi đổi quả lấy gạo, lấy đồ dùng với các thuyền buôn đi qua.",
+        "Tin về quả lạ lan khắp nơi, đến tai vua Hùng. Vua nghe xong thì hiểu ra, cho đón gia đình An Tiêm trở về.",
+        "Từ đó, mỗi mùa hè, mọi người đều được thưởng thức những quả dưa hấu ngọt mát."
+      ],
+      "themes": [
+        "dưa hấu",
+        "trái cây",
+        "quả",
+        "hoa quả",
+        "chim",
+        "đảo",
+        "mùa hè",
+        "chăm chỉ",
+        "biển",
+        "hạt"
+      ],
+      "contentFlags": [],
+      "credit": "Dân gian",
+      "status": "đã duyệt",
+      "review": {
+        "science": "approved",
+        "language": "approved",
+        "approvedBy": "người dùng (xác nhận bằng lời)",
+        "approvedOn": "2026-10-24"
+      }
+    }
+  ]
+}

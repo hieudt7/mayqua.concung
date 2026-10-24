@@ -1,0 +1,2115 @@
+{
+ "_note": "Thơ và đồng dao cho bé nghe, lấy từ file PDF người dùng cung cấp. Người dùng cho biết đã xin được phép sử dụng file này (xác nhận bằng lời; licenseRef cần được điền). Đồng dao (dân gian) lưu đủ lời đã đối chiếu với ảnh trang. Thơ có tác giả hiện CHƯA lưu lời, chỉ có thông tin và mô tả bằng lời riêng. activities: các trang trò chơi và kể chuyện theo tranh (mô tả bằng lời riêng). shortStories: 17 truyện ngắn trong sách, chỉ lưu tóm tắt bằng lời riêng. Sách này không có mục ca dao riêng. Tất cả CHƯA DUYỆT. Văn bản OCR thô nằm ngoài repo.",
+ "categories": [
+  "đồng dao",
+  "thơ",
+  "ca dao"
+ ],
+ "entries": [
+  {
+   "id": "nho-on",
+   "title": "Nhớ ơn",
+   "type": "đồng dao",
+   "text": [
+    "Ăn một bát cơm",
+    "Nhớ người cày ruộng",
+    "Ăn đĩa rau muống",
+    "Nhớ người đào ao",
+    "Ăn một quả đào",
+    "Nhớ người vun gốc",
+    "Ăn một con ốc",
+    "Nhớ người đi mò",
+    "Sang đò",
+    "Nhớ người chèo chống",
+    "Nằm võng",
+    "Nhớ người mắc dây",
+    "Đứng mát gốc cây",
+    "Nhớ người trồng trọt."
+   ],
+   "themes": [
+    "biết ơn",
+    "ăn uống",
+    "nghề nông"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 6,
+    "pdfPage": 7
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "con-voi-con-voi",
+   "title": "Con voi con voi",
+   "type": "đồng dao",
+   "text": [
+    "Con voi con voi",
+    "Cái vòi đi trước",
+    "Hai chân trước đi trước",
+    "Hai chân sau đi sau",
+    "Còn cái đuôi đi sau rốt.",
+    "Tôi xin kể nốt",
+    "Câu chuyện con voi:",
+    "Con voi con voi..."
+   ],
+   "themes": [
+    "con vật",
+    "voi"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 9,
+    "pdfPage": 9
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Sách in 'vỏi'; chuẩn hóa thành 'voi' cho dễ đọc."
+  },
+  {
+   "id": "denh-denh-dang-dang",
+   "title": "Dềnh dềnh dàng dàng",
+   "type": "đồng dao",
+   "text": [
+    "Dềnh dềnh dàng dàng",
+    "Ba gang chiếu trải",
+    "Xích lại cho gần",
+    "Một người hai chân",
+    "Hai người bốn chân",
+    "Ba người sáu chân",
+    "Bốn người tám chân",
+    "Năm người mười chân",
+    "Chân gầy chân béo",
+    "Chân nào khéo léo",
+    "Dệt vải cho bà",
+    "Vải hoa vải trắng",
+    "Đến mai trời nắng",
+    "Đem vải ra phơi",
+    "Đến mốt đẹp trời",
+    "Đem ra may áo",
+    "Dềnh dềnh dàng dàng."
+   ],
+   "themes": [
+    "đếm",
+    "dệt vải",
+    "gia đình"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 10,
+    "pdfPage": 10
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "dung-dang-dung-de",
+   "title": "Dung dăng dung dẻ",
+   "type": "đồng dao",
+   "text": [
+    "Dung dăng dung dẻ",
+    "Dắt trẻ đi chơi",
+    "Đến cửa nhà trời",
+    "Lạy cậu lạy mợ",
+    "Cho cháu về quê",
+    "Cho dê đi học",
+    "Cho cóc ở nhà",
+    "Cho gà bới bếp",
+    "Ù à ù ập",
+    "Ngồi sập xuống đây."
+   ],
+   "themes": [
+    "trò chơi",
+    "con vật"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": true,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 12,
+    "pdfPage": 12
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "playHint": "Các bé nắm tay thành hàng ngang, vừa đi vừa đung đưa tay theo nhịp; đến câu 'Ngồi sập xuống đây' thì cùng ngồi xuống một lát rồi đứng lên đi tiếp."
+  },
+  {
+   "id": "di-cau-di-quan",
+   "title": "Đi cầu đi quán",
+   "type": "đồng dao",
+   "text": [
+    "Đi cầu đi quán",
+    "Đi bán lợn con",
+    "Đi mua cái xoong",
+    "Đem về đun nấu",
+    "Mua quả dưa hấu",
+    "Về biếu ông bà",
+    "Mua một đàn gà",
+    "Về cho ăn thóc",
+    "Mua lược chải tóc",
+    "Mua cặp gài đầu",
+    "Đi mau về mau",
+    "Kẻo trời sắp tối."
+   ],
+   "themes": [
+    "đi chợ",
+    "gia đình",
+    "con vật"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 13,
+    "pdfPage": 13
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ech-o-duoi-ao",
+   "title": "Ếch ở dưới ao",
+   "type": "đồng dao",
+   "text": [
+    "Ếch ở dưới ao",
+    "Vừa ngớt mưa rào",
+    "Nhảy ra bì bõm",
+    "Ếch kêu: “Ộp ộp”",
+    "Ếch kêu: “Ặp ặp”",
+    "",
+    "Thấy bác đi câu",
+    "Rủ nhau trốn mau",
+    "Ếch kêu: “Ộp ộp”",
+    "Ếch kêu: “Ặp ặp”."
+   ],
+   "themes": [
+    "con vật",
+    "ếch",
+    "mưa"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 14,
+    "pdfPage": 14
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ganh-ganh-gong-gong",
+   "title": "Gánh gánh gồng gồng",
+   "type": "đồng dao",
+   "text": [
+    "Gánh gánh gồng gồng",
+    "Gánh sông gánh núi",
+    "Gánh củi gánh cành",
+    "Ta chạy cho nhanh",
+    "Về xây nhà bếp",
+    "Nấu nồi cơm nếp",
+    "Chia ra năm phần",
+    "Một phần cho mẹ",
+    "Một phần cho cha",
+    "Một phần cho bà",
+    "Một phần cho chị",
+    "Một phần cho anh",
+    "Ta chạy cho nhanh",
+    "Về xây nhà bếp",
+    "Nấu nồi cơm nếp..."
+   ],
+   "themes": [
+    "gia đình",
+    "nấu ăn",
+    "đếm"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 16,
+    "pdfPage": 16
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ve-chim",
+   "title": "Vè chim",
+   "type": "đồng dao",
+   "text": [
+    "Hay chạy lon xon",
+    "Là gà mới nở",
+    "Vừa đi vừa nhảy",
+    "Là em sáo xinh",
+    "Hay nói linh tinh",
+    "Là con liếu điếu",
+    "Hay nghịch hay tếu",
+    "Là cậu chìa vôi",
+    "Hay chao đớp mồi",
+    "Là chim chèo bẻo",
+    "Tính hay mách lẻo",
+    "Thím khách trước nhà",
+    "Hay nhặt lân la",
+    "Là bà chim sẻ",
+    "Có tình có nghĩa",
+    "Là mẹ chim sâu",
+    "Giục hè đến mau",
+    "Là cô tu hú",
+    "Nhấp nhem buồn ngủ",
+    "Là bác cú mèo..."
+   ],
+   "themes": [
+    "con vật",
+    "chim",
+    "câu đố"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 18,
+    "pdfPage": 18
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Bài trải trên hai trang sách (18-19)."
+  },
+  {
+   "id": "keo-cua-lua-xe",
+   "title": "Kéo cưa lừa xẻ",
+   "type": "đồng dao",
+   "text": [
+    "Kéo cưa lừa xẻ",
+    "Ông thợ nào khỏe",
+    "Thì ăn cơm vua",
+    "Ông thợ nào thua",
+    "Thì về bú mẹ.",
+    "",
+    "Kéo cưa lừa kít",
+    "Làm ít ăn nhiều",
+    "Nằm đâu ngủ đấy",
+    "Nó lấy mất cưa",
+    "Lấy gì mà kéo."
+   ],
+   "themes": [
+    "nghề thợ",
+    "trò chơi"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 20,
+    "pdfPage": 20
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "lay-troi-mua-xuong",
+   "title": "Lạy trời mưa xuống",
+   "type": "đồng dao",
+   "text": [
+    "Lạy trời mưa xuống",
+    "Lấy nước tôi uống",
+    "Lấy ruộng tôi cày",
+    "Lấy đầy bát cơm",
+    "Lấy rơm đun bếp",
+    "Lấy nếp nấu xôi",
+    "Lấy vôi ăn trầu",
+    "Lấy bậu về ôm",
+    "Lấy nơm đơm cá",
+    "Lấy rá vo gạo",
+    "Lấy dao thái thịt",
+    "Lấy liếp làm nhà",
+    "Lấy hoa về cúng",
+    "Lấy thúng đựng tiền",
+    "Lấy tiên làm vợ",
+    "Lấy chợ bán đồ",
+    "Lấy ngô nuôi lợn..."
+   ],
+   "themes": [
+    "mưa",
+    "nghề nông",
+    "đồ vật"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [
+    "chuyện người lớn nhẹ"
+   ],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 22,
+    "pdfPage": 22
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Có hai câu nói chuyện lấy vợ ('bậu', 'tiên làm vợ'); nên cân nhắc khi đọc cho bé nhỏ."
+  },
+  {
+   "id": "meo-duoi-chuot",
+   "title": "Mèo đuổi chuột",
+   "type": "đồng dao",
+   "text": [
+    "Mời bạn lại đây",
+    "Tay nắm chặt tay",
+    "Đứng thành vòng rộng",
+    "Chuột luồn lỗ hổng",
+    "Mèo đuổi đằng sau",
+    "Chuột cố chạy mau",
+    "Trốn đâu cho thoát",
+    "Thế rồi chú chuột",
+    "Lại hóa vai mèo",
+    "Co cẳng đuổi theo",
+    "Bắt mèo hóa chuột."
+   ],
+   "themes": [
+    "trò chơi",
+    "con vật",
+    "mèo",
+    "chuột"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": true,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 24,
+    "pdfPage": 24
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "playHint": "Các bé đứng thành vòng rộng, giơ tay cao làm hang. Hai bạn đóng vai mèo và chuột; chuột chạy luồn qua các hang, mèo đuổi và chạm tay vào chuột. Bị chạm thì hai bạn đổi vai; chuột chạy được hai vòng mà chưa bị bắt thì mèo thua."
+  },
+  {
+   "id": "mot-tay-dep",
+   "title": "Một tay đẹp",
+   "type": "đồng dao",
+   "text": [
+    "Một tay đẹp",
+    "Hai tay đẹp",
+    "Ba tay đẹp",
+    "Tay dệt vải",
+    "Tay vãi rau",
+    "Tay buông câu",
+    "Tay chặt củi",
+    "Tay đắp núi",
+    "Tay đào sông",
+    "Tay cạo lông",
+    "Tay mổ lợn",
+    "Tay bắt vượn",
+    "Tay bắt voi",
+    "Tay bẻ roi",
+    "Tay đánh hổ..."
+   ],
+   "themes": [
+    "đôi tay",
+    "nghề",
+    "đếm"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [
+    "bạo lực nhẹ"
+   ],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 26,
+    "pdfPage": 26
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Có các câu mổ lợn, bắt voi, đánh hổ (nhẹ, liệt kê việc tay làm)."
+  },
+  {
+   "id": "nu-na-nu-nong",
+   "title": "Nu na nu nống",
+   "type": "đồng dao",
+   "text": [
+    "Nu na nu nống",
+    "Đánh trống phất cờ",
+    "Mở cuộc thi đua",
+    "Thi chân đẹp đẽ",
+    "Chân ai sạch sẽ",
+    "Gót đỏ hồng hào",
+    "Không bẩn tí nào",
+    "Được vào đánh trống."
+   ],
+   "themes": [
+    "trò chơi",
+    "đôi chân",
+    "đếm"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": true,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 27,
+    "pdfPage": 27
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "playHint": "Từ 6 đến 8 bé ngồi thành hàng, duỗi chân, tay cầm tay. Vừa đọc vừa gõ nhẹ vào từng chân theo từng tiếng, bắt đầu từ bạn đầu hàng rồi quay ngược lại. Chân nào gặp tiếng 'trống' thì co lại; ai co đủ hai chân trước thì về nhất, bạn còn lại cuối cùng là người thua; sau đó chơi lại."
+  },
+  {
+   "id": "nghe-bau-nghe-ban",
+   "title": "Nghé bầu nghé bạn",
+   "type": "đồng dao",
+   "text": [
+    "Nghé bầu nghé bạn",
+    "Trâu cày ruộng cạn",
+    "Mẹ cày ruộng sâu",
+    "Lúa tốt bằng đầu",
+    "Cò bay thẳng cánh",
+    "Một sào năm gánh",
+    "Một mẫu năm trăm",
+    "Một bông lúa chăm",
+    "Một trăm hạt thóc",
+    "Hạt bằng đấu bảy",
+    "Hạt bằng đấu ba",
+    "Hạt bằng trứng gà",
+    "Hạt bằng trứng vịt",
+    "Hạt bằng trái mít",
+    "Hạt bằng bình vôi",
+    "Hạt nào vỡ đôi",
+    "Bằng nồi gánh nước",
+    "Nghé ơi..."
+   ],
+   "themes": [
+    "trâu",
+    "lúa",
+    "nghề nông"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 28,
+    "pdfPage": 28
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ve-hoa",
+   "title": "Vè hoa",
+   "type": "đồng dao",
+   "text": [
+    "Nghe vẻ nghe ve",
+    "Nghe vè cái hoa",
+    "Tháng Ba nắng lắm",
+    "Nước biển mặn mòi",
+    "Vác mai đi soi",
+    "Là bông hoa giếng",
+    "Hay bay hay liệng",
+    "Là hoa chim chim",
+    "Xuống nước mà chìm",
+    "Là bông hoa đá",
+    "Bầu bạn cùng cá",
+    "Là hoa san hô",
+    "Cạo đầu đi tu",
+    "Là hoa bông bụt",
+    "Khói bay nghi ngút",
+    "Là hoa hoắc hương",
+    "Động chút đã hờn",
+    "Là hoa xấu hổ."
+   ],
+   "themes": [
+    "hoa",
+    "câu đố"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 30,
+    "pdfPage": 30
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Bài in hai cột; thứ tự đọc từ cột trái sang cột phải."
+  },
+  {
+   "id": "ong-tien-ong-tien",
+   "title": "Ông tiền ông tiên",
+   "type": "đồng dao",
+   "text": [
+    "Ông tiền ông tiên",
+    "Ông có đồng tiền",
+    "Ông dắt mái tai",
+    "Ông cài lưng khố",
+    "Ông ra hàng phố",
+    "Ông mua miếng trầu",
+    "Ông nhai tóp tép",
+    "Ông mua con tép",
+    "Về nhà ăn cơm",
+    "Ông mua mớ rơm",
+    "Về nhà ông thổi",
+    "Ông mua cái chổi",
+    "Về ông quét nhà",
+    "Ông mua con gà",
+    "Về cho ăn thóc",
+    "Ông mua con cóc",
+    "Về thả gậm giường",
+    "Ông mua nén hương",
+    "Về nhà cúng cụ."
+   ],
+   "themes": [
+    "đi chợ",
+    "đồ vật",
+    "con vật"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 32,
+    "pdfPage": 32
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Bài in hai cột; thứ tự đọc từ cột trái sang cột phải. Sách in tên bài 'Ông tiền ông tiên' (nhiều bản dân gian ghi 'Ông tiên ông tiên' hoặc khác)."
+  },
+  {
+   "id": "ong-sao-ong-sao",
+   "title": "Ông sảo ông sao",
+   "type": "đồng dao",
+   "text": [
+    "Ông sảo ông sao",
+    "Ông vào cửa sổ",
+    "Ông ở với tôi",
+    "Ông ngồi lên chiếu",
+    "Tôi biếu củ khoai",
+    "Ông nhai nhóp nhép",
+    "Cái tôm cái tép",
+    "Ông ghém với rau",
+    "Ăn mau chóng lớn",
+    "Ông ngồi dậy",
+    "Ông về trời."
+   ],
+   "themes": [
+    "ngôi sao",
+    "ăn uống"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 34,
+    "pdfPage": 34
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "quac-quac-quac-quac",
+   "title": "Quặc quặc quạc quạc",
+   "type": "đồng dao",
+   "text": [
+    "Quặc quặc quạc quạc",
+    "Con vịt con vạc",
+    "Có thương em tao",
+    "Thì lội xuống ao",
+    "Bắt ba con ốc",
+    "Thì lội xuống rộc",
+    "Bắt năm con rô",
+    "Thì lội xuống hồ",
+    "Bắt mười con riếc."
+   ],
+   "themes": [
+    "con vật",
+    "vịt",
+    "ao hồ"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 35,
+    "pdfPage": 35
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ri-ra-ri-ra",
+   "title": "Rì rà rì rà",
+   "type": "đồng dao",
+   "text": [
+    "Rì rà rì rà",
+    "Đội nhà đi chơi",
+    "Đến khi tối trời",
+    "Úp nhà đi ngủ",
+    "Khi mặt trời mọc",
+    "Lại thò đầu ra",
+    "Rì rà rì rà."
+   ],
+   "themes": [
+    "con vật",
+    "ngủ"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 36,
+    "pdfPage": 36
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Sách in 'lú (mọc)'; chuẩn hóa thành 'mọc'. Lời không nêu tên con vật; tranh minh họa trong sách là con rùa."
+  },
+  {
+   "id": "sao-sau-la-cau-sao-den",
+   "title": "Sáo sậu là cậu sáo đen",
+   "type": "đồng dao",
+   "text": [
+    "Sáo sậu là cậu sáo đen",
+    "Sáo đen là em sáo đá",
+    "Sáo đá là má bồ nông",
+    "Bồ nông là ông ác là",
+    "Ác là là bà tu hú",
+    "Tu hú là chú chim ri",
+    "Chim ri là dì chim xanh",
+    "Chim xanh là anh cò bợ",
+    "Cò bợ là vợ thằng Ngô",
+    "Thằng Ngô là cô sáo sậu",
+    "Sáo sậu là cậu sáo đen",
+    "Đánh trống thổi kèn đưa ma sáo sậu."
+   ],
+   "themes": [
+    "con vật",
+    "chim",
+    "họ hàng"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [
+    "nhắc đám ma nhẹ"
+   ],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 37,
+    "pdfPage": 37
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Câu cuối nhắc việc đưa ma; có thể bỏ khi đọc cho bé nhỏ. OCR đọc 'bô nông' đã sửa thành 'bồ nông' theo ảnh."
+  },
+  {
+   "id": "con-cong-hay-mua",
+   "title": "Con công hay múa",
+   "type": "đồng dao",
+   "text": [
+    "Tập tầm vông",
+    "Con công hay múa",
+    "Nó múa làm sao",
+    "Nó rụt cổ vào",
+    "Nó xòe cánh ra",
+    "Nó đậu cành đa",
+    "Nó kêu ríu rít",
+    "Nó đậu cành mít",
+    "Nó kêu vịt chè",
+    "Nó đậu cành tre",
+    "Kêu bè rau muống",
+    "Nó đậu dưới ruộng",
+    "Nó kêu tầm vông."
+   ],
+   "themes": [
+    "con vật",
+    "chim công"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 38,
+    "pdfPage": 38
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Bài in hai cột; thứ tự đọc từ cột trái sang cột phải."
+  },
+  {
+   "id": "tha-dia-ba-ba",
+   "title": "Thả đỉa ba ba",
+   "type": "đồng dao",
+   "text": [
+    "Thả đỉa ba ba",
+    "Chớ bắt đàn bà",
+    "Phải tội đàn ông",
+    "Cơm trắng như bông",
+    "Gạo tiền như nước",
+    "Đổ mắm đổ muối",
+    "Đổ chuối hạt tiêu",
+    "Đổ niêu nước chè",
+    "Đổ vào nhà nào",
+    "Nhà ấy phải chịu."
+   ],
+   "themes": [
+    "trò chơi",
+    "con vật"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 39,
+    "pdfPage": 39
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "thang-cuoi",
+   "title": "Thằng Cuội",
+   "type": "đồng dao",
+   "text": [
+    "Thằng Cuội ngồi gốc cây đa",
+    "Để trâu ăn lúa... gọi cha ời ời",
+    "Cha còn cắt cỏ trên đồi",
+    "Mẹ còn cưỡi ngựa đi mời quan viên.",
+    "Ông thì cầm bút, cầm nghiên",
+    "Ông thì cầm tiền đi chuộc lá đa."
+   ],
+   "themes": [
+    "chú Cuội",
+    "gia đình"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 40,
+    "pdfPage": 40
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "u-a-u-ap",
+   "title": "Ù à ù ập",
+   "type": "đồng dao",
+   "text": [
+    "Ù à ù ập",
+    "Bắt chập lá tre",
+    "Bắt đè lá muống",
+    "Bắt cuống lên hoa",
+    "Bắt gà mổ thóc",
+    "Bắt học cho thông",
+    "Cày đồng cho sớm",
+    "Nuôi lợn cho chăm",
+    "Nuôi tằm cho rỗi",
+    "Dệt cửi cho mau",
+    "Cái lờ thả cá",
+    "Cái ná bắn chim",
+    "Cây kim may áo..."
+   ],
+   "themes": [
+    "nghề nông",
+    "lời ru"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 42,
+    "pdfPage": 42
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "up-la-khoai",
+   "title": "Úp lá khoai",
+   "type": "đồng dao",
+   "text": [
+    "Úp lá khoai",
+    "Mười hai chong chóng",
+    "Đứa mặc áo trắng",
+    "Đứa mặc áo đen",
+    "Đứa xách lồng đèn",
+    "Đứa cầm ống thụt",
+    "Thụt ra, thụt vô",
+    "Thụt nhằm bụi chuối."
+   ],
+   "themes": [
+    "đếm",
+    "trò chơi"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 43,
+    "pdfPage": 43
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ve-noi-nguoc",
+   "title": "Vè nói ngược",
+   "type": "đồng dao",
+   "text": [
+    "Ve vẻ vè ve",
+    "Cái vè nói ngược",
+    "Non cao đầy nước",
+    "Đáy biển đầy cây",
+    "Dưới đất lắm mây",
+    "Trên trời lắm cỏ",
+    "Người thì có mỏ",
+    "Chim thì có mồm",
+    "Thẳng như lưng tôm",
+    "Cong như cán cuốc",
+    "Thơm nhất là ruốc",
+    "Hôi nhất là hương",
+    "Đặc như ống bương",
+    "Rỗng như ruột gỗ",
+    "Chó thì hay mổ",
+    "Gà hay liếm la",
+    "Xù xì quả cà",
+    "Trơn như quả mít",
+    "Meo meo là vịt",
+    "Quạc quạc là mèo",
+    "Trâu thì hay trèo",
+    "Sóc thì lội nước..."
+   ],
+   "themes": [
+    "nói ngược",
+    "con vật"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 44,
+    "pdfPage": 44
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Bài in hai cột; thứ tự đọc từ cột trái sang cột phải. Bài nói ngược nên người lớn nên giải thích cho bé đây là chuyện đùa."
+  },
+  {
+   "id": "xia-ca-me",
+   "title": "Xỉa cá mè",
+   "type": "đồng dao",
+   "text": [
+    "Xỉa cá mè",
+    "Đè cá chép",
+    "Tay nào đẹp",
+    "Đi bẻ ngô",
+    "Tay nào to",
+    "Đi dỡ củi",
+    "Tay nào nhỏ",
+    "Hái đậu đen",
+    "Tay lọ lem",
+    "Ở nhà mà rửa."
+   ],
+   "themes": [
+    "trò chơi",
+    "đôi tay"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 46,
+    "pdfPage": 46
+   },
+   "textVerified": "Đã đối chiếu từng dòng với ảnh trang sách (OCR rồi xem lại bằng mắt).",
+   "rights": {
+    "kind": "dân gian",
+    "note": "Đồng dao là thơ ca truyền miệng dân gian (theo chính lời giới thiệu của sách). Chỉ lấy lời bài; không lấy minh họa, lời hướng dẫn trò chơi của sách (đã viết lại bằng lời riêng) hay bố cục của sách. Sách là bản biên soạn của Hải Minh, NXB Phụ Nữ; cần xác nhận giấy phép sử dụng bản biên soạn.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ong-mat-troi-ong-anh",
+   "title": "Ông Mặt trời óng ánh",
+   "author": "Ngô Thị Bích Hiên",
+   "type": "thơ",
+   "text": null,
+   "descriptionOwnWords": "Mẹ con đi dưới nắng, bóng hai mẹ con dắt nhau trên đường; ông Mặt trời và bé cùng cười.",
+   "themes": [
+    "mặt trời",
+    "mẹ con"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 52,
+    "pdfPage": 51
+   },
+   "rights": {
+    "kind": "tác phẩm có tác giả",
+    "holder": "Ngô Thị Bích Hiên",
+    "note": "Bài thơ có tác giả nên chưa lưu lời. Chỉ dùng được khi có giấy phép của tác giả hoặc người giữ bản quyền. Nếu muốn dùng làm nội dung đọc cho bé, cần liên hệ nhà xuất bản hoặc tác giả.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "textStored": false,
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "dat-va-hoa",
+   "title": "Đất và hoa",
+   "author": "Nguyễn Thị Quyến",
+   "type": "thơ",
+   "text": null,
+   "descriptionOwnWords": "Bé hỏi mẹ ai đã nhuộm màu cho các loài hoa; câu trả lời là đất, lặng lẽ làm việc ấy.",
+   "themes": [
+    "hoa",
+    "màu sắc",
+    "đất"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 53,
+    "pdfPage": 52
+   },
+   "rights": {
+    "kind": "tác phẩm có tác giả",
+    "holder": "Nguyễn Thị Quyến",
+    "note": "Bài thơ có tác giả nên chưa lưu lời. Chỉ dùng được khi có giấy phép của tác giả hoặc người giữ bản quyền. Nếu muốn dùng làm nội dung đọc cho bé, cần liên hệ nhà xuất bản hoặc tác giả.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "textStored": false,
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "hoa-ket-trai",
+   "title": "Hoa kết trái",
+   "author": "Thu Hà",
+   "type": "thơ",
+   "text": null,
+   "descriptionOwnWords": "Các loài hoa nhỏ, màu sắc rực rỡ; vì yêu mọi người nên hoa kết thành quả.",
+   "themes": [
+    "hoa",
+    "quả"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 54,
+    "pdfPage": 53
+   },
+   "rights": {
+    "kind": "tác phẩm có tác giả",
+    "holder": "Thu Hà",
+    "note": "Bài thơ có tác giả nên chưa lưu lời. Chỉ dùng được khi có giấy phép của tác giả hoặc người giữ bản quyền. Nếu muốn dùng làm nội dung đọc cho bé, cần liên hệ nhà xuất bản hoặc tác giả.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "textStored": false,
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "chom-thu",
+   "title": "Chớm thu",
+   "author": "Trần Đăng Khoa",
+   "type": "thơ",
+   "text": null,
+   "descriptionOwnWords": "Trời bắt đầu sang thu: mây trắng phai dần, mưa thưa, gió heo may.",
+   "themes": [
+    "mùa thu",
+    "thời tiết"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 55,
+    "pdfPage": 54
+   },
+   "rights": {
+    "kind": "tác phẩm có tác giả",
+    "holder": "Trần Đăng Khoa",
+    "note": "Bài thơ có tác giả nên chưa lưu lời. Chỉ dùng được khi có giấy phép của tác giả hoặc người giữ bản quyền. Nếu muốn dùng làm nội dung đọc cho bé, cần liên hệ nhà xuất bản hoặc tác giả.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "textStored": false,
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ai-day-som",
+   "title": "Ai dậy sớm",
+   "author": "Võ Quảng",
+   "type": "thơ",
+   "text": null,
+   "descriptionOwnWords": "Ai dậy sớm sẽ thấy cả đất trời đang chờ đón mình.",
+   "themes": [
+    "buổi sáng",
+    "thiên nhiên"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 56,
+    "pdfPage": 55
+   },
+   "rights": {
+    "kind": "tác phẩm có tác giả",
+    "holder": "Võ Quảng",
+    "note": "Bài thơ có tác giả nên chưa lưu lời. Chỉ dùng được khi có giấy phép của tác giả hoặc người giữ bản quyền. Nếu muốn dùng làm nội dung đọc cho bé, cần liên hệ nhà xuất bản hoặc tác giả.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "textStored": false,
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "may",
+   "title": "Mây",
+   "author": "Nguyễn Hoàng Sơn",
+   "type": "thơ",
+   "text": null,
+   "descriptionOwnWords": "Mây đổi màu, đổi hình theo gió; mây là con của nước, đi học trên trời rồi nhớ mẹ mà rơi thành mưa.",
+   "themes": [
+    "mây",
+    "mưa"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 57,
+    "pdfPage": 56
+   },
+   "rights": {
+    "kind": "tác phẩm có tác giả",
+    "holder": "Nguyễn Hoàng Sơn",
+    "note": "Bài thơ có tác giả nên chưa lưu lời. Chỉ dùng được khi có giấy phép của tác giả hoặc người giữ bản quyền. Nếu muốn dùng làm nội dung đọc cho bé, cần liên hệ nhà xuất bản hoặc tác giả.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "textStored": false,
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "cau-vong",
+   "title": "Cầu vồng",
+   "author": "Nhược Thủy",
+   "type": "thơ",
+   "text": null,
+   "descriptionOwnWords": "Sau cơn mưa rào có chiếc cầu vồng nhiều màu; bé tò mò hỏi ai đã vẽ nên.",
+   "themes": [
+    "cầu vồng",
+    "màu sắc",
+    "mưa"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 58,
+    "pdfPage": 57
+   },
+   "rights": {
+    "kind": "tác phẩm có tác giả",
+    "holder": "Nhược Thủy",
+    "note": "Bài thơ có tác giả nên chưa lưu lời. Chỉ dùng được khi có giấy phép của tác giả hoặc người giữ bản quyền. Nếu muốn dùng làm nội dung đọc cho bé, cần liên hệ nhà xuất bản hoặc tác giả.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "textStored": false,
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "tro-chuyen",
+   "title": "Trò chuyện",
+   "author": "Trung Hiếu",
+   "type": "thơ",
+   "text": null,
+   "descriptionOwnWords": "Mây, lá và đất kể chuyện với nhau và với bé; bé nghe rồi ngủ ngon.",
+   "themes": [
+    "thiên nhiên",
+    "giấc ngủ"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 59,
+    "pdfPage": 58
+   },
+   "rights": {
+    "kind": "tác phẩm có tác giả",
+    "holder": "Trung Hiếu",
+    "note": "Bài thơ có tác giả nên chưa lưu lời. Chỉ dùng được khi có giấy phép của tác giả hoặc người giữ bản quyền. Nếu muốn dùng làm nội dung đọc cho bé, cần liên hệ nhà xuất bản hoặc tác giả.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "textStored": false,
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "thi-tham",
+   "title": "Thì thầm",
+   "author": "Phùng Ngọc Hùng",
+   "type": "thơ",
+   "text": null,
+   "descriptionOwnWords": "Gió, lá, hoa, ong bướm và sao trời thì thầm với nhau.",
+   "themes": [
+    "thiên nhiên",
+    "âm thanh"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 60,
+    "pdfPage": 59
+   },
+   "rights": {
+    "kind": "tác phẩm có tác giả",
+    "holder": "Phùng Ngọc Hùng",
+    "note": "Bài thơ có tác giả nên chưa lưu lời. Chỉ dùng được khi có giấy phép của tác giả hoặc người giữ bản quyền. Nếu muốn dùng làm nội dung đọc cho bé, cần liên hệ nhà xuất bản hoặc tác giả.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "textStored": false,
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "thang-ba",
+   "title": "Tháng Ba",
+   "author": "Đặng Vương Hưng",
+   "type": "thơ",
+   "text": null,
+   "descriptionOwnWords": "Một ngày tháng Ba ở làng quê: tiếng chim, hoa gạo rụng, đồng lúa xanh, cò trắng, rồi cơn mưa rào.",
+   "themes": [
+    "mùa xuân",
+    "làng quê",
+    "con vật"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 61,
+    "pdfPage": 60
+   },
+   "rights": {
+    "kind": "tác phẩm có tác giả",
+    "holder": "Đặng Vương Hưng",
+    "note": "Bài thơ có tác giả nên chưa lưu lời. Chỉ dùng được khi có giấy phép của tác giả hoặc người giữ bản quyền. Nếu muốn dùng làm nội dung đọc cho bé, cần liên hệ nhà xuất bản hoặc tác giả.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "textStored": false,
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "meo-con-di-hoc",
+   "title": "Mèo con đi học",
+   "author": "Phan Thị Vàng Anh",
+   "type": "thơ",
+   "text": null,
+   "descriptionOwnWords": "Mèo con đi học trong buổi sáng nắng, chỉ mang theo một cái bút và một mẩu bánh mì.",
+   "themes": [
+    "con vật",
+    "mèo",
+    "đi học"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 64,
+    "pdfPage": 63
+   },
+   "rights": {
+    "kind": "tác phẩm có tác giả",
+    "holder": "Phan Thị Vàng Anh",
+    "note": "Bài thơ có tác giả nên chưa lưu lời. Chỉ dùng được khi có giấy phép của tác giả hoặc người giữ bản quyền. Nếu muốn dùng làm nội dung đọc cho bé, cần liên hệ nhà xuất bản hoặc tác giả.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "textStored": false,
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "chim-sau",
+   "title": "Chim sâu",
+   "author": "Phong Thu",
+   "type": "thơ",
+   "text": null,
+   "descriptionOwnWords": "Chim sâu nhỏ bé chăm chỉ bắt sâu cho lá; cây yêu chim nên nở hoa chào chim.",
+   "themes": [
+    "con vật",
+    "chim",
+    "cây cối"
+   ],
+   "ageFit": "3-5",
+   "contentFlags": [],
+   "isGame": false,
+   "source": {
+    "book": "Đồng dao - Thơ - Truyện cho bé tập nói (Hải Minh biên soạn, T-Books minh họa, NXB Phụ Nữ)",
+    "file": ".docs/Brain/Đồng Dao/Đồng dao cho bé tập nói.pdf",
+    "bookPage": 65,
+    "pdfPage": 64
+   },
+   "rights": {
+    "kind": "tác phẩm có tác giả",
+    "holder": "Phong Thu",
+    "note": "Bài thơ có tác giả nên chưa lưu lời. Chỉ dùng được khi có giấy phép của tác giả hoặc người giữ bản quyền. Nếu muốn dùng làm nội dung đọc cho bé, cần liên hệ nhà xuất bản hoặc tác giả.",
+    "permission": {
+     "statedBy": "người dùng",
+     "statement": "Người dùng cho biết đã xin được phép sử dụng file sách này (xác nhận bằng lời).",
+     "licenseRef": null
+    }
+   },
+   "textStored": false,
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  }
+ ],
+ "activities": [
+  {
+   "id": "tim-bong-hoa-giong",
+   "title": "Tìm bông hoa giống hệt",
+   "skill": "quan sát",
+   "pdfPage": 61,
+   "descriptionOwnWords": "Bé nhìn bông hoa mẫu rồi tìm bông hoa giống hệt trong vườn hoa."
+  },
+  {
+   "id": "ke-cac-mua",
+   "title": "Kể các mùa",
+   "skill": "nhận biết",
+   "pdfPage": 62,
+   "descriptionOwnWords": "Bé chỉ ra mùa xuân, hè, thu, đông trong tranh và kể mỗi mùa có những gì; ai kể được nhiều hơn thì thắng."
+  },
+  {
+   "id": "nho-do-vat",
+   "title": "Nhớ đồ vật",
+   "skill": "ghi nhớ",
+   "pdfPage": 65,
+   "descriptionOwnWords": "Bé quan sát và nhớ một số đồ vật rồi tìm chúng trong bức tranh bên cạnh."
+  },
+  {
+   "id": "goi-ten-nghe",
+   "title": "Gọi tên nghề nghiệp",
+   "skill": "quan sát",
+   "pdfPage": 66,
+   "descriptionOwnWords": "Bé nhìn các bức tranh và gọi đúng tên nghề nghiệp của từng người."
+  },
+  {
+   "id": "tim-bay-diem-khac",
+   "title": "Tìm 7 điểm khác nhau",
+   "skill": "quan sát",
+   "pdfPage": 93,
+   "descriptionOwnWords": "Bé so sánh hai bức tranh và tìm ra bảy điểm khác nhau."
+  },
+  {
+   "id": "giup-rua-tim-duong",
+   "title": "Giúp Rùa tìm đường",
+   "skill": "quan sát",
+   "pdfPage": 94,
+   "descriptionOwnWords": "Bé giúp bạn Rùa hay quên đường tìm lối đến nhà bạn Sên."
+  },
+  {
+   "id": "ke-chuyen-gio-bac",
+   "title": "Kể chuyện theo tranh: Gió Bắc và Mặt Trời",
+   "skill": "kể chuyện",
+   "pdfPage": 78,
+   "descriptionOwnWords": "Bé sắp xếp bốn bức tranh theo đúng thứ tự của truyện rồi kể lại."
+  },
+  {
+   "id": "ke-chuyen-moi-nguoi-mot-viec",
+   "title": "Kể chuyện theo tranh: Mỗi người một việc",
+   "skill": "kể chuyện",
+   "pdfPage": 105,
+   "descriptionOwnWords": "Dựa vào các bức tranh, bé kể lại truyện Mỗi người một việc."
+  }
+ ],
+ "shortStories": [
+  {
+   "id": "be-thu-nghi-xem-nao",
+   "title": "Bé thử nghĩ xem nào",
+   "credit": "Theo Vũ Bội Tuyền",
+   "type": "truyện ngắn",
+   "bookPage": 89,
+   "pdfPage": 69,
+   "summaryOwnWords": "Thỏ ngồi vẽ bên cửa sổ thì gió thổi tung giấy, diều bay, cờ phần phật, chong chóng quay tít; truyện đố bé nhờ đâu mà mọi vật chuyển động như vậy (nhờ gió).",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "kho-vang-cua-ba-chu-gau",
+   "title": "Kho vàng của ba chú gấu",
+   "credit": "Phỏng theo truyện tranh nước ngoài",
+   "type": "truyện ngắn",
+   "bookPage": 90,
+   "pdfPage": 70,
+   "summaryOwnWords": "Ba chú gấu thấy một chiếc đĩa sáng nổi trong thùng nước mưa ban đêm, tưởng là kho vàng nên đậy nắp giữ lại. Sáng ra họ thấy thay vào đó một mặt trời lửa to, nên ngạc nhiên không biết ai đã đổi kho vàng.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "chuyen-cay-tao",
+   "title": "Chuyện cây táo",
+   "credit": "Khuyết danh",
+   "type": "truyện ngắn",
+   "bookPage": 92,
+   "pdfPage": 72,
+   "summaryOwnWords": "Ông trồng cây táo, bé tưới nước, mưa và nắng cũng giúp. Gà Trống, Bươm Bướm rồi cả nhà cùng nói to 'cây lớn mau', cây lần lượt ra lá, ra hoa, kết quả chín rơi vào áo bé.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "cuc-nuoc-da",
+   "title": "Cục nước đá",
+   "credit": "Theo Dương Văn Thoại",
+   "type": "truyện ngắn",
+   "bookPage": 94,
+   "pdfPage": 74,
+   "summaryOwnWords": "Cục nước đá chê dòng nước đục bẩn nên không muốn nhập cùng. Dòng nước cười rồi chảy ra sông biển, còn cục đá nằm lại một mình và tan thành vũng nước ở góc sân.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "gio-bac-va-mat-troi",
+   "title": "Gió Bắc và Mặt Trời",
+   "credit": "Theo Truyện ngụ ngôn Ê-dốp",
+   "type": "truyện ngắn",
+   "bookPage": 96,
+   "pdfPage": 76,
+   "summaryOwnWords": "Gió Bắc và Mặt Trời cãi nhau ai mạnh hơn, thi xem ai làm người đi đường cởi áo khoác. Gió thổi càng mạnh anh ta càng giữ chặt áo; Mặt Trời chiếu nắng ấm thì anh tự cởi áo.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "meo-con-cuon-len",
+   "title": "Mèo con",
+   "credit": "Theo Nguyễn Thị Mai Chi",
+   "type": "truyện ngắn",
+   "bookPage": 101,
+   "pdfPage": 81,
+   "summaryOwnWords": "Mèo con ngồi cạnh bà đan len, cuộn len lăn đi, mèo đuổi theo nhưng cuộn len càng lăn càng nhỏ rồi biến mất, chỉ còn sợi len dài. Mèo đành quay về nằm sưởi dưới chân bà.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "tho-me",
+   "title": "Thỏ mẹ",
+   "credit": "Theo Nguyễn Thị Mai Chi",
+   "type": "truyện ngắn",
+   "bookPage": 102,
+   "pdfPage": 82,
+   "summaryOwnWords": "Ngày giá rét Thỏ mẹ sinh con, thấy ai cũng mặc đồ mùa đông nên cởi bộ lông ấm của mình phủ lên đàn con như một chiếc chăn bông.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "con-qua-thong-minh",
+   "title": "Con quạ thông minh",
+   "credit": "Theo truyện ngụ ngôn Ê-dốp",
+   "type": "truyện ngắn",
+   "bookPage": 105,
+   "pdfPage": 84,
+   "summaryOwnWords": "Quạ khát nước nhưng bình chỉ có ít nước, mỏ không chạm tới. Quạ gắp từng viên sỏi thả vào bình cho nước dâng lên rồi uống thỏa thích.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "chu-tho-tinh-khon",
+   "title": "Chú thỏ tinh khôn",
+   "credit": "Theo Vũ Tú Nam",
+   "type": "truyện ngắn",
+   "bookPage": 106,
+   "pdfPage": 86,
+   "summaryOwnWords": "Thỏ bị Cá Sấu ngoạm vào miệng, bình tĩnh nói mình không sợ tiếng 'Hu hu' mà chỉ sợ tiếng 'Ha ha'. Cá Sấu há miệng kêu 'Ha ha' nên Thỏ nhảy thoát và chạy vào rừng.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "in-con-lam-lem",
+   "title": "Ỉn con lấm lem",
+   "credit": "Phỏng theo truyện tranh nước ngoài",
+   "type": "truyện ngắn",
+   "bookPage": 108,
+   "pdfPage": 88,
+   "summaryOwnWords": "Ỉn con thích lăn lộn nên lấm lem, Thỏ và Ngỗng chê không chơi cùng. Ỉn soi gương, thấy mình bẩn nên đi tắm sạch sẽ rồi các bạn kéo đến chơi vui.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "rua-con-tim-nha",
+   "title": "Rùa con tìm nhà",
+   "credit": "Theo Thanh Mai",
+   "type": "truyện ngắn",
+   "bookPage": 110,
+   "pdfPage": 90,
+   "summaryOwnWords": "Rùa con đi tìm nhà, hỏi tổ ong và hang chuột đều không phải. Ốc Sên bảo Rùa nhìn lại lưng mình, Rùa nhận ra cái mai chính là nhà của mình.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "tho-con-an-gi",
+   "title": "Thỏ con ăn gì?",
+   "credit": "Theo Hồ Lam Hồng",
+   "type": "truyện ngắn",
+   "bookPage": 112,
+   "pdfPage": 91,
+   "summaryOwnWords": "Thỏ con đi tìm thức ăn, Gà Trống mời thóc, Mèo mời cá đều không ăn được. Thỏ mệt nên khóc, Dê con mời cà rốt thì Thỏ mừng rỡ ăn ngon lành.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ve-sinh-buoi-sang",
+   "title": "Vệ sinh buổi sáng",
+   "credit": "Theo Hồng Thu",
+   "type": "truyện ngắn",
+   "bookPage": 116,
+   "pdfPage": 96,
+   "summaryOwnWords": "Sáng ra mèo con tự liếm rửa, còn bé Hoa chải răng kỹ các phía, súc miệng, rửa mặt và chải tóc. Truyện hỏi bé buổi sáng vệ sinh như thế nào.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "meo-con-danh-rang",
+   "title": "Mèo con đánh răng",
+   "credit": "Theo Thúy Hà dịch từ tiếng Trung Quốc (www.mamnon.com)",
+   "type": "truyện ngắn",
+   "bookPage": 118,
+   "pdfPage": 97,
+   "summaryOwnWords": "Mèo con muốn mua bàn chải to như chú Voi nhưng bác Lợn khuyên miệng nhỏ thì dùng bàn chải nhỏ mới sạch. Mèo đánh răng mỗi tối sau khi ăn nên răng không bị sâu.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "be-va-chim-chich-bong",
+   "title": "Bé và chim chích bông",
+   "credit": "Tô Hoài",
+   "type": "truyện ngắn",
+   "bookPage": 120,
+   "pdfPage": 100,
+   "summaryOwnWords": "Trời rét bé vẫn dậy sớm học bài, rồi ra vườn thấy đàn chích bông bắt sâu. Chim hỏi bé làm gì, bé ngẩn ra rồi nói 'Bé học bài'.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "be-minh-quan-dung-cam",
+   "title": "Bé Minh Quân dũng cảm",
+   "credit": "Theo Minh Hương",
+   "type": "truyện ngắn",
+   "bookPage": 122,
+   "pdfPage": 102,
+   "summaryOwnWords": "Minh Quân lỡ làm vỡ lọ hoa rồi đổ lỗi cho mèo nên mèo bị phạt. Tối không ngủ được, bé đến nhận lỗi với bố và được bố khen trung thực, dũng cảm.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "moi-nguoi-mot-viec",
+   "title": "Mỗi người một việc",
+   "credit": "Khuyết danh",
+   "type": "truyện ngắn",
+   "bookPage": 124,
+   "pdfPage": 103,
+   "summaryOwnWords": "Các bộ phận cơ thể cãi nhau ai làm nhiều việc hơn và chê Mồm chỉ ăn uống, Mồm buồn không ăn nên cả nhà mệt. Mọi người xin lỗi, Mồm ăn lại và ai cũng khỏe, hòa thuận.",
+   "textStored": false,
+   "note": "Chỉ lưu tóm tắt bằng lời riêng. Truyện của Tô Hoài là tác phẩm có tác giả.",
+   "status": "chưa duyệt",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  }
+ ],
+ "licenseRef": null
+}

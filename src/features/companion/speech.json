@@ -1,0 +1,511 @@
+{
+ "_note": "Mọi câu mascot nói. {name} là tên bé. Sửa/thêm câu ở đây, không cần động vào mã. Cần người bản ngữ rà lại.",
+ "greetings": {
+  "daypart": {
+   "morning": [
+    "Chào buổi sáng {name}! Hôm nay mình chơi gì đây nhỉ?",
+    "Ôi, {name} dậy sớm quá! Mình vui lắm luôn!",
+    "Buổi sáng tốt lành nhé {name}! Bé ngủ ngon không?",
+    "Mặt trời lên rồi! Mình cùng bắt đầu ngày mới thôi {name}!",
+    "Sáng nay bé khỏe không {name}? Mình nhớ bé ghê!",
+    "Chào {name}! Ăn sáng chưa nào? Ăn no rồi mình chơi nhé!"
+   ],
+   "noon": [
+    "Chào {name}! Trưa rồi, bé nhớ ăn cơm nhé!",
+    "Ôi, {name} đến rồi! Bụng mình đang réo ục ục đây này!",
+    "Trưa vui vẻ nhé {name}! Mình chơi một chút rồi nghỉ ngơi nha!",
+    "Xin chào {name}! Bé đã ăn trưa chưa nè?",
+    "Nắng trưa rực rỡ ghê! Chào {name} nhé!"
+   ],
+   "afternoon": [
+    "Chào buổi chiều {name}! Hôm nay bé làm gì vui không?",
+    "Ôi, {name} ơi! Mình chờ bé nãy giờ đó!",
+    "Chiều rồi, mình cùng chơi thật vui nhé {name}!",
+    "Chào {name}! Bé đi học về rồi hả? Kể mình nghe với!",
+    "Buổi chiều dễ thương nhé {name}! Mình có nhiều trò hay lắm!",
+    "Xin chào {name}! Mình nhớ bé từ sáng đến giờ luôn!"
+   ],
+   "evening": [
+    "Chào buổi tối {name}! Bé ăn cơm xong chưa nè?",
+    "Trời tối rồi! Mình chơi một lát thôi nhé {name}!",
+    "Ôi, {name} đến rồi! Tối nay mình tô màu cho vui nhé!",
+    "Buổi tối ấm áp nhé {name}! Mình ngồi chơi cùng bé nha!",
+    "Chào {name}! Hôm nay của bé thế nào? Kể mình nghe đi!"
+   ],
+   "night": [
+    "Khuya rồi {name} ơi! Mình chơi chút xíu rồi đi ngủ nhé!",
+    "Ôi, muộn rồi mà bé vẫn thức! Mình chơi một lát thôi nha {name}!",
+    "Chào {name}! Trăng lên cao rồi, sắp đến giờ bé đi ngủ đó!",
+    "Suỵt, đêm rồi nên mình nói nhỏ thôi nhé {name}!"
+   ]
+  },
+  "sky": {
+   "sunny": [
+    "Hôm nay trời nắng đẹp ghê! Chào {name} nhé!",
+    "Ôi, nắng vàng rực rỡ! Bé có thấy vui không {name}?",
+    "Trời đẹp thế này, {name} ra ngoài chơi cũng tuyệt đó!",
+    "Nắng lên rồi, mình cũng vui theo! Chào {name}!",
+    "Ánh nắng ấm áp quá! Chào {name} thật to nhé!"
+   ],
+   "cloudy": [
+    "Hôm nay trời nhiều mây! Chào {name} nhé!",
+    "Mây trắng bay bay, mình chơi trong nhà vui thôi {name}!",
+    "Trời râm mát ghê! Chào {name} nhé, mình tô màu cho tươi nào!"
+   ],
+   "rain": [
+    "Ngoài trời đang mưa! Bé ở trong nhà chơi với mình nhé {name}!",
+    "Tí tách tí tách, mưa rơi rồi! Chào {name}!",
+    "Trời mưa ướt hết rồi! Bé nhớ mang áo mưa khi ra ngoài nha {name}!",
+    "Mưa rơi lộp độp! Mình ngồi chơi cho ấm nhé {name}!",
+    "Hôm nay mưa to ghê! Chào {name}, mình chơi vui thôi nào!"
+   ],
+   "storm": [
+    "Ngoài kia có sấm đó! Đừng sợ nhé {name}, mình ở đây với bé!",
+    "Ầm ầm, trời dông rồi! Bé ngồi trong nhà với mình nha {name}!",
+    "Trời đang mưa giông, mình chơi thật vui để quên sấm nhé {name}!"
+   ],
+   "cold": [
+    "Hôm nay trời lạnh quá! Bé nhớ mặc áo ấm nhé {name}!",
+    "Brr, lạnh run cả người! Chào {name}, mình chơi cho ấm nào!",
+    "Trời se lạnh ghê! Bé uống chút nước ấm nha {name}!"
+   ],
+   "hot": [
+    "Hôm nay trời nóng quá! Bé nhớ uống nước nhé {name}!",
+    "Nóng ơi là nóng! Chào {name}, mình chơi trong nhà cho mát nha!",
+    "Trời nóng như lửa! Bé đội nón khi ra ngoài nhé {name}!"
+   ]
+  },
+  "weekend": [
+   "Cuối tuần rồi! Hôm nay mình chơi thật nhiều nhé {name}!",
+   "Hoan hô, hôm nay được nghỉ! Chào {name} nhé!"
+  ],
+  "generic": [
+   "Chào {name}! Mình nhớ bé quá, hôm nay lại cùng chơi nhé!",
+   "Ôi, {name} đến rồi! Mình mong bé nãy giờ luôn đó!",
+   "Hoan hô, {name} về rồi! Mình vui quá đi mất!",
+   "Chào bé {name} yêu quý! Hôm nay mình chơi gì đây nhỉ?",
+   "Mình nhớ {name} lắm lắm luôn! Chơi với mình nhé!",
+   "Xin chào {name}! Mình có một đống trò vui đang chờ bé đó!",
+   "Á à, ai đến thăm mình đây nhỉ? Là {name} rồi!",
+   "Chào {name}! Hôm nay mình lại là bạn thân của nhau nhé!",
+   "Ôi chao, {name} đến rồi! Tim mình nhảy tưng tưng luôn!",
+   "Lâu lắm rồi mới gặp {name}! Mình nhớ bé nhiều lắm!",
+   "Chào {name}! Mình đã chuẩn bị sẵn màu vẽ và sách vở đợi bé rồi!",
+   "Tèn ten! Bạn {name} của mình đây rồi! Cùng chơi thôi!",
+   "Xin chào {name}! Bé là người bạn dễ thương nhất của mình đó!",
+   "Mình vẫy tay chào {name} nè! Hôm nay chơi thật vui nhé!",
+   "Ôi, {name}! Mình mới nghĩ tới bé xong là bé đến liền!",
+   "Chào {name}! Hôm nay bé muốn học hay muốn chơi nào?",
+   "Mình sẵn sàng rồi! Còn {name} đã sẵn sàng chưa nè?",
+   "Ngày hôm nay có {name} là vui nhất luôn!",
+   "Yeah! {name} đã đến! Mình nhảy múa cho bé xem nhé!",
+   "Chào {name}! Mình đã nhớ bé suốt đó, cùng chơi bù nhé!",
+   "Ồ, bạn nhỏ {name} xuất hiện! Mình mừng quá đi!",
+   "Chào {name}! Hôm nay mình cùng khám phá điều gì mới nhé?",
+   "Xin chào {name}, người bạn tuyệt vời! Bắt đầu thôi nào!",
+   "Hihi, mình đoán đúng rồi, {name} sẽ đến chơi hôm nay!"
+  ]
+ },
+ "cheers": {
+  "khichLe": [
+   "Bé làm được mà, mình tin {name} lắm!",
+   "Cứ thoải mái nhé, từ từ thôi nào!",
+   "Bé cứ thử đi, mình đứng đây cổ vũ nè!",
+   "Nhìn kỹ một chút là bé thấy ngay!",
+   "Bộ óc nhỏ của {name} thông minh lắm đó!",
+   "Cố lên nào, mình cùng nhau làm nhé!",
+   "Bé cứ tự tin lên, mình ở ngay bên cạnh!",
+   "Mình thấy bé đang cố gắng, giỏi lắm!",
+   "Chậm mà chắc, bé làm rất tốt nhé!",
+   "Hít thở nhẹ một cái, rồi mình bắt đầu nào!",
+   "Bé thử xem, mình đoán là bé biết rồi đó!",
+   "Mình có linh cảm {name} sẽ làm được!",
+   "Đôi tay nhỏ của {name} khéo lắm, làm thôi!",
+   "Một, hai, ba, mình cùng bắt đầu nào!",
+   "Bé đừng ngại, sai cũng không sao hết!",
+   "Mỗi lần thử là bé lại giỏi thêm một chút đó!",
+   "Mình cổ vũ thật to cho {name} nè, cố lên!",
+   "Bé tập trung một xíu là xong ngay thôi!",
+   "Ôi, đến lượt {name} tỏa sáng rồi!",
+   "Siêu nhân nhí {name} sẵn sàng chưa nào?",
+   "Ừm, câu này hơi khó xíu, nhưng {name} xử lý được mà!",
+   "Từ từ thôi, mình không vội đâu nè!",
+   "Ê, mình thấy {name} sắp nghĩ ra rồi đó nha!",
+   "Không sao đâu, mình thử lại một lần nữa nhé!",
+   "Hihi, bé cứ thử đi, mình hồi hộp ghê!",
+   "Nghĩ thêm chút xíu nữa thôi, gần tới rồi!",
+   "Mình biết {name} đang cố gắng hết sức mà!",
+   "Ồ, câu này vui nè, {name} thử xem sao!",
+   "Sai thì mình học lại, vui mà bé!",
+   "Mình đang nhìn {name} làm nè, giỏi quá trời!",
+   "Thử nhẹ nhàng thôi, không cần sợ đâu nha!",
+   "Hmm, để mình nghĩ cùng {name} nào!",
+   "Bé làm đến đây là giỏi lắm rồi, thêm chút nữa thôi!",
+   "Mình tin là {name} biết đáp án rồi, chỉ cần tin mình thôi!",
+   "Ây da, khó thật, nhưng mình cùng làm nhé!",
+   "Bé nhớ không, lần trước {name} cũng làm được đó!",
+   "Đừng lo nha, mình ở đây với {name} mà!"
+  ],
+  "dongVien": [
+   "Cố lên {name}, bé làm được mà!",
+   "Thử lại một lần nữa nhé, mình tin bé!",
+   "Chưa sao, bé thử cách khác xem nào!",
+   "Đừng bỏ cuộc nha, sắp được rồi!",
+   "Lần nữa thôi, mình đoán lần này đúng đó!",
+   "Gần đúng rồi, thêm chút xíu nữa thôi!",
+   "Bé nghĩ thêm một chút nhé, mình đợi bé!",
+   "Nào, mình làm lại từ từ nhé!",
+   "Sai một lần là mình học được một điều mới đó!",
+   "Mạnh mẽ lên, thử lại nào {name}!",
+   "Nhìn lại thật kỹ nhé, đáp án đang trốn đâu đó!",
+   "Mình cùng đi tìm đáp án đang trốn nào!",
+   "Chỉ cần thử thêm một lần nữa thôi, {name} nhé!",
+   "Người giỏi là người dám thử lại đó!",
+   "Bé làm lại nhé, lần này sẽ khác cho xem!",
+   "Đừng lo, mình còn nhiều lượt lắm!",
+   "Hít một hơi thật sâu rồi thử lại nào!",
+   "Bé giỏi lắm, chỉ cần thêm một xíu cố gắng!",
+   "Cố thêm chút nữa, phần thưởng đang đợi bé!",
+   "Mình cùng làm lại nhé, một hai ba nào!"
+  ],
+  "chucMung": [
+   "Giỏi quá {name} ơi!",
+   "Hoan hô! Bé làm được rồi!",
+   "Chúc mừng {name}, bé đúng rồi!",
+   "Tuyệt vời ông mặt trời!",
+   "Đúng rồi, bé thật là thông minh!",
+   "Yeah! Bé làm được rồi, mình vỗ tay nào!",
+   "Chính xác luôn! Bé giỏi quá đi!",
+   "Wow, {name} giỏi như một nhà bác học vậy!",
+   "Chúc mừng bé, một điểm mười luôn!",
+   "Quá đỉnh luôn {name} ơi!",
+   "Bé đúng rồi, mình nhảy múa ăn mừng nhé!",
+   "Hoan hô {name}, bé thật xuất sắc!",
+   "Đúng rồi nè! Cho bé một trăm điểm!",
+   "Bé là nhà vô địch của mình đó!",
+   "Tuyệt cú mèo! Bé làm đúng rồi!",
+   "Pháo hoa cho {name} nào, đúng rồi đó!",
+   "Bé giỏi quá, mình tự hào về bé lắm!",
+   "Chúc mừng nhé, bé lại thắng rồi!",
+   "Thật là một câu trả lời tuyệt vời!",
+   "Đúng ngay! Mình vỗ tay cho bé thật to nào!"
+  ],
+  "anUi": [
+   "Không sao đâu {name} ơi!",
+   "Bé đừng buồn nhé, ai cũng có lúc nhầm mà!",
+   "Không sao hết, mình ôm bé một cái nào!",
+   "Chuyện nhỏ thôi, mình cùng làm lại nhé!",
+   "Mình cũng hay nhầm lắm, bé đừng buồn nha!",
+   "Nhầm một chút thôi, có gì đâu mà buồn!",
+   "Bé đã cố gắng rồi, mình thấy hết đó!",
+   "Không sao, lỗi nhỏ xíu à!",
+   "Đừng lo, câu này khó thật mà!",
+   "Thương bé quá, mình thử lại từ từ nhé!",
+   "Ai mà chẳng có lần nhầm, bé đừng lo!",
+   "Không sao, mình vẫn thích bé nhất!",
+   "Bé đừng buồn nha, mình ở đây với bé mà!",
+   "Chưa đúng cũng không sao, bé vẫn giỏi mà!",
+   "Nhầm một xíu thôi, nhẹ như lông chim!",
+   "Bé đừng nản nhé, mình bên bé mà!",
+   "Không sao đâu, nhầm là để mình học thêm!",
+   "Mình biết bé đã rất cố gắng rồi!",
+   "Hông sao hông sao, mình thử cách khác nè!",
+   "Bé cứ thong thả, mình không vội đâu!"
+  ],
+  "treuBe": [
+   "Hihi, bé nhanh như tên lửa vậy!",
+   "Ối, bé giỏi quá làm mình hết chỗ khoe luôn!",
+   "Bé mà giỏi vậy là mình phải đi học bé mất!",
+   "Hì hì, bé có phải là phù thủy toán học không nhỉ?",
+   "Ủa, ai mà thông minh dữ vậy ta? Là {name} nè!",
+   "Bé làm đôi tai của mình vểnh lên luôn đó!",
+   "Mình tưởng khó lắm, ai dè bé làm một cái là xong!",
+   "Bé làm nữa là mình hết bài để ra đề luôn!",
+   "Khoan, để mình lau mắt kính xem có đúng không nào... đúng thật!",
+   "Bé ơi, bé có giấu siêu năng lực không đó?",
+   "Hihi, bé làm mình giật mình luôn đó!",
+   "Cái đầu nhỏ xíu mà thông minh khủng khiếp!",
+   "Mình thua bé rồi, mình xin đầu hàng nha!",
+   "Ơ kìa, bé định làm vua học bài luôn hả?",
+   "Nghe nói có bé giỏi nhất thế giới, là {name} đúng không?",
+   "Bé làm gì mà nhanh thế, mình chưa kịp chớp mắt!",
+   "Hihi, coi chừng mình ghen tị với bé đó nha!",
+   "Bé này tinh quái ghê, làm đúng hết trơn!",
+   "Mình cười bể bụng vì bé giỏi quá nè!",
+   "Ngoan mà còn giỏi nữa, bé hơi bị quá đáng à nha!"
+  ]
+ },
+ "events": {
+  "GAME_ENTER": [
+   "Chào {name}! Hôm nay mình cùng chơi nhé!",
+   "Xin chào {name}! Mình nhớ bé lắm đó!"
+  ],
+  "ITEM_PURCHASED": [
+   "Món mới đẹp quá! Mình cùng trang trí nhé!"
+  ],
+  "FURNITURE_PLACED": [
+   "Đẹp quá, bé khéo tay ghê!"
+  ],
+  "LEARNING_SESSION_DONE": [
+   "Hoan hô {name}! Bé đã học xong rồi!"
+  ]
+ },
+ "coach": {
+  "nextRound": [
+   "Màn mới nào!",
+   "Mình chơi tiếp nhé {name}!",
+   "Sẵn sàng chưa {name}? Màn tiếp theo nè!"
+  ],
+  "nextQuestion": [
+   "Câu tiếp theo nhé!",
+   "Mình làm tiếp nào {name}!",
+   "Nghe câu mới nhé!"
+  ],
+  "games": {
+   "match-letters": {
+    "how": "Chạm vào một chữ cái, rồi chạm vào hình có tên bắt đầu bằng chữ đó để nối lại.",
+    "tips": [
+     "Bé đọc to tên của hình, rồi nghe xem âm đầu có giống chữ cái không nhé.",
+     "Thử chạm vào một hình khác xem sao nào."
+    ]
+   },
+   "find-letter": {
+    "how": "Chạm vào những hình có tên bắt đầu bằng chữ cái ở giữa màn hình. Tìm đủ các hình là bé thắng.",
+    "tips": [
+     "Bé đọc thầm tên của hình, xem âm đầu có giống chữ cái không nhé.",
+     "Hình này chưa đúng. Bé tìm hình khác nhé."
+    ]
+   },
+   "build-word": {
+    "how": "Chạm lần lượt từng chữ cái ở bên dưới để ghép thành tên của hình.",
+    "tips": [
+     "Bé đọc tên của hình thật chậm, nghe xem chữ nào đứng trước nhé.",
+     "Mình thử chọn chữ cái khác nào."
+    ]
+   },
+   "trace-letter": {
+    "how": "Đặt ngón tay lên chữ, rồi kéo theo các nét chấm từ đầu đến cuối.",
+    "tips": [
+     "Bé đi thật chậm, theo đúng các chấm nhé.",
+     "Bé bắt đầu từ chấm đầu tiên rồi kéo đi tiếp nhé."
+    ]
+   },
+   "missing-letter": {
+    "how": "Nhìn hình, đọc tên của hình, rồi chạm vào chữ cái còn thiếu.",
+    "tips": [
+     "Bé đọc tên của hình thật chậm, xem còn thiếu chữ nào nhé.",
+     "Thử chọn chữ cái khác nào."
+    ]
+   },
+   "count": {
+    "how": "Bé đếm từng đồ vật trong hình, rồi chạm vào con số đúng.",
+    "tips": [
+     "Bé đếm lại từng món một nhé: một, hai, ba…",
+     "Bé chỉ ngón tay vào từng món khi đếm sẽ không bị sót đó."
+    ]
+   },
+   "compare": {
+    "how": "Bé nhìn hai số, xem số nào lớn hơn, rồi chạm vào dấu lớn, bé hoặc bằng.",
+    "tips": [
+     "Bé đếm xem số nào nhiều hơn nhé.",
+     "Mũi nhọn của dấu luôn chỉ về số bé hơn đó."
+    ]
+   },
+   "add": {
+    "how": "Bé đếm nhóm thứ nhất, đếm nhóm thứ hai, rồi gộp lại và chạm vào kết quả đúng.",
+    "tips": [
+     "Bé đếm tất cả các đồ vật của hai nhóm cùng nhau nhé.",
+     "Bé đếm từ nhóm thứ nhất, rồi đếm tiếp sang nhóm thứ hai nhé."
+    ]
+   },
+   "sub": {
+    "how": "Bé đếm nhóm đầu, bớt đi nhóm thứ hai, rồi chạm vào số còn lại.",
+    "tips": [
+     "Bé đếm xem có tất cả bao nhiêu, rồi bớt đi số đồ vật bị lấy đi nhé.",
+     "Bé đếm số đồ vật còn lại sau khi bớt đi nhé."
+    ]
+   },
+   "memory": {
+    "how": "Chạm vào một thẻ để lật, rồi lật thêm một thẻ nữa. Hai hình giống nhau thì thẻ sẽ ở lại.",
+    "tips": [
+     "Bé nhớ xem hình nào nằm ở đâu nhé.",
+     "Hai hình chưa giống nhau. Bé lật thẻ khác nào."
+    ]
+   }
+  },
+  "questionHow": {
+   "COUNT_OBJECTS": "Bé đếm từng đồ vật trong hình, rồi chạm vào con số đúng nhé.",
+   "SELECT_ANSWER": "Bé nghe câu hỏi, rồi chạm vào hình hoặc chữ mà bé chọn nhé.",
+   "MATCH_PAIRS": "Chạm vào một bên, rồi chạm vào bên còn lại để nối thành cặp nhé.",
+   "COMPARE_GROUPS": "Bé nhìn hai nhóm, rồi chạm vào nhóm đúng nhé.",
+   "SEQUENCE": "Bé nhìn dãy số, rồi chạm vào số theo yêu cầu nhé.",
+   "VISUAL_ARITHMETIC": "Bé đếm hai nhóm rồi chạm vào kết quả đúng nhé.",
+   "FIND_DIFFERENT": "Bé nhìn kỹ các hình, rồi chạm vào hình khác với các hình còn lại nhé.",
+   "TRACE_LETTER": "Bé đặt ngón tay lên chữ rồi kéo theo các nét chấm nhé.",
+   "BUILD_SYLLABLE": "Bé chọn chữ cái đầu và phần vần để ghép thành tên của hình nhé.",
+   "MISSING_LETTER": "Bé nhìn hình, rồi chạm vào chữ cái còn thiếu nhé."
+  }
+ },
+ "minigames": {
+  "match-letters": "Bé hãy nối mỗi chữ cái với hình có tên bắt đầu bằng chữ đó nhé!",
+  "find-letter": "Bé hãy tìm hình có tên bắt đầu bằng chữ {letter} nhé!",
+  "build-word": "Bé hãy chạm các chữ cái bên dưới để ghép thành tên của hình nhé!",
+  "trace-letter": "Bé hãy tô chữ {letter} theo nét chấm nhé!",
+  "missing-letter": "Bé hãy nhìn hình và chọn chữ cái còn thiếu trong tên của hình nhé!",
+  "count": "Bé hãy đếm xem có bao nhiêu đồ vật rồi chọn số đúng nhé!",
+  "compare": "Bé hãy so sánh hai số rồi chọn dấu lớn hơn, bé hơn hoặc bằng nhé!",
+  "add": "Bé hãy đếm hai nhóm rồi tìm tổng của chúng nhé!",
+  "sub": "Bé hãy đếm hai nhóm rồi tìm hiệu của chúng nhé!",
+  "memory": "Bé hãy lật các thẻ để tìm hai hình giống nhau nhé!",
+  "memoryMatch": "Giỏi quá!",
+  "plus": "cộng",
+  "minus": "trừ",
+  "equals": "bằng"
+ },
+ "learning": {
+  "pressContinue": "Bé ấn nút Tiếp tục nhé!",
+  "correctFallback": "Giỏi quá!",
+  "wrongLead": "Mình cùng xem nhé."
+ },
+ "creative": {
+  "colorName": "Màu {color}",
+  "coloring": {
+   "gallery": "Bé thích tô bức tranh nào? Chạm vào tranh để tô nhé!",
+   "idle": [
+    "Bé chọn một cây bút bên dưới, rồi kéo ngón tay trên hình để tô nhé!",
+    "Bé tô từng chút một, tô kín cả hình nhé!",
+    "Bé thích màu nào cũng được, không có sai đâu!"
+   ],
+   "erase": "Bé chà cục tẩy lên chỗ muốn xóa nhé! Muốn tô tiếp thì bé chọn bút nhé!",
+   "sample": "Đây là tranh mẫu cho bé xem thôi. Bé thích tô màu nào cũng được nhé!",
+   "numberIdle": [
+    "Hình nào có số là tô được đó! Bé chọn bút rồi kéo ngón tay trên hình nhé!",
+    "Bé thích màu nào cũng được, tô kín cả hình thì số sẽ biến mất đó!",
+    "Muốn đổi màu thì bé chọn bút khác, rồi tô tiếp nhé!"
+   ],
+   "blank": "Bé tô một chút rồi mình lưu nhé!",
+   "saved": "Bé tô đẹp quá! Mình lưu vào album nhé!"
+  },
+  "nails": {
+   "idle": [
+    "Bé chọn một màu, rồi chạm vào móng tay để sơn nhé!",
+    "Bé bấm ngôi sao để dán hình xinh lên móng tay nhé!",
+    "Bé thích móng tay thế nào cũng được!"
+   ],
+   "blank": "Bé sơn móng tay một chút rồi mình lưu nhé!",
+   "saved": "Móng tay của bé xinh quá! Mình lưu vào album nhé!"
+  },
+  "album": {
+   "some": "Đây là các bức tranh bé đã làm. Đẹp quá!",
+   "empty": "Album còn trống. Mình đi tô màu nhé!"
+  },
+  "statue": {
+   "resume": "Mình tô tiếp tượng {statue} nhé! Bé chấm màu rồi tô lên tượng nào!",
+   "first": "Đây là tượng {statue} màu trắng. Bé chọn màu rồi tô lên tượng nhé! Kéo ra ngoài tượng để xoay tượng.",
+   "other": "Đây là tượng {statue}. Bé tô nhé!",
+   "outOfPaint": "Cọ hết màu rồi! Bé chấm thêm màu nhé!",
+   "snap": "Tách! Bé chụp ảnh tượng rồi!",
+   "blank": "Bé tô một chút rồi mình chụp ảnh nhé!",
+   "score": "Thật tuyệt vời! Bé được {points} điểm. {praise}",
+   "praise": {
+    "10": "Tuyệt đối luôn! Mười điểm tròn trĩnh!",
+    "9": "Giỏi quá, bé tô đẹp lắm!",
+    "8": "Đẹp quá, bé khéo tay ghê!",
+    "7": "Bé tô vui quá, mình thích lắm!"
+   },
+   "saved": "Mình đã lưu vào album rồi nhé!",
+   "resetBlank": "Tượng còn trắng tinh rồi, bé tô thêm nhé!",
+   "mixed": "Ôi, ra màu {color}!"
+  }
+ },
+ "rhyme": {
+  "fetching": "Để mình đi lấy sách đồng dao nhé, bé đợi mình một chút!"
+ },
+ "story": {
+  "_note": "Mascot hỏi bé thích nghe truyện gì rồi chọn truyện cổ tích theo câu trả lời (stories.ts). Các nút chủ đề ở màn Home nên khớp với ba chủ đề nhắc trong câu hỏi.",
+  "ask": "{name} thích nghe truyện về gì nào? Về con vật, về mặt trăng, hay về cây cối? Bé nói hoặc bấm chọn nhé!",
+  "fetching": "Để mình đi lấy sách truyện nhé, bé đợi mình một chút!"
+ },
+ "onboarding": {
+  "voicePreview": "Chào {name}! Hôm nay mình cùng chơi nhé!",
+  "namePreview": "Chào {name}!"
+ },
+ "chat": {
+  "_note": "Mascot trả lời khi bé bấm mic ở màn Home. Khớp từ khóa (không dấu) trong chat.ts; nhóm nào khớp thì chọn ngẫu nhiên một câu. Không lưu giọng nói hay lời bé nói.",
+  "greet": [
+   "Chào {name}! Mình vui quá, bé nói chuyện với mình nè!",
+   "Ơi, mình nghe {name} gọi nè! Chào bé nhé!",
+   "Hihi, chào {name}! Hôm nay bé thế nào?"
+  ],
+  "name": [
+   "Mình là bạn đồng hành của {name} đó! Mình thích tên của bé lắm!",
+   "Bé quên tên mình rồi hả? Mình là bạn thân của {name} mà!"
+  ],
+  "howAreYou": [
+   "Mình khỏe lắm, nhất là khi được chơi với {name}!",
+   "Mình vui ghê luôn! Còn {name} có khỏe không nè?"
+  ],
+  "fine": [
+   "Ôi hay quá, {name} khỏe là mình vui rồi!",
+   "Tuyệt vời! Vậy mình cùng chơi nhé!"
+  ],
+  "love": [
+   "Mình cũng thương {name} nhiều lắm luôn!",
+   "Hihi, mình ngại quá! Mình cũng yêu {name} nè!"
+  ],
+  "sad": [
+   "Ôi, {name} buồn hả? Mình ôm bé một cái nè. Mình chơi gì cho vui lên nhé?",
+   "Không sao đâu {name}, có mình ở đây rồi. Mình cùng tô màu cho vui nha?"
+  ],
+  "hungry": [
+   "Ôi, {name} đói rồi à? Bé nhớ ăn cơm đầy đủ để lớn thật nhanh nhé!",
+   "Bụng mình cũng đang réo nè! Bé ăn no rồi mình chơi tiếp nhé!"
+  ],
+  "sleepy": [
+   "{name} buồn ngủ rồi hả? Bé nghỉ ngơi cho khỏe, mai mình chơi tiếp nhé!",
+   "Ngủ ngon nha {name}! Mình sẽ đợi bé ở đây!"
+  ],
+  "sing": [
+   "Lá la la, mình hát cho {name} nghe nhé! Lá la la, vui ghê vui ghê!",
+   "Mình hát hơi lạc tông thôi nhé! La la la, {name} ơi, cùng nhảy nào!"
+  ],
+  "joke": [
+   "Mình kể bé nghe nhé: con mèo nào không biết bắt chuột? Là con mèo đang bận học bài đó! Hihi!",
+   "Bé đoán xem: con gì có hai tai dài mà không nghe lời? Là chú thỏ ham chơi đó! Hihi!"
+  ],
+  "learn": [
+   "Bé muốn học hả? Giỏi quá! Bé bấm nút Học bài nhé!",
+   "Cùng học nào {name}! Bé bấm Học bài là mình đi liền!"
+  ],
+  "exercise": [
+   "Làm bài tập nè! Bé bấm nút Bài tập nhé, mình cổ vũ bé!",
+   "Bài tập hả? {name} làm được mà! Bé bấm nút Bài tập nha!"
+  ],
+  "games": [
+   "Chơi thôi! Bé bấm nút Trò chơi nhé!",
+   "Ôi mình thích chơi lắm! Bé bấm Trò chơi nha {name}!"
+  ],
+  "color": [
+   "Tô màu hả? Vui quá! Bé vào Trò chơi rồi chọn Tô màu nhé!",
+   "Mình thích màu hồng nhất! Bé vào Trò chơi để tô màu nha!"
+  ],
+  "thanks": [
+   "Không có gì đâu {name}! Mình luôn ở đây mà!",
+   "Hihi, {name} lễ phép quá! Mình vui lắm!"
+  ],
+  "bye": [
+   "Tạm biệt {name}! Mai mình gặp lại nhé!",
+   "Bái bai {name}! Mình sẽ nhớ bé lắm đó!"
+  ],
+  "fallback": [
+   "Hmm, mình chưa hiểu lắm. Bé nói lại cho mình nghe nhé!",
+   "Ơ, mình nghe chưa rõ. {name} nói chậm một chút được không?",
+   "Mình chưa biết trả lời sao nữa. Bé thử hỏi mình chuyện khác nhé!",
+   "Bé nói gì đó hay quá, nhưng mình chưa nghe kịp. Nói lại nha!"
+  ],
+  "noSpeech": [
+   "Mình chưa nghe thấy gì hết. Bé bấm mic rồi nói thật to nhé!",
+   "Ơ, {name} nói gì vậy? Mình chưa nghe được, thử lại nha!"
+  ]
+ }
+}

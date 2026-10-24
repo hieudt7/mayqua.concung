@@ -1,0 +1,1067 @@
+{
+  "generatedFrom": [
+    "craftpix-370419 alphabet kit",
+    "craftpix-454346 math kit"
+  ],
+  "mascots": {
+    "bunny": {
+      "idle": [
+        "/assets/mascots/bunny/idle/0.png",
+        "/assets/mascots/bunny/idle/1.png",
+        "/assets/mascots/bunny/idle/2.png",
+        "/assets/mascots/bunny/idle/3.png",
+        "/assets/mascots/bunny/idle/4.png",
+        "/assets/mascots/bunny/idle/5.png",
+        "/assets/mascots/bunny/idle/6.png",
+        "/assets/mascots/bunny/idle/7.png"
+      ],
+      "happy": [
+        "/assets/mascots/bunny/happy/0.png",
+        "/assets/mascots/bunny/happy/1.png",
+        "/assets/mascots/bunny/happy/2.png",
+        "/assets/mascots/bunny/happy/3.png",
+        "/assets/mascots/bunny/happy/4.png",
+        "/assets/mascots/bunny/happy/5.png",
+        "/assets/mascots/bunny/happy/6.png",
+        "/assets/mascots/bunny/happy/7.png"
+      ],
+      "celebrate": [
+        "/assets/mascots/bunny/celebrate/0.png",
+        "/assets/mascots/bunny/celebrate/1.png",
+        "/assets/mascots/bunny/celebrate/2.png",
+        "/assets/mascots/bunny/celebrate/3.png",
+        "/assets/mascots/bunny/celebrate/4.png",
+        "/assets/mascots/bunny/celebrate/5.png",
+        "/assets/mascots/bunny/celebrate/6.png",
+        "/assets/mascots/bunny/celebrate/7.png"
+      ],
+      "thinking": [
+        "/assets/mascots/bunny/thinking/0.png",
+        "/assets/mascots/bunny/thinking/1.png",
+        "/assets/mascots/bunny/thinking/2.png",
+        "/assets/mascots/bunny/thinking/3.png",
+        "/assets/mascots/bunny/thinking/4.png",
+        "/assets/mascots/bunny/thinking/5.png",
+        "/assets/mascots/bunny/thinking/6.png",
+        "/assets/mascots/bunny/thinking/7.png"
+      ],
+      "pointing": [
+        "/assets/mascots/bunny/pointing/0.png",
+        "/assets/mascots/bunny/pointing/1.png",
+        "/assets/mascots/bunny/pointing/2.png",
+        "/assets/mascots/bunny/pointing/3.png",
+        "/assets/mascots/bunny/pointing/4.png",
+        "/assets/mascots/bunny/pointing/5.png",
+        "/assets/mascots/bunny/pointing/6.png",
+        "/assets/mascots/bunny/pointing/7.png"
+      ],
+      "counting": [
+        "/assets/mascots/bunny/counting/0.png",
+        "/assets/mascots/bunny/counting/1.png",
+        "/assets/mascots/bunny/counting/2.png",
+        "/assets/mascots/bunny/counting/3.png",
+        "/assets/mascots/bunny/counting/4.png",
+        "/assets/mascots/bunny/counting/5.png",
+        "/assets/mascots/bunny/counting/6.png",
+        "/assets/mascots/bunny/counting/7.png"
+      ]
+    },
+    "cat": {
+      "idle": [
+        "/assets/mascots/cat/idle/0.png",
+        "/assets/mascots/cat/idle/1.png",
+        "/assets/mascots/cat/idle/2.png",
+        "/assets/mascots/cat/idle/3.png",
+        "/assets/mascots/cat/idle/4.png",
+        "/assets/mascots/cat/idle/5.png",
+        "/assets/mascots/cat/idle/6.png",
+        "/assets/mascots/cat/idle/7.png"
+      ],
+      "happy": [
+        "/assets/mascots/cat/happy/0.png",
+        "/assets/mascots/cat/happy/1.png",
+        "/assets/mascots/cat/happy/2.png",
+        "/assets/mascots/cat/happy/3.png",
+        "/assets/mascots/cat/happy/4.png",
+        "/assets/mascots/cat/happy/5.png",
+        "/assets/mascots/cat/happy/6.png",
+        "/assets/mascots/cat/happy/7.png"
+      ],
+      "celebrate": [
+        "/assets/mascots/cat/celebrate/0.png",
+        "/assets/mascots/cat/celebrate/1.png",
+        "/assets/mascots/cat/celebrate/2.png",
+        "/assets/mascots/cat/celebrate/3.png",
+        "/assets/mascots/cat/celebrate/4.png",
+        "/assets/mascots/cat/celebrate/5.png",
+        "/assets/mascots/cat/celebrate/6.png",
+        "/assets/mascots/cat/celebrate/7.png"
+      ],
+      "thinking": [
+        "/assets/mascots/cat/thinking/0.png",
+        "/assets/mascots/cat/thinking/1.png",
+        "/assets/mascots/cat/thinking/2.png",
+        "/assets/mascots/cat/thinking/3.png",
+        "/assets/mascots/cat/thinking/4.png",
+        "/assets/mascots/cat/thinking/5.png",
+        "/assets/mascots/cat/thinking/6.png",
+        "/assets/mascots/cat/thinking/7.png"
+      ],
+      "pointing": [
+        "/assets/mascots/cat/pointing/0.png",
+        "/assets/mascots/cat/pointing/1.png",
+        "/assets/mascots/cat/pointing/2.png",
+        "/assets/mascots/cat/pointing/3.png",
+        "/assets/mascots/cat/pointing/4.png",
+        "/assets/mascots/cat/pointing/5.png",
+        "/assets/mascots/cat/pointing/6.png",
+        "/assets/mascots/cat/pointing/7.png"
+      ],
+      "sad": [
+        "/assets/mascots/cat/sad/0.png",
+        "/assets/mascots/cat/sad/1.png",
+        "/assets/mascots/cat/sad/2.png",
+        "/assets/mascots/cat/sad/3.png",
+        "/assets/mascots/cat/sad/4.png",
+        "/assets/mascots/cat/sad/5.png",
+        "/assets/mascots/cat/sad/6.png",
+        "/assets/mascots/cat/sad/7.png"
+      ],
+      "jump": [
+        "/assets/mascots/cat/jump/0.png",
+        "/assets/mascots/cat/jump/1.png",
+        "/assets/mascots/cat/jump/2.png",
+        "/assets/mascots/cat/jump/3.png",
+        "/assets/mascots/cat/jump/4.png",
+        "/assets/mascots/cat/jump/5.png",
+        "/assets/mascots/cat/jump/6.png",
+        "/assets/mascots/cat/jump/7.png"
+      ]
+    },
+    "shiba": {
+      "happy": [
+        "/assets/mascots/shiba/happy/0.png",
+        "/assets/mascots/shiba/happy/1.png",
+        "/assets/mascots/shiba/happy/2.png",
+        "/assets/mascots/shiba/happy/3.png",
+        "/assets/mascots/shiba/happy/4.png",
+        "/assets/mascots/shiba/happy/5.png",
+        "/assets/mascots/shiba/happy/6.png",
+        "/assets/mascots/shiba/happy/7.png"
+      ],
+      "celebrate": [
+        "/assets/mascots/shiba/celebrate/0.png",
+        "/assets/mascots/shiba/celebrate/1.png",
+        "/assets/mascots/shiba/celebrate/2.png",
+        "/assets/mascots/shiba/celebrate/3.png",
+        "/assets/mascots/shiba/celebrate/4.png",
+        "/assets/mascots/shiba/celebrate/5.png",
+        "/assets/mascots/shiba/celebrate/6.png",
+        "/assets/mascots/shiba/celebrate/7.png"
+      ],
+      "thinking": [
+        "/assets/mascots/shiba/thinking/0.png",
+        "/assets/mascots/shiba/thinking/1.png",
+        "/assets/mascots/shiba/thinking/2.png",
+        "/assets/mascots/shiba/thinking/3.png",
+        "/assets/mascots/shiba/thinking/4.png",
+        "/assets/mascots/shiba/thinking/5.png",
+        "/assets/mascots/shiba/thinking/6.png",
+        "/assets/mascots/shiba/thinking/7.png"
+      ],
+      "pointing": [
+        "/assets/mascots/shiba/pointing/0.png",
+        "/assets/mascots/shiba/pointing/1.png",
+        "/assets/mascots/shiba/pointing/2.png",
+        "/assets/mascots/shiba/pointing/3.png",
+        "/assets/mascots/shiba/pointing/4.png",
+        "/assets/mascots/shiba/pointing/5.png",
+        "/assets/mascots/shiba/pointing/6.png",
+        "/assets/mascots/shiba/pointing/7.png"
+      ],
+      "sad": [
+        "/assets/mascots/shiba/sad/0.png",
+        "/assets/mascots/shiba/sad/1.png",
+        "/assets/mascots/shiba/sad/2.png",
+        "/assets/mascots/shiba/sad/3.png",
+        "/assets/mascots/shiba/sad/4.png",
+        "/assets/mascots/shiba/sad/5.png",
+        "/assets/mascots/shiba/sad/6.png",
+        "/assets/mascots/shiba/sad/7.png"
+      ],
+      "jump": [
+        "/assets/mascots/shiba/jump/0.png",
+        "/assets/mascots/shiba/jump/1.png",
+        "/assets/mascots/shiba/jump/2.png",
+        "/assets/mascots/shiba/jump/3.png",
+        "/assets/mascots/shiba/jump/4.png",
+        "/assets/mascots/shiba/jump/5.png",
+        "/assets/mascots/shiba/jump/6.png",
+        "/assets/mascots/shiba/jump/7.png"
+      ],
+      "idle": [
+        "/assets/mascots/shiba/idle/0.png",
+        "/assets/mascots/shiba/idle/0.png",
+        "/assets/mascots/shiba/idle/1.png",
+        "/assets/mascots/shiba/idle/1.png",
+        "/assets/mascots/shiba/idle/2.png",
+        "/assets/mascots/shiba/idle/2.png",
+        "/assets/mascots/shiba/idle/3.png",
+        "/assets/mascots/shiba/idle/3.png",
+        "/assets/mascots/shiba/idle/4.png",
+        "/assets/mascots/shiba/idle/4.png",
+        "/assets/mascots/shiba/idle/3.png",
+        "/assets/mascots/shiba/idle/3.png",
+        "/assets/mascots/shiba/idle/2.png",
+        "/assets/mascots/shiba/idle/2.png",
+        "/assets/mascots/shiba/idle/1.png",
+        "/assets/mascots/shiba/idle/1.png"
+      ]
+    }
+  },
+  "letters": {
+    "A": {
+      "colored": "/assets/letters/colored/A.svg",
+      "outline": "/assets/letters/outline/A.svg",
+      "w": 129.43,
+      "h": 159.86,
+      "outlineColor": "#ed777d",
+      "fillColor": "#febfbf"
+    },
+    "B": {
+      "colored": "/assets/letters/colored/B.svg",
+      "outline": "/assets/letters/outline/B.svg",
+      "w": 111.15,
+      "h": 166.95,
+      "outlineColor": "#7aa5d3",
+      "fillColor": "#c0d6f6"
+    },
+    "C": {
+      "colored": "/assets/letters/colored/C.svg",
+      "outline": "/assets/letters/outline/C.svg",
+      "w": 113.83,
+      "h": 154.3,
+      "outlineColor": "#5da589",
+      "fillColor": "#aee0cf"
+    },
+    "D": {
+      "colored": "/assets/letters/colored/D.svg",
+      "outline": "/assets/letters/outline/D.svg",
+      "w": 112.89,
+      "h": 163.74,
+      "outlineColor": "#dba946",
+      "fillColor": "#f4c973"
+    },
+    "E": {
+      "colored": "/assets/letters/colored/E.svg",
+      "outline": "/assets/letters/outline/E.svg",
+      "w": 107.8,
+      "h": 165.12,
+      "outlineColor": "#aa6baa",
+      "fillColor": "#ce9bce"
+    },
+    "F": {
+      "colored": "/assets/letters/colored/F.svg",
+      "outline": "/assets/letters/outline/F.svg",
+      "w": 102.43,
+      "h": 165.74,
+      "outlineColor": "#cc7d2e",
+      "fillColor": "#feba77"
+    },
+    "G": {
+      "colored": "/assets/letters/colored/G.svg",
+      "outline": "/assets/letters/outline/G.svg",
+      "w": 131.03,
+      "h": 158.37,
+      "outlineColor": "#8a9332",
+      "fillColor": "#d3d987"
+    },
+    "H": {
+      "colored": "/assets/letters/colored/H.svg",
+      "outline": "/assets/letters/outline/H.svg",
+      "w": 116.98,
+      "h": 154.05,
+      "outlineColor": "#c88ace",
+      "fillColor": "#d4abd8"
+    },
+    "I": {
+      "colored": "/assets/letters/colored/I.svg",
+      "outline": "/assets/letters/outline/I.svg",
+      "w": 99.69,
+      "h": 164.55,
+      "outlineColor": "#eda52f",
+      "fillColor": "#ffd171"
+    },
+    "J": {
+      "colored": "/assets/letters/colored/J.svg",
+      "outline": "/assets/letters/outline/J.svg",
+      "w": 108.46,
+      "h": 161,
+      "outlineColor": "#d35464",
+      "fillColor": "#fba9a9"
+    },
+    "K": {
+      "colored": "/assets/letters/colored/K.svg",
+      "outline": "/assets/letters/outline/K.svg",
+      "w": 115.35,
+      "h": 158.45,
+      "outlineColor": "#4b89bc",
+      "fillColor": "#7fb4dd"
+    },
+    "L": {
+      "colored": "/assets/letters/colored/L.svg",
+      "outline": "/assets/letters/outline/L.svg",
+      "w": 97.68,
+      "h": 154.64,
+      "outlineColor": "#519b82",
+      "fillColor": "#a4dac8"
+    },
+    "M": {
+      "colored": "/assets/letters/colored/M.svg",
+      "outline": "/assets/letters/outline/M.svg",
+      "w": 151.85,
+      "h": 155.84,
+      "outlineColor": "#d17592",
+      "fillColor": "#eda9bf"
+    },
+    "N": {
+      "colored": "/assets/letters/colored/N.svg",
+      "outline": "/assets/letters/outline/N.svg",
+      "w": 115.3,
+      "h": 153.17,
+      "outlineColor": "#a87baf",
+      "fillColor": "#cd9bd3"
+    },
+    "O": {
+      "colored": "/assets/letters/colored/O.svg",
+      "outline": "/assets/letters/outline/O.svg",
+      "w": 124.93,
+      "h": 156.31,
+      "outlineColor": "#7aa5d3",
+      "fillColor": "#c3d8f6"
+    },
+    "P": {
+      "colored": "/assets/letters/colored/P.svg",
+      "outline": "/assets/letters/outline/P.svg",
+      "w": 100.99,
+      "h": 162.54,
+      "outlineColor": "#5da589",
+      "fillColor": "#aee0cf"
+    },
+    "Q": {
+      "colored": "/assets/letters/colored/Q.svg",
+      "outline": "/assets/letters/outline/Q.svg",
+      "w": 139.32,
+      "h": 169.24,
+      "outlineColor": "#dba946",
+      "fillColor": "#f4c973"
+    },
+    "R": {
+      "colored": "/assets/letters/colored/R.svg",
+      "outline": "/assets/letters/outline/R.svg",
+      "w": 109.04,
+      "h": 163.95,
+      "outlineColor": "#aa6baa",
+      "fillColor": "#ce9bce"
+    },
+    "S": {
+      "colored": "/assets/letters/colored/S.svg",
+      "outline": "/assets/letters/outline/S.svg",
+      "w": 107.56,
+      "h": 169.71,
+      "outlineColor": "#cc7d2e",
+      "fillColor": "#feba77"
+    },
+    "T": {
+      "colored": "/assets/letters/colored/T.svg",
+      "outline": "/assets/letters/outline/T.svg",
+      "w": 127.77,
+      "h": 160.4,
+      "outlineColor": "#8a9332",
+      "fillColor": "#d3d987"
+    },
+    "U": {
+      "colored": "/assets/letters/colored/U.svg",
+      "outline": "/assets/letters/outline/U.svg",
+      "w": 118.67,
+      "h": 149.68,
+      "outlineColor": "#eda52f",
+      "fillColor": "#ffd171"
+    },
+    "V": {
+      "colored": "/assets/letters/colored/V.svg",
+      "outline": "/assets/letters/outline/V.svg",
+      "w": 119.5,
+      "h": 153.18,
+      "outlineColor": "#c88ace",
+      "fillColor": "#d4abd8"
+    },
+    "W": {
+      "colored": "/assets/letters/colored/W.svg",
+      "outline": "/assets/letters/outline/W.svg",
+      "w": 151.85,
+      "h": 150.97,
+      "outlineColor": "#d35464",
+      "fillColor": "#fba9a9"
+    },
+    "X": {
+      "colored": "/assets/letters/colored/X.svg",
+      "outline": "/assets/letters/outline/X.svg",
+      "w": 114.88,
+      "h": 155.81,
+      "outlineColor": "#4b89bc",
+      "fillColor": "#7fb4dd"
+    },
+    "Y": {
+      "colored": "/assets/letters/colored/Y.svg",
+      "outline": "/assets/letters/outline/Y.svg",
+      "w": 117.52,
+      "h": 156.25,
+      "outlineColor": "#519b82",
+      "fillColor": "#a4dac8"
+    },
+    "Z": {
+      "colored": "/assets/letters/colored/Z.svg",
+      "outline": "/assets/letters/outline/Z.svg",
+      "w": 109.79,
+      "h": 151.75,
+      "outlineColor": "#ed777d",
+      "fillColor": "#febfbf"
+    }
+  },
+  "numbers": {
+    "0": {
+      "colored": "/assets/numbers/colored/0.svg",
+      "outline": "/assets/numbers/outline/0.svg"
+    },
+    "1": {
+      "colored": "/assets/numbers/colored/1.svg",
+      "outline": "/assets/numbers/outline/1.svg"
+    },
+    "2": {
+      "colored": "/assets/numbers/colored/2.svg",
+      "outline": "/assets/numbers/outline/2.svg"
+    },
+    "3": {
+      "colored": "/assets/numbers/colored/3.svg",
+      "outline": "/assets/numbers/outline/3.svg"
+    },
+    "4": {
+      "colored": "/assets/numbers/colored/4.svg",
+      "outline": "/assets/numbers/outline/4.svg"
+    },
+    "5": {
+      "colored": "/assets/numbers/colored/5.svg",
+      "outline": "/assets/numbers/outline/5.svg"
+    },
+    "6": {
+      "colored": "/assets/numbers/colored/6.svg",
+      "outline": "/assets/numbers/outline/6.svg"
+    },
+    "7": {
+      "colored": "/assets/numbers/colored/7.svg",
+      "outline": "/assets/numbers/outline/7.svg"
+    },
+    "8": {
+      "colored": "/assets/numbers/colored/8.svg",
+      "outline": "/assets/numbers/outline/8.svg"
+    },
+    "9": {
+      "colored": "/assets/numbers/colored/9.svg",
+      "outline": "/assets/numbers/outline/9.svg"
+    },
+    "10": {
+      "colored": "/assets/numbers/colored/10.svg",
+      "outline": "/assets/numbers/outline/10.svg"
+    },
+    "11": {
+      "colored": "/assets/numbers/colored/11.svg",
+      "outline": "/assets/numbers/outline/11.svg"
+    },
+    "12": {
+      "colored": "/assets/numbers/colored/12.svg",
+      "outline": "/assets/numbers/outline/12.svg"
+    },
+    "13": {
+      "colored": "/assets/numbers/colored/13.svg",
+      "outline": "/assets/numbers/outline/13.svg"
+    },
+    "14": {
+      "colored": "/assets/numbers/colored/14.svg",
+      "outline": "/assets/numbers/outline/14.svg"
+    },
+    "15": {
+      "colored": "/assets/numbers/colored/15.svg",
+      "outline": "/assets/numbers/outline/15.svg"
+    },
+    "16": {
+      "colored": "/assets/numbers/colored/16.svg",
+      "outline": "/assets/numbers/outline/16.svg"
+    },
+    "17": {
+      "colored": "/assets/numbers/colored/17.svg",
+      "outline": "/assets/numbers/outline/17.svg"
+    },
+    "18": {
+      "colored": "/assets/numbers/colored/18.svg",
+      "outline": "/assets/numbers/outline/18.svg"
+    },
+    "19": {
+      "colored": "/assets/numbers/colored/19.svg",
+      "outline": "/assets/numbers/outline/19.svg"
+    },
+    "20": {
+      "colored": "/assets/numbers/colored/20.svg",
+      "outline": "/assets/numbers/outline/20.svg"
+    }
+  },
+  "objects": {
+    "ant": {
+      "src": "/assets/objects/ant.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "apple": {
+      "src": "/assets/objects/apple.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "ball": {
+      "src": "/assets/objects/ball.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "bear": {
+      "src": "/assets/objects/bear.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "car": {
+      "src": "/assets/objects/car.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "cat": {
+      "src": "/assets/objects/cat.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "dog": {
+      "src": "/assets/objects/dog.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "donut": {
+      "src": "/assets/objects/donut.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "egg": {
+      "src": "/assets/objects/egg.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "elephant": {
+      "src": "/assets/objects/elephant.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "flower": {
+      "src": "/assets/objects/flower.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "frog": {
+      "src": "/assets/objects/frog.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "gift": {
+      "src": "/assets/objects/gift.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "grape": {
+      "src": "/assets/objects/grape.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "hat": {
+      "src": "/assets/objects/hat.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "house": {
+      "src": "/assets/objects/house.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "ice-cream": {
+      "src": "/assets/objects/ice-cream.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "igloo": {
+      "src": "/assets/objects/igloo.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "jelly": {
+      "src": "/assets/objects/jelly.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "juice": {
+      "src": "/assets/objects/juice.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "key": {
+      "src": "/assets/objects/key.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "kite": {
+      "src": "/assets/objects/kite.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "leaf": {
+      "src": "/assets/objects/leaf.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "lion": {
+      "src": "/assets/objects/lion.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "mango": {
+      "src": "/assets/objects/mango.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "moon": {
+      "src": "/assets/objects/moon.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "nest": {
+      "src": "/assets/objects/nest.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "notebook": {
+      "src": "/assets/objects/notebook.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "octopus": {
+      "src": "/assets/objects/octopus.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "orange": {
+      "src": "/assets/objects/orange.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "panda": {
+      "src": "/assets/objects/panda.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "pencil": {
+      "src": "/assets/objects/pencil.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "queen": {
+      "src": "/assets/objects/queen.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "quill": {
+      "src": "/assets/objects/quill.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "rainbow": {
+      "src": "/assets/objects/rainbow.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "rocket": {
+      "src": "/assets/objects/rocket.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "star": {
+      "src": "/assets/objects/star.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "sun": {
+      "src": "/assets/objects/sun.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "train": {
+      "src": "/assets/objects/train.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "tree": {
+      "src": "/assets/objects/tree.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "umbrella": {
+      "src": "/assets/objects/umbrella.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "unicorn": {
+      "src": "/assets/objects/unicorn.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "vase": {
+      "src": "/assets/objects/vase.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "volcano": {
+      "src": "/assets/objects/volcano.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "watermelone": {
+      "src": "/assets/objects/watermelone.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "whale": {
+      "src": "/assets/objects/whale.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "x-ray": {
+      "src": "/assets/objects/x-ray.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "xylophone": {
+      "src": "/assets/objects/xylophone.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "yacht": {
+      "src": "/assets/objects/yacht.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "yo-yo": {
+      "src": "/assets/objects/yo-yo.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "zebra": {
+      "src": "/assets/objects/zebra.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "zipper": {
+      "src": "/assets/objects/zipper.svg",
+      "category": "alphabet-word",
+      "kit": "alphabet"
+    },
+    "banana": {
+      "src": "/assets/objects/banana.svg",
+      "category": "fruit",
+      "kit": "math"
+    },
+    "cherry": {
+      "src": "/assets/objects/cherry.svg",
+      "category": "fruit",
+      "kit": "math"
+    },
+    "coconut": {
+      "src": "/assets/objects/coconut.svg",
+      "category": "fruit",
+      "kit": "math"
+    },
+    "kiwi": {
+      "src": "/assets/objects/kiwi.svg",
+      "category": "fruit",
+      "kit": "math"
+    },
+    "lemon": {
+      "src": "/assets/objects/lemon.svg",
+      "category": "fruit",
+      "kit": "math"
+    },
+    "peach": {
+      "src": "/assets/objects/peach.svg",
+      "category": "fruit",
+      "kit": "math"
+    },
+    "pear": {
+      "src": "/assets/objects/pear.svg",
+      "category": "fruit",
+      "kit": "math"
+    },
+    "pineapple": {
+      "src": "/assets/objects/pineapple.svg",
+      "category": "fruit",
+      "kit": "math"
+    },
+    "plum": {
+      "src": "/assets/objects/plum.svg",
+      "category": "fruit",
+      "kit": "math"
+    },
+    "strawberry": {
+      "src": "/assets/objects/strawberry.svg",
+      "category": "fruit",
+      "kit": "math"
+    },
+    "bird": {
+      "src": "/assets/objects/bird.svg",
+      "category": "animal",
+      "kit": "math"
+    },
+    "cow": {
+      "src": "/assets/objects/cow.svg",
+      "category": "animal",
+      "kit": "math"
+    },
+    "duck": {
+      "src": "/assets/objects/duck.svg",
+      "category": "animal",
+      "kit": "math"
+    },
+    "fox": {
+      "src": "/assets/objects/fox.svg",
+      "category": "animal",
+      "kit": "math"
+    },
+    "monkey": {
+      "src": "/assets/objects/monkey.svg",
+      "category": "animal",
+      "kit": "math"
+    },
+    "pig": {
+      "src": "/assets/objects/pig.svg",
+      "category": "animal",
+      "kit": "math"
+    },
+    "rabbit": {
+      "src": "/assets/objects/rabbit.svg",
+      "category": "animal",
+      "kit": "math"
+    },
+    "sheep": {
+      "src": "/assets/objects/sheep.svg",
+      "category": "animal",
+      "kit": "math"
+    },
+    "snail": {
+      "src": "/assets/objects/snail.svg",
+      "category": "animal",
+      "kit": "math"
+    },
+    "turtle": {
+      "src": "/assets/objects/turtle.svg",
+      "category": "animal",
+      "kit": "math"
+    },
+    "block": {
+      "src": "/assets/objects/block.svg",
+      "category": "toy",
+      "kit": "math"
+    },
+    "doll": {
+      "src": "/assets/objects/doll.svg",
+      "category": "toy",
+      "kit": "math"
+    },
+    "drum": {
+      "src": "/assets/objects/drum.svg",
+      "category": "toy",
+      "kit": "math"
+    },
+    "jump-rope": {
+      "src": "/assets/objects/jump-rope.svg",
+      "category": "toy",
+      "kit": "math"
+    },
+    "puzzle-piece": {
+      "src": "/assets/objects/puzzle-piece.svg",
+      "category": "toy",
+      "kit": "math"
+    },
+    "rabot": {
+      "src": "/assets/objects/rabot.svg",
+      "category": "toy",
+      "kit": "math"
+    },
+    "rocking-horse": {
+      "src": "/assets/objects/rocking-horse.svg",
+      "category": "toy",
+      "kit": "math"
+    },
+    "rubber-duck": {
+      "src": "/assets/objects/rubber-duck.svg",
+      "category": "toy",
+      "kit": "math"
+    },
+    "spinning-top": {
+      "src": "/assets/objects/spinning-top.svg",
+      "category": "toy",
+      "kit": "math"
+    },
+    "toy-plane": {
+      "src": "/assets/objects/toy-plane.svg",
+      "category": "toy",
+      "kit": "math"
+    },
+    "cake-slice": {
+      "src": "/assets/objects/cake-slice.svg",
+      "category": "sweet",
+      "kit": "math"
+    },
+    "candy": {
+      "src": "/assets/objects/candy.svg",
+      "category": "sweet",
+      "kit": "math"
+    },
+    "caramel": {
+      "src": "/assets/objects/caramel.svg",
+      "category": "sweet",
+      "kit": "math"
+    },
+    "chocolate-bar": {
+      "src": "/assets/objects/chocolate-bar.svg",
+      "category": "sweet",
+      "kit": "math"
+    },
+    "cookie": {
+      "src": "/assets/objects/cookie.svg",
+      "category": "sweet",
+      "kit": "math"
+    },
+    "cupcake": {
+      "src": "/assets/objects/cupcake.svg",
+      "category": "sweet",
+      "kit": "math"
+    },
+    "lollipop": {
+      "src": "/assets/objects/lollipop.svg",
+      "category": "sweet",
+      "kit": "math"
+    },
+    "macaron": {
+      "src": "/assets/objects/macaron.svg",
+      "category": "sweet",
+      "kit": "math"
+    },
+    "marshmallow": {
+      "src": "/assets/objects/marshmallow.svg",
+      "category": "sweet",
+      "kit": "math"
+    },
+    "waffle": {
+      "src": "/assets/objects/waffle.svg",
+      "category": "sweet",
+      "kit": "math"
+    },
+    "backpack": {
+      "src": "/assets/objects/backpack.svg",
+      "category": "school",
+      "kit": "math"
+    },
+    "book": {
+      "src": "/assets/objects/book.svg",
+      "category": "school",
+      "kit": "math"
+    },
+    "calculator": {
+      "src": "/assets/objects/calculator.svg",
+      "category": "school",
+      "kit": "math"
+    },
+    "school-chocolate-bar": {
+      "src": "/assets/objects/school-chocolate-bar.svg",
+      "category": "school",
+      "kit": "math"
+    },
+    "crayon": {
+      "src": "/assets/objects/crayon.svg",
+      "category": "school",
+      "kit": "math"
+    },
+    "eraser": {
+      "src": "/assets/objects/eraser.svg",
+      "category": "school",
+      "kit": "math"
+    },
+    "glue-stick": {
+      "src": "/assets/objects/glue-stick.svg",
+      "category": "school",
+      "kit": "math"
+    },
+    "paintbrush": {
+      "src": "/assets/objects/paintbrush.svg",
+      "category": "school",
+      "kit": "math"
+    },
+    "pen": {
+      "src": "/assets/objects/pen.svg",
+      "category": "school",
+      "kit": "math"
+    },
+    "ruler": {
+      "src": "/assets/objects/ruler.svg",
+      "category": "school",
+      "kit": "math"
+    },
+    "scissors": {
+      "src": "/assets/objects/scissors.svg",
+      "category": "school",
+      "kit": "math"
+    }
+  },
+  "ui": {
+    "buttons/back": "/assets/ui/buttons/back.svg",
+    "buttons/home": "/assets/ui/buttons/home.svg",
+    "buttons/next": "/assets/ui/buttons/next.svg",
+    "buttons/play": "/assets/ui/buttons/play.svg",
+    "buttons/replay": "/assets/ui/buttons/replay.svg",
+    "rewards/bronze-star": "/assets/ui/rewards/bronze-star.svg",
+    "rewards/gold-star": "/assets/ui/rewards/gold-star.svg",
+    "rewards/silver-star": "/assets/ui/rewards/silver-star.svg",
+    "rewards/trophy": "/assets/ui/rewards/trophy.svg",
+    "effects/confetti": "/assets/ui/effects/confetti.svg",
+    "effects/shine": "/assets/ui/effects/shine.svg",
+    "effects/sparkles": "/assets/ui/effects/sparkles.svg"
+  },
+  "backgrounds": [
+    "/assets/backgrounds/alphabet-1_background.png",
+    "/assets/backgrounds/alphabet-2_background.png",
+    "/assets/backgrounds/alphabet-3_background.png",
+    "/assets/backgrounds/alphabet-4_background.png",
+    "/assets/backgrounds/math-background_1.png",
+    "/assets/backgrounds/math-background_2.png",
+    "/assets/backgrounds/math-background_3.png",
+    "/assets/backgrounds/math-background_4.png"
+  ],
+  "notes": [
+    "cat/thinking: \"Thinking_.png\" placed as frame 4",
+    "cat/pointing: \"Pointing_.png\" placed as frame 6",
+    "bunny has no \"sad\" state in the kit; the app falls back to \"thinking\".",
+    "Alphabet-kit object SVGs: English caption <text> removed at build time (derived asset; confirm modification is allowed by the CraftPix license).",
+    "Kit only ships A–Z. Vietnamese letters Ă Â Đ Ê Ô Ơ Ư are composed in code (see src/features/learning/components/LetterGlyph.tsx).",
+    "License: CraftPix free license (https://craftpix.net/file-licenses/). Confirm terms with legal before release."
+  ]
+}

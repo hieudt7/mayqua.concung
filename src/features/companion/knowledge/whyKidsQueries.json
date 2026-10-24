@@ -1,0 +1,1018 @@
+{
+ "_note": "Bộ câu hỏi 'bé hay nói' dùng để kiểm tra khả năng tìm mục trả lời. kind='mapped': câu hỏi (do TECHVIFY viết) cần ra đúng mục entryId trong whyKids.json. kind='gap': chủ đề bé hay hỏi nhưng sách chưa trả lời được; chưa có đáp án, cần nguồn được cấp phép khác. origin='web-theme': ý tưởng chủ đề lấy từ kết quả tìm kiếm (sách thiếu nhi và bài tư vấn phụ huynh), đã diễn đạt lại, không sao chép danh sách. Các nguồn chỉ là gợi ý chủ đề, không phải nguồn kiến thức.",
+ "webThemeSources": [
+  "https://www.goodreads.com/book/454746/questions",
+  "https://www.sheknows.com/parenting/articles/2036571/gross-kid-health-questions/",
+  "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.te6262",
+  "https://vnexpress.net/tra-loi-cac-cau-hoi-kho-cua-be-2265693.html"
+ ],
+ "queries": [
+  {
+   "query": "cơ thể mình làm bằng cái gì hả mẹ",
+   "entryId": "co-the-bao-nhieu-te-bao",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con buồn ngủ là con ngáp, sao vậy",
+   "entryId": "ngap",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "mùa đông tay con lạnh mà mắt con thì không",
+   "entryId": "mat-khong-lanh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao chạy lâu con hết hơi mệt quá",
+   "entryId": "met-moi",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao bố cao hơn mẹ vậy",
+   "entryId": "nam-cao-hon-nu",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao con có sức mạnh để nhấc đồ",
+   "entryId": "suc-luc",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con ngồi xổm xong đứng dậy bị choáng",
+   "entryId": "ngoi-xom-chong-mat",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao đi tè xong con run run",
+   "entryId": "tieu-xong-rung-minh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao con chạy xong tim đập thình thịch",
+   "entryId": "tim-dap-nhanh-cham",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "tế bào nào là dài nhất trong người",
+   "entryId": "te-bao-dai-nhat",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao con phải ngủ nhiều hơn ông",
+   "entryId": "tre-ngu-nhieu",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "xem tivi gần con bị mỏi mắt",
+   "entryId": "mat-moi-nhin-gan",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con liếm mồ hôi thấy mặn mặn",
+   "entryId": "mo-hoi-man",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao con bị viêm amidan đau họng",
+   "entryId": "viem-amidan",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao tối nào con cũng phải đi ngủ",
+   "entryId": "tai-sao-phai-ngu",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "chú hàng xóm còn trẻ mà tóc trắng sao vậy",
+   "entryId": "toc-bac-tre",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "mẹ không có râu như bố sao vậy mẹ",
+   "entryId": "phu-nu-khong-rau",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con ngại là mặt con đỏ lên",
+   "entryId": "do-mat-xau-ho",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "em con ngủ hay nghiến răng kêu ken két",
+   "entryId": "nghien-rang",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "anh hai sao mặt nổi mụn",
+   "entryId": "trung-ca",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "bơi xong lên bờ thấy lạnh run",
+   "entryId": "lanh-khi-len-bo",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con bị cảm sao mũi con tịt",
+   "entryId": "nghet-mui",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "bác sĩ bảo con thè lưỡi ra để làm gì",
+   "entryId": "bac-si-xem-luoi",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao bạn con ốm phải truyền nước",
+   "entryId": "truyen-dich",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "ngủ nằm sấp có tốt không",
+   "entryId": "tu-the-ngu",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sáng nào ngủ dậy con cũng lờ đờ",
+   "entryId": "ngu-day-ue-oai",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "mẹ bảo con đừng dụi mắt tại sao",
+   "entryId": "dui-mat",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao bạn nước ngoài tóc màu vàng",
+   "entryId": "toc-den-vang",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "ông phải đo huyết áp là gì vậy",
+   "entryId": "huyet-ap",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con ngửi thấy mùi thơm bằng cách nào",
+   "entryId": "mui-ngui-mui",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao tai con có ráy vàng vàng",
+   "entryId": "ray-tai",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "làm sao để không bị già",
+   "entryId": "lam-cham-lao-hoa",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "đêm qua con nằm mơ mà vẫn nhớ",
+   "entryId": "nho-giac-mo",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao đi ngủ phải kê gối",
+   "entryId": "goi-dau",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao ông mất sớm hơn bà",
+   "entryId": "dan-ong-tho",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con nhớ chuyện hồi con một tuổi không",
+   "entryId": "nho-qua-khu",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "thông minh là giỏi toán thôi hả",
+   "entryId": "tri-thong-minh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "nha sĩ lấy cao răng để làm gì",
+   "entryId": "cao-rang",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao chị gái lớn cứ cáu gắt",
+   "entryId": "tuoi-day-thi-tinh-khi",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao đầu con có đường khe khe",
+   "entryId": "xuong-dau-khe",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao đầu con có vảy trắng ngứa ngứa",
+   "entryId": "gau",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "lông mày để làm gì vậy mẹ",
+   "entryId": "long-may",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "người mất rồi linh hồn đi đâu",
+   "entryId": "linh-hon",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao người thắng cuộc được đội vòng lá",
+   "entryId": "vong-nguyet-que",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao bạn ấy thuận tay trái còn con tay phải",
+   "entryId": "thuan-tay-phai",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "chơi vui thì hết giờ nhanh lắm",
+   "entryId": "thoi-gian-troi-nhanh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao em bé chưa biết đi",
+   "entryId": "biet-di-sau-mot-tuoi",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao bố ra mồ hôi nhiều hơn mẹ",
+   "entryId": "dan-ong-mo-hoi",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao con bị đau là khóc",
+   "entryId": "khoc",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao tai con không vẫy được như tai mèo",
+   "entryId": "tai-khong-cu-dong",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "nhìn thấy bánh kem là con chảy nước miếng",
+   "entryId": "chay-nuoc-mieng",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao con nghe mẹ gọi mà biết mẹ ở đâu",
+   "entryId": "tai-biet-huong",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "mắt con nhìn thấy mọi thứ bằng cách nào",
+   "entryId": "mat-nhin-duoc",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "quay vòng vòng xong con chóng mặt",
+   "entryId": "chong-mat-xoay",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "bố ngủ khò khò kêu to lắm",
+   "entryId": "ngay-khi-ngu",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "mũi con tự nhiên chảy máu",
+   "entryId": "chay-mau-cam",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao mũi con có nước mũi",
+   "entryId": "chay-nuoc-mui",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "đang bơi bị rút chân đau",
+   "entryId": "chuot-rut",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao môi con màu đỏ",
+   "entryId": "moi-do",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao mình có hai cái lỗ mũi",
+   "entryId": "hai-lo-mui",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con va đầu vào cửa nổi cục u",
+   "entryId": "dau-sung-cuc",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con bị trầy da sao tự hết",
+   "entryId": "vet-thuong-tu-lien",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao con không ngủ được khi mở mắt",
+   "entryId": "ngu-mo-mat",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao ngủ là có giấc mơ",
+   "entryId": "ngu-hay-mo",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sáng dậy mắt con có ghèn",
+   "entryId": "gi-mat",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con ngáp xong mắt ướt nước mắt",
+   "entryId": "ngap-chay-nuoc-mat",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "người không nhìn thấy có mơ không",
+   "entryId": "nguoi-mu-nam-mo",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "mắt con cứ giật giật",
+   "entryId": "nhay-mat",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "đi nắng về da con đen đi",
+   "entryId": "da-sam-mua-he",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "đứng trên tầng cao nhìn xuống con sợ choáng",
+   "entryId": "tren-cao-chong-mat",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao mỗi bạn một màu da",
+   "entryId": "mau-da",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "răng khôn là răng gì",
+   "entryId": "rang-khon",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "răng ông trông dài ra sao vậy",
+   "entryId": "chan-rang-lo",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao tay mình có năm ngón",
+   "entryId": "nam-ngon-tay",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao chân con phẳng phẳng không cong",
+   "entryId": "ban-chan-bang",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "mẹ cù chân con là con cười",
+   "entryId": "nhot",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao mắt mình ở phía trước",
+   "entryId": "mat-tren-mat",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con bẻ ngón tay kêu rắc rắc",
+   "entryId": "be-khop-keu",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "trời lạnh con thở ra khói",
+   "entryId": "tho-ra-khoi",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao con khỉ nhiều lông mà mình ít lông",
+   "entryId": "it-long",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao người mình lúc nào cũng ấm",
+   "entryId": "than-nhiet-37",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con bị nấc cụt hoài sao vậy",
+   "entryId": "nac-cut",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao con thấy buồn với giận",
+   "entryId": "cam-xuc-tieu-cuc",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao mình hay cười",
+   "entryId": "cuoi",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao con hắt xì",
+   "entryId": "hat-hoi",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "hắt hơi là con nhắm mắt lại",
+   "entryId": "hat-hoi-nham-mat",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao người lớn không cao thêm nữa",
+   "entryId": "khong-lon-mai",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "trời rét răng con đánh lập cập",
+   "entryId": "run-khi-lanh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "dụi mắt mạnh thấy sao sáng lấp lánh",
+   "entryId": "no-dom-dom",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao ngón cái ngắn hơn ngón khác",
+   "entryId": "ngon-cai-hai-dot",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao móng tay cứ dài ra",
+   "entryId": "mong-tay-moc",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con lạnh là nổi da gà",
+   "entryId": "noi-da-ga",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "ngồi lâu con bị tê chân",
+   "entryId": "te-chan",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao mắt bạn màu xanh",
+   "entryId": "mau-mat",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "ban đêm sao con không thấy màu",
+   "entryId": "khong-thay-mau-trong-toi",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "nhóm máu của con là gì",
+   "entryId": "nhom-mau",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con vui quá mà con khóc",
+   "entryId": "vui-khoc",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao tim nằm bên trái",
+   "entryId": "tim-ben-trai",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao lông mày ngắn còn tóc thì dài",
+   "entryId": "long-may-khong-dai",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao ông bà có nếp nhăn và già",
+   "entryId": "gia-di",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao tóc bà trắng hết",
+   "entryId": "toc-bac",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao giọng mẹ khác giọng bố",
+   "entryId": "tieng-noi-khac",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao răng cửa dẹt mà răng khác nhọn",
+   "entryId": "rang-khac-hinh-dang",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao răng sữa của con rụng",
+   "entryId": "moc-rang-hai-lan",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con tức giận là mặt đỏ bừng",
+   "entryId": "do-mat-tia-tai",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "bụng con đói kêu ùng ục",
+   "entryId": "bung-doi-ung-uc",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con đi vệ sinh xong vẫn chưa thấy hết",
+   "entryId": "di-ngoai-khong-ket",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "ăn nhiều kẹo là con đau bụng",
+   "entryId": "tre-benh-tieu-hoa",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "chú say rượu đi loạng choạng",
+   "entryId": "say-ruou-xieu-veo",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao con nít không được uống rượu",
+   "entryId": "tre-uong-ruou",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "cái gan trong người mình làm gì",
+   "entryId": "gan",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con cắn phải lưỡi sao mau hết",
+   "entryId": "luoi-lanh-nhanh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "thuốc kháng sinh là gì mà không tự uống",
+   "entryId": "khang-sinh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "đi lấy máu sao phải nhịn ăn",
+   "entryId": "xet-nghiem-luc-doi",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "uống thuốc sao hết bệnh",
+   "entryId": "thuoc-chua-benh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "có nên cho con uống thuốc bổ không",
+   "entryId": "thuoc-bo",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao không được thử ma túy",
+   "entryId": "thuoc-gay-nghien",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao đi nắng lâu bị cháy da",
+   "entryId": "tam-nang",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "uống sữa trước khi ngủ có tốt không",
+   "entryId": "sua-truoc-khi-ngu",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "nghe nhạc con thấy vui hơn",
+   "entryId": "am-nhac-chua-benh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao con phải tắm mỗi ngày",
+   "entryId": "tam-nuoc-lanh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "câu xuân ấm thu lạnh là gì",
+   "entryId": "xuan-am-thu-lanh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "con đấm lưng cho bà bà bảo dễ chịu",
+   "entryId": "dam-lung",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "nhà thông minh là gì",
+   "entryId": "mang-gia-dinh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "điện thoại số khác điện thoại thường chỗ nào",
+   "entryId": "dien-thoai-so",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "tín hiệu số là gì vậy",
+   "entryId": "thong-tin-so-lieu",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "vệ tinh làm sao truyền hình về tivi",
+   "entryId": "vo-tuyen-ve-tinh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao mẹ quẹt thẻ là mua được đồ",
+   "entryId": "the-tin-dung",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "cắm thẻ vào máy điện thoại công cộng là gọi được hả",
+   "entryId": "the-goi-dien-thoai",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "gọi điện thoại mà nói to thì bên kia nghe rõ hơn không",
+   "entryId": "noi-to-nghe-ro",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sấm sét có làm hỏng đồ điện không",
+   "entryId": "set-hong-dien-thoai",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "máy fax gửi giấy đi bằng cách nào",
+   "entryId": "may-fax",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "cpu là gì trong máy tính",
+   "entryId": "cpu",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao máy tính phải có bộ nhớ",
+   "entryId": "bo-nho-trong",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "đĩa mềm cất thông tin kiểu gì",
+   "entryId": "du-lieu-dia-tu",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "phần mềm với chương trình là một hả",
+   "entryId": "phan-mem-chuong-trinh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao máy tính bị virus",
+   "entryId": "virut-may-tinh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "mạng máy tính từ đâu mà có",
+   "entryId": "mang-may-tinh",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "điện thoại nội bộ là gì ở công ty",
+   "entryId": "dien-thoai-noi-bo",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao điện thoại di động nghe không rõ bằng điện thoại bàn",
+   "entryId": "dien-thoai-di-dong-khong-ro",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "độ phân giải màn hình là gì",
+   "entryId": "khoang-cach-diem-do-phan-giai",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "nói với máy tính mà nó nghe hiểu",
+   "entryId": "may-tinh-nghe",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao điện thoại biết nói chuyện",
+   "entryId": "may-tinh-noi",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "máy tính có thông minh hơn người không",
+   "entryId": "may-tinh-thay-nao",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "mấy vạch đen trắng trên hộp là gì",
+   "entryId": "ma-vach",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "cô thu ngân quẹt mã vạch sao hiện giá",
+   "entryId": "may-tinh-phan-biet-ma-vach",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "internet để làm gì vậy mẹ",
+   "entryId": "internet",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "đầu thu hẹn giờ tự bật là sao",
+   "entryId": "dau-thu-tu-dong",
+   "kind": "mapped",
+   "origin": "own"
+  },
+  {
+   "query": "sao con bị đói",
+   "entryId": "bung-doi-ung-uc",
+   "kind": "mapped",
+   "origin": "web-theme"
+  },
+  {
+   "query": "sao con phải bôi kem chống nắng",
+   "entryId": "tam-nang",
+   "kind": "mapped",
+   "origin": "web-theme",
+   "note": "Sách nói về tác hại của nắng gắt, không nhắc kem chống nắng."
+  },
+  {
+   "query": "sao con có lông mi",
+   "entryId": "long-may",
+   "kind": "mapped",
+   "origin": "web-theme",
+   "note": "Sách nhắc lông mi cùng nhóm với lông mày, không có mục riêng."
+  },
+  {
+   "query": "sao đánh răng phải đánh sau khi ăn",
+   "entryId": "cao-rang",
+   "kind": "mapped",
+   "origin": "web-theme"
+  },
+  {
+   "query": "sao con bị nóng sốt",
+   "entryId": "than-nhiet-37",
+   "kind": "mapped",
+   "origin": "web-theme",
+   "note": "Sách chỉ nói về thân nhiệt bình thường, không nói về sốt."
+  },
+  {
+   "query": "sao có bạn sinh đôi giống hệt nhau",
+   "entryId": null,
+   "kind": "gap",
+   "origin": "web-theme",
+   "reason": "Sách chưa có nội dung để trả lời; không tự thêm đáp án."
+  },
+  {
+   "query": "sao máu màu đỏ",
+   "entryId": null,
+   "kind": "gap",
+   "origin": "web-theme",
+   "reason": "Sách chưa có nội dung để trả lời; không tự thêm đáp án."
+  },
+  {
+   "query": "sao xương cứng mà vẫn uốn cong được",
+   "entryId": null,
+   "kind": "gap",
+   "origin": "web-theme",
+   "reason": "Sách chưa có nội dung để trả lời; không tự thêm đáp án."
+  },
+  {
+   "query": "em bé từ đâu ra",
+   "entryId": null,
+   "kind": "gap",
+   "origin": "web-theme",
+   "reason": "Sách chưa có nội dung để trả lời; không tự thêm đáp án.",
+   "note": "Chủ đề nhạy cảm: nên để ba mẹ trả lời theo cách riêng của gia đình; mascot chỉ chuyển câu hỏi cho ba mẹ."
+  },
+  {
+   "query": "sao bạn trai và bạn gái có cơ thể khác nhau",
+   "entryId": null,
+   "kind": "gap",
+   "origin": "web-theme",
+   "reason": "Sách chưa có nội dung để trả lời; không tự thêm đáp án.",
+   "note": "Chủ đề nhạy cảm: nên để ba mẹ trả lời theo cách riêng của gia đình; mascot chỉ chuyển câu hỏi cho ba mẹ."
+  },
+  {
+   "query": "sao con bị ho",
+   "entryId": null,
+   "kind": "gap",
+   "origin": "own",
+   "reason": "Sách chưa có nội dung để trả lời; không tự thêm đáp án."
+  },
+  {
+   "query": "sao con bị ngứa khi muỗi đốt",
+   "entryId": null,
+   "kind": "gap",
+   "origin": "own",
+   "reason": "Sách chưa có nội dung để trả lời; không tự thêm đáp án."
+  },
+  {
+   "query": "sao con bị sâu răng",
+   "entryId": null,
+   "kind": "gap",
+   "origin": "own",
+   "reason": "Sách chưa có nội dung để trả lời; không tự thêm đáp án."
+  },
+  {
+   "query": "sao bầu trời màu xanh",
+   "entryId": null,
+   "kind": "gap",
+   "origin": "own",
+   "reason": "Sách chưa có nội dung để trả lời; không tự thêm đáp án."
+  },
+  {
+   "query": "sao trời lại mưa",
+   "entryId": null,
+   "kind": "gap",
+   "origin": "own",
+   "reason": "Sách chưa có nội dung để trả lời; không tự thêm đáp án."
+  },
+  {
+   "query": "sao nước biển mặn",
+   "entryId": null,
+   "kind": "gap",
+   "origin": "own",
+   "reason": "Sách chưa có nội dung để trả lời; không tự thêm đáp án."
+  },
+  {
+   "query": "sao mặt trăng cứ đi theo con",
+   "entryId": null,
+   "kind": "gap",
+   "origin": "own",
+   "reason": "Sách chưa có nội dung để trả lời; không tự thêm đáp án."
+  }
+ ]
+}

@@ -1,0 +1,3962 @@
+[
+  {
+    "id": "m-001",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 1,
+    "prompt": "Có bao nhiêu quả chuối?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu quả chuối nhé!",
+    "assetIds": [
+      "object:banana"
+    ],
+    "payload": {
+      "objectId": "banana",
+      "count": 1,
+      "options": [
+        1,
+        2,
+        4
+      ]
+    },
+    "answer": 1,
+    "hints": [
+      "Chạm vào từng quả chuối để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một."
+    ],
+    "explanation": "Có 1 quả chuối. Số 1 đọc là một.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-002",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 1,
+    "prompt": "Có bao nhiêu quả anh đào?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu quả anh đào nhé!",
+    "assetIds": [
+      "object:cherry"
+    ],
+    "payload": {
+      "objectId": "cherry",
+      "count": 2,
+      "options": [
+        1,
+        5,
+        2
+      ]
+    },
+    "answer": 2,
+    "hints": [
+      "Chạm vào từng quả anh đào để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai."
+    ],
+    "explanation": "Có 2 quả anh đào. Số 2 đọc là hai.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-003",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 1,
+    "prompt": "Có bao nhiêu quả dâu tây?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu quả dâu tây nhé!",
+    "assetIds": [
+      "object:strawberry"
+    ],
+    "payload": {
+      "objectId": "strawberry",
+      "count": 3,
+      "options": [
+        3,
+        5,
+        2
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "Chạm vào từng quả dâu tây để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba."
+    ],
+    "explanation": "Có 3 quả dâu tây. Số 3 đọc là ba.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-004",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 1,
+    "prompt": "Có bao nhiêu quả lê?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu quả lê nhé!",
+    "assetIds": [
+      "object:pear"
+    ],
+    "payload": {
+      "objectId": "pear",
+      "count": 4,
+      "options": [
+        4,
+        5,
+        2
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Chạm vào từng quả lê để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn."
+    ],
+    "explanation": "Có 4 quả lê. Số 4 đọc là bốn.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-005",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 1,
+    "prompt": "Có bao nhiêu quả đào?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu quả đào nhé!",
+    "assetIds": [
+      "object:peach"
+    ],
+    "payload": {
+      "objectId": "peach",
+      "count": 5,
+      "options": [
+        8,
+        3,
+        5
+      ]
+    },
+    "answer": 5,
+    "hints": [
+      "Chạm vào từng quả đào để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn, năm."
+    ],
+    "explanation": "Có 5 quả đào. Số 5 đọc là năm.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-006",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 2,
+    "prompt": "Có bao nhiêu con vịt?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu con vịt nhé!",
+    "assetIds": [
+      "object:duck"
+    ],
+    "payload": {
+      "objectId": "duck",
+      "count": 6,
+      "options": [
+        5,
+        4,
+        6
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Chạm vào từng con vịt để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn, năm, sáu."
+    ],
+    "explanation": "Có 6 con vịt. Số 6 đọc là sáu.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-007",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 2,
+    "prompt": "Có bao nhiêu con heo?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu con heo nhé!",
+    "assetIds": [
+      "object:pig"
+    ],
+    "payload": {
+      "objectId": "pig",
+      "count": 7,
+      "options": [
+        5,
+        8,
+        7
+      ]
+    },
+    "answer": 7,
+    "hints": [
+      "Chạm vào từng con heo để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn, năm, sáu, bảy."
+    ],
+    "explanation": "Có 7 con heo. Số 7 đọc là bảy.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-008",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 2,
+    "prompt": "Có bao nhiêu con thỏ?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu con thỏ nhé!",
+    "assetIds": [
+      "object:rabbit"
+    ],
+    "payload": {
+      "objectId": "rabbit",
+      "count": 8,
+      "options": [
+        5,
+        10,
+        8
+      ]
+    },
+    "answer": 8,
+    "hints": [
+      "Chạm vào từng con thỏ để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn, năm, sáu, bảy, tám."
+    ],
+    "explanation": "Có 8 con thỏ. Số 8 đọc là tám.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-009",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 3,
+    "prompt": "Có bao nhiêu con cừu?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu con cừu nhé!",
+    "assetIds": [
+      "object:sheep"
+    ],
+    "payload": {
+      "objectId": "sheep",
+      "count": 9,
+      "options": [
+        9,
+        7,
+        6
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Chạm vào từng con cừu để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn, năm, sáu, bảy, tám, chín."
+    ],
+    "explanation": "Có 9 con cừu. Số 9 đọc là chín.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-010",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 3,
+    "prompt": "Có bao nhiêu con chim?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu con chim nhé!",
+    "assetIds": [
+      "object:bird"
+    ],
+    "payload": {
+      "objectId": "bird",
+      "count": 10,
+      "options": [
+        8,
+        10,
+        9
+      ]
+    },
+    "answer": 10,
+    "hints": [
+      "Chạm vào từng con chim để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười."
+    ],
+    "explanation": "Có 10 con chim. Số 10 đọc là mười.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-011",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 1,
+    "prompt": "Có bao nhiêu cái bánh quy?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu cái bánh quy nhé!",
+    "assetIds": [
+      "object:cookie"
+    ],
+    "payload": {
+      "objectId": "cookie",
+      "count": 1,
+      "options": [
+        2,
+        3,
+        1
+      ]
+    },
+    "answer": 1,
+    "hints": [
+      "Chạm vào từng cái bánh quy để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một."
+    ],
+    "explanation": "Có 1 cái bánh quy. Số 1 đọc là một.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-012",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 1,
+    "prompt": "Có bao nhiêu cái bánh nhỏ?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu cái bánh nhỏ nhé!",
+    "assetIds": [
+      "object:cupcake"
+    ],
+    "payload": {
+      "objectId": "cupcake",
+      "count": 2,
+      "options": [
+        4,
+        2,
+        1
+      ]
+    },
+    "answer": 2,
+    "hints": [
+      "Chạm vào từng cái bánh nhỏ để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai."
+    ],
+    "explanation": "Có 2 cái bánh nhỏ. Số 2 đọc là hai.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-013",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 1,
+    "prompt": "Có bao nhiêu cái kẹo?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu cái kẹo nhé!",
+    "assetIds": [
+      "object:candy"
+    ],
+    "payload": {
+      "objectId": "candy",
+      "count": 3,
+      "options": [
+        2,
+        6,
+        3
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "Chạm vào từng cái kẹo để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba."
+    ],
+    "explanation": "Có 3 cái kẹo. Số 3 đọc là ba.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-014",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 1,
+    "prompt": "Có bao nhiêu cây kẹo mút?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu cây kẹo mút nhé!",
+    "assetIds": [
+      "object:lollipop"
+    ],
+    "payload": {
+      "objectId": "lollipop",
+      "count": 4,
+      "options": [
+        1,
+        4,
+        5
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Chạm vào từng cây kẹo mút để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn."
+    ],
+    "explanation": "Có 4 cây kẹo mút. Số 4 đọc là bốn.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-015",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 1,
+    "prompt": "Có bao nhiêu cái trống?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu cái trống nhé!",
+    "assetIds": [
+      "object:drum"
+    ],
+    "payload": {
+      "objectId": "drum",
+      "count": 5,
+      "options": [
+        5,
+        3,
+        6
+      ]
+    },
+    "answer": 5,
+    "hints": [
+      "Chạm vào từng cái trống để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn, năm."
+    ],
+    "explanation": "Có 5 cái trống. Số 5 đọc là năm.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-016",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 2,
+    "prompt": "Có bao nhiêu con búp bê?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu con búp bê nhé!",
+    "assetIds": [
+      "object:doll"
+    ],
+    "payload": {
+      "objectId": "doll",
+      "count": 6,
+      "options": [
+        5,
+        8,
+        6
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Chạm vào từng con búp bê để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn, năm, sáu."
+    ],
+    "explanation": "Có 6 con búp bê. Số 6 đọc là sáu.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-017",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 2,
+    "prompt": "Có bao nhiêu khối gỗ?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu khối gỗ nhé!",
+    "assetIds": [
+      "object:block"
+    ],
+    "payload": {
+      "objectId": "block",
+      "count": 7,
+      "options": [
+        7,
+        8,
+        5
+      ]
+    },
+    "answer": 7,
+    "hints": [
+      "Chạm vào từng khối gỗ để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn, năm, sáu, bảy."
+    ],
+    "explanation": "Có 7 khối gỗ. Số 7 đọc là bảy.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-018",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 2,
+    "prompt": "Có bao nhiêu miếng ghép?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu miếng ghép nhé!",
+    "assetIds": [
+      "object:puzzle-piece"
+    ],
+    "payload": {
+      "objectId": "puzzle-piece",
+      "count": 8,
+      "options": [
+        8,
+        7,
+        6
+      ]
+    },
+    "answer": 8,
+    "hints": [
+      "Chạm vào từng miếng ghép để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn, năm, sáu, bảy, tám."
+    ],
+    "explanation": "Có 8 miếng ghép. Số 8 đọc là tám.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-019",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 3,
+    "prompt": "Có bao nhiêu quả chuối?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu quả chuối nhé!",
+    "assetIds": [
+      "object:banana"
+    ],
+    "payload": {
+      "objectId": "banana",
+      "count": 9,
+      "options": [
+        8,
+        7,
+        9
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Chạm vào từng quả chuối để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn, năm, sáu, bảy, tám, chín."
+    ],
+    "explanation": "Có 9 quả chuối. Số 9 đọc là chín.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-020",
+    "subject": "math",
+    "type": "COUNT_OBJECTS",
+    "skillId": "math.count",
+    "difficulty": 3,
+    "prompt": "Có bao nhiêu quả anh đào?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu quả anh đào nhé!",
+    "assetIds": [
+      "object:cherry"
+    ],
+    "payload": {
+      "objectId": "cherry",
+      "count": 10,
+      "options": [
+        7,
+        10,
+        8
+      ]
+    },
+    "answer": 10,
+    "hints": [
+      "Chạm vào từng quả anh đào để đếm, mỗi lần một cái.",
+      "Đếm từng cái một: một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười."
+    ],
+    "explanation": "Có 10 quả anh đào. Số 10 đọc là mười.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-021",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 1,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số một.",
+    "assetIds": [
+      "number:3",
+      "number:4",
+      "number:0",
+      "number:1"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:3",
+          "item": {
+            "kind": "number",
+            "value": 3
+          }
+        },
+        {
+          "id": "n:4",
+          "item": {
+            "kind": "number",
+            "value": 4
+          }
+        },
+        {
+          "id": "n:0",
+          "item": {
+            "kind": "number",
+            "value": 0
+          }
+        },
+        {
+          "id": "n:1",
+          "item": {
+            "kind": "number",
+            "value": 1
+          }
+        }
+      ]
+    },
+    "answer": "n:1",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"một\"."
+    ],
+    "explanation": "Đây là số 1, đọc là một.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-022",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 1,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số hai.",
+    "assetIds": [
+      "number:3",
+      "number:2",
+      "number:5",
+      "number:0"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:3",
+          "item": {
+            "kind": "number",
+            "value": 3
+          }
+        },
+        {
+          "id": "n:2",
+          "item": {
+            "kind": "number",
+            "value": 2
+          }
+        },
+        {
+          "id": "n:5",
+          "item": {
+            "kind": "number",
+            "value": 5
+          }
+        },
+        {
+          "id": "n:0",
+          "item": {
+            "kind": "number",
+            "value": 0
+          }
+        }
+      ]
+    },
+    "answer": "n:2",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"hai\"."
+    ],
+    "explanation": "Đây là số 2, đọc là hai.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-023",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 1,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số ba.",
+    "assetIds": [
+      "number:6",
+      "number:1",
+      "number:4",
+      "number:3"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:6",
+          "item": {
+            "kind": "number",
+            "value": 6
+          }
+        },
+        {
+          "id": "n:1",
+          "item": {
+            "kind": "number",
+            "value": 1
+          }
+        },
+        {
+          "id": "n:4",
+          "item": {
+            "kind": "number",
+            "value": 4
+          }
+        },
+        {
+          "id": "n:3",
+          "item": {
+            "kind": "number",
+            "value": 3
+          }
+        }
+      ]
+    },
+    "answer": "n:3",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"ba\"."
+    ],
+    "explanation": "Đây là số 3, đọc là ba.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-024",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 1,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số bốn.",
+    "assetIds": [
+      "number:4",
+      "number:6",
+      "number:7",
+      "number:5"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:4",
+          "item": {
+            "kind": "number",
+            "value": 4
+          }
+        },
+        {
+          "id": "n:6",
+          "item": {
+            "kind": "number",
+            "value": 6
+          }
+        },
+        {
+          "id": "n:7",
+          "item": {
+            "kind": "number",
+            "value": 7
+          }
+        },
+        {
+          "id": "n:5",
+          "item": {
+            "kind": "number",
+            "value": 5
+          }
+        }
+      ]
+    },
+    "answer": "n:4",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"bốn\"."
+    ],
+    "explanation": "Đây là số 4, đọc là bốn.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-025",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 1,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số năm.",
+    "assetIds": [
+      "number:3",
+      "number:8",
+      "number:4",
+      "number:5"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:3",
+          "item": {
+            "kind": "number",
+            "value": 3
+          }
+        },
+        {
+          "id": "n:8",
+          "item": {
+            "kind": "number",
+            "value": 8
+          }
+        },
+        {
+          "id": "n:4",
+          "item": {
+            "kind": "number",
+            "value": 4
+          }
+        },
+        {
+          "id": "n:5",
+          "item": {
+            "kind": "number",
+            "value": 5
+          }
+        }
+      ]
+    },
+    "answer": "n:5",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"năm\"."
+    ],
+    "explanation": "Đây là số 5, đọc là năm.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-026",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số sáu.",
+    "assetIds": [
+      "number:6",
+      "number:3",
+      "number:8",
+      "number:9"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:6",
+          "item": {
+            "kind": "number",
+            "value": 6
+          }
+        },
+        {
+          "id": "n:3",
+          "item": {
+            "kind": "number",
+            "value": 3
+          }
+        },
+        {
+          "id": "n:8",
+          "item": {
+            "kind": "number",
+            "value": 8
+          }
+        },
+        {
+          "id": "n:9",
+          "item": {
+            "kind": "number",
+            "value": 9
+          }
+        }
+      ]
+    },
+    "answer": "n:6",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"sáu\"."
+    ],
+    "explanation": "Đây là số 6, đọc là sáu.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-027",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số bảy.",
+    "assetIds": [
+      "number:4",
+      "number:5",
+      "number:8",
+      "number:7"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:4",
+          "item": {
+            "kind": "number",
+            "value": 4
+          }
+        },
+        {
+          "id": "n:5",
+          "item": {
+            "kind": "number",
+            "value": 5
+          }
+        },
+        {
+          "id": "n:8",
+          "item": {
+            "kind": "number",
+            "value": 8
+          }
+        },
+        {
+          "id": "n:7",
+          "item": {
+            "kind": "number",
+            "value": 7
+          }
+        }
+      ]
+    },
+    "answer": "n:7",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"bảy\"."
+    ],
+    "explanation": "Đây là số 7, đọc là bảy.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-028",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số tám.",
+    "assetIds": [
+      "number:6",
+      "number:10",
+      "number:7",
+      "number:8"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:6",
+          "item": {
+            "kind": "number",
+            "value": 6
+          }
+        },
+        {
+          "id": "n:10",
+          "item": {
+            "kind": "number",
+            "value": 10
+          }
+        },
+        {
+          "id": "n:7",
+          "item": {
+            "kind": "number",
+            "value": 7
+          }
+        },
+        {
+          "id": "n:8",
+          "item": {
+            "kind": "number",
+            "value": 8
+          }
+        }
+      ]
+    },
+    "answer": "n:8",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"tám\"."
+    ],
+    "explanation": "Đây là số 8, đọc là tám.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-029",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số chín.",
+    "assetIds": [
+      "number:8",
+      "number:11",
+      "number:9",
+      "number:7"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:8",
+          "item": {
+            "kind": "number",
+            "value": 8
+          }
+        },
+        {
+          "id": "n:11",
+          "item": {
+            "kind": "number",
+            "value": 11
+          }
+        },
+        {
+          "id": "n:9",
+          "item": {
+            "kind": "number",
+            "value": 9
+          }
+        },
+        {
+          "id": "n:7",
+          "item": {
+            "kind": "number",
+            "value": 7
+          }
+        }
+      ]
+    },
+    "answer": "n:9",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"chín\"."
+    ],
+    "explanation": "Đây là số 9, đọc là chín.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-030",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số mười.",
+    "assetIds": [
+      "number:8",
+      "number:12",
+      "number:11",
+      "number:10"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:8",
+          "item": {
+            "kind": "number",
+            "value": 8
+          }
+        },
+        {
+          "id": "n:12",
+          "item": {
+            "kind": "number",
+            "value": 12
+          }
+        },
+        {
+          "id": "n:11",
+          "item": {
+            "kind": "number",
+            "value": 11
+          }
+        },
+        {
+          "id": "n:10",
+          "item": {
+            "kind": "number",
+            "value": 10
+          }
+        }
+      ]
+    },
+    "answer": "n:10",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"mười\"."
+    ],
+    "explanation": "Đây là số 10, đọc là mười.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-031",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 1,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số không.",
+    "assetIds": [
+      "number:2",
+      "number:0",
+      "number:1",
+      "number:3"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:2",
+          "item": {
+            "kind": "number",
+            "value": 2
+          }
+        },
+        {
+          "id": "n:0",
+          "item": {
+            "kind": "number",
+            "value": 0
+          }
+        },
+        {
+          "id": "n:1",
+          "item": {
+            "kind": "number",
+            "value": 1
+          }
+        },
+        {
+          "id": "n:3",
+          "item": {
+            "kind": "number",
+            "value": 3
+          }
+        }
+      ]
+    },
+    "answer": "n:0",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"không\"."
+    ],
+    "explanation": "Đây là số 0, đọc là không.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-032",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 3,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số mười một.",
+    "assetIds": [
+      "number:12",
+      "number:9",
+      "number:10",
+      "number:11"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:12",
+          "item": {
+            "kind": "number",
+            "value": 12
+          }
+        },
+        {
+          "id": "n:9",
+          "item": {
+            "kind": "number",
+            "value": 9
+          }
+        },
+        {
+          "id": "n:10",
+          "item": {
+            "kind": "number",
+            "value": 10
+          }
+        },
+        {
+          "id": "n:11",
+          "item": {
+            "kind": "number",
+            "value": 11
+          }
+        }
+      ]
+    },
+    "answer": "n:11",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"mười một\"."
+    ],
+    "explanation": "Đây là số 11, đọc là mười một.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-033",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 3,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số mười hai.",
+    "assetIds": [
+      "number:9",
+      "number:12",
+      "number:13",
+      "number:14"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:9",
+          "item": {
+            "kind": "number",
+            "value": 9
+          }
+        },
+        {
+          "id": "n:12",
+          "item": {
+            "kind": "number",
+            "value": 12
+          }
+        },
+        {
+          "id": "n:13",
+          "item": {
+            "kind": "number",
+            "value": 13
+          }
+        },
+        {
+          "id": "n:14",
+          "item": {
+            "kind": "number",
+            "value": 14
+          }
+        }
+      ]
+    },
+    "answer": "n:12",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"mười hai\"."
+    ],
+    "explanation": "Đây là số 12, đọc là mười hai.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-034",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 3,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số mười ba.",
+    "assetIds": [
+      "number:14",
+      "number:13",
+      "number:12",
+      "number:10"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:14",
+          "item": {
+            "kind": "number",
+            "value": 14
+          }
+        },
+        {
+          "id": "n:13",
+          "item": {
+            "kind": "number",
+            "value": 13
+          }
+        },
+        {
+          "id": "n:12",
+          "item": {
+            "kind": "number",
+            "value": 12
+          }
+        },
+        {
+          "id": "n:10",
+          "item": {
+            "kind": "number",
+            "value": 10
+          }
+        }
+      ]
+    },
+    "answer": "n:13",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"mười ba\"."
+    ],
+    "explanation": "Đây là số 13, đọc là mười ba.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-035",
+    "subject": "math",
+    "type": "SELECT_ANSWER",
+    "skillId": "math.recognize",
+    "difficulty": 3,
+    "prompt": "Nghe và chọn số",
+    "voicePrompt": "Bé hãy chọn số mười lăm.",
+    "assetIds": [
+      "number:15",
+      "number:17",
+      "number:14",
+      "number:13"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "n:15",
+          "item": {
+            "kind": "number",
+            "value": 15
+          }
+        },
+        {
+          "id": "n:17",
+          "item": {
+            "kind": "number",
+            "value": 17
+          }
+        },
+        {
+          "id": "n:14",
+          "item": {
+            "kind": "number",
+            "value": 14
+          }
+        },
+        {
+          "id": "n:13",
+          "item": {
+            "kind": "number",
+            "value": 13
+          }
+        }
+      ]
+    },
+    "answer": "n:15",
+    "hints": [
+      "Nghe thật kỹ rồi tìm số đúng nhé.",
+      "Số cần tìm đọc là \"mười lăm\"."
+    ],
+    "explanation": "Đây là số 15, đọc là mười lăm.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-036",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 3,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:2",
+      "number:4",
+      "number:9",
+      "object:strawberry",
+      "object:pear",
+      "object:peach"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:4",
+          "left": {
+            "kind": "number",
+            "value": 4
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "strawberry",
+            "count": 4
+          }
+        },
+        {
+          "id": "n:2",
+          "left": {
+            "kind": "number",
+            "value": 2
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "pear",
+            "count": 2
+          }
+        },
+        {
+          "id": "n:9",
+          "left": {
+            "kind": "number",
+            "value": 9
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "peach",
+            "count": 9
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:4": "n:4",
+      "n:2": "n:2",
+      "n:9": "n:9"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 2 ứng với 2 vật, 4 ứng với 4 vật, 9 ứng với 9 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-037",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 3,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:6",
+      "number:8",
+      "number:9",
+      "object:duck",
+      "object:pig",
+      "object:rabbit"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:9",
+          "left": {
+            "kind": "number",
+            "value": 9
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "duck",
+            "count": 9
+          }
+        },
+        {
+          "id": "n:8",
+          "left": {
+            "kind": "number",
+            "value": 8
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "pig",
+            "count": 8
+          }
+        },
+        {
+          "id": "n:6",
+          "left": {
+            "kind": "number",
+            "value": 6
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "rabbit",
+            "count": 6
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:9": "n:9",
+      "n:8": "n:8",
+      "n:6": "n:6"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 6 ứng với 6 vật, 8 ứng với 8 vật, 9 ứng với 9 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-038",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 2,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:4",
+      "number:6",
+      "number:7",
+      "object:sheep",
+      "object:bird",
+      "object:cookie"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:7",
+          "left": {
+            "kind": "number",
+            "value": 7
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "sheep",
+            "count": 7
+          }
+        },
+        {
+          "id": "n:4",
+          "left": {
+            "kind": "number",
+            "value": 4
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "bird",
+            "count": 4
+          }
+        },
+        {
+          "id": "n:6",
+          "left": {
+            "kind": "number",
+            "value": 6
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "cookie",
+            "count": 6
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:7": "n:7",
+      "n:4": "n:4",
+      "n:6": "n:6"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 4 ứng với 4 vật, 6 ứng với 6 vật, 7 ứng với 7 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-039",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 3,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:3",
+      "number:9",
+      "number:10",
+      "object:cupcake",
+      "object:candy",
+      "object:lollipop"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:3",
+          "left": {
+            "kind": "number",
+            "value": 3
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "cupcake",
+            "count": 3
+          }
+        },
+        {
+          "id": "n:9",
+          "left": {
+            "kind": "number",
+            "value": 9
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "candy",
+            "count": 9
+          }
+        },
+        {
+          "id": "n:10",
+          "left": {
+            "kind": "number",
+            "value": 10
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "lollipop",
+            "count": 10
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:3": "n:3",
+      "n:9": "n:9",
+      "n:10": "n:10"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 3 ứng với 3 vật, 9 ứng với 9 vật, 10 ứng với 10 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-040",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 3,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:2",
+      "number:3",
+      "number:9",
+      "object:drum",
+      "object:doll",
+      "object:block"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:2",
+          "left": {
+            "kind": "number",
+            "value": 2
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "drum",
+            "count": 2
+          }
+        },
+        {
+          "id": "n:9",
+          "left": {
+            "kind": "number",
+            "value": 9
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "doll",
+            "count": 9
+          }
+        },
+        {
+          "id": "n:3",
+          "left": {
+            "kind": "number",
+            "value": 3
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "block",
+            "count": 3
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:2": "n:2",
+      "n:9": "n:9",
+      "n:3": "n:3"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 2 ứng với 2 vật, 3 ứng với 3 vật, 9 ứng với 9 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-041",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 3,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:3",
+      "number:8",
+      "number:9",
+      "object:puzzle-piece",
+      "object:banana",
+      "object:cherry"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:8",
+          "left": {
+            "kind": "number",
+            "value": 8
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "puzzle-piece",
+            "count": 8
+          }
+        },
+        {
+          "id": "n:9",
+          "left": {
+            "kind": "number",
+            "value": 9
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "banana",
+            "count": 9
+          }
+        },
+        {
+          "id": "n:3",
+          "left": {
+            "kind": "number",
+            "value": 3
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "cherry",
+            "count": 3
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:8": "n:8",
+      "n:9": "n:9",
+      "n:3": "n:3"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 3 ứng với 3 vật, 8 ứng với 8 vật, 9 ứng với 9 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-042",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 3,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:1",
+      "number:4",
+      "number:9",
+      "object:strawberry",
+      "object:pear",
+      "object:peach"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:9",
+          "left": {
+            "kind": "number",
+            "value": 9
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "strawberry",
+            "count": 9
+          }
+        },
+        {
+          "id": "n:4",
+          "left": {
+            "kind": "number",
+            "value": 4
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "pear",
+            "count": 4
+          }
+        },
+        {
+          "id": "n:1",
+          "left": {
+            "kind": "number",
+            "value": 1
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "peach",
+            "count": 1
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:9": "n:9",
+      "n:4": "n:4",
+      "n:1": "n:1"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 1 ứng với 1 vật, 4 ứng với 4 vật, 9 ứng với 9 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-043",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 3,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:4",
+      "number:8",
+      "number:9",
+      "object:duck",
+      "object:pig",
+      "object:rabbit"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:8",
+          "left": {
+            "kind": "number",
+            "value": 8
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "duck",
+            "count": 8
+          }
+        },
+        {
+          "id": "n:9",
+          "left": {
+            "kind": "number",
+            "value": 9
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "pig",
+            "count": 9
+          }
+        },
+        {
+          "id": "n:4",
+          "left": {
+            "kind": "number",
+            "value": 4
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "rabbit",
+            "count": 4
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:8": "n:8",
+      "n:9": "n:9",
+      "n:4": "n:4"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 4 ứng với 4 vật, 8 ứng với 8 vật, 9 ứng với 9 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-044",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 2,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:3",
+      "number:5",
+      "number:6",
+      "object:sheep",
+      "object:bird",
+      "object:cookie"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:5",
+          "left": {
+            "kind": "number",
+            "value": 5
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "sheep",
+            "count": 5
+          }
+        },
+        {
+          "id": "n:6",
+          "left": {
+            "kind": "number",
+            "value": 6
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "bird",
+            "count": 6
+          }
+        },
+        {
+          "id": "n:3",
+          "left": {
+            "kind": "number",
+            "value": 3
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "cookie",
+            "count": 3
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:5": "n:5",
+      "n:6": "n:6",
+      "n:3": "n:3"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 3 ứng với 3 vật, 5 ứng với 5 vật, 6 ứng với 6 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-045",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 2,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:3",
+      "number:5",
+      "number:7",
+      "object:cupcake",
+      "object:candy",
+      "object:lollipop"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:5",
+          "left": {
+            "kind": "number",
+            "value": 5
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "cupcake",
+            "count": 5
+          }
+        },
+        {
+          "id": "n:7",
+          "left": {
+            "kind": "number",
+            "value": 7
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "candy",
+            "count": 7
+          }
+        },
+        {
+          "id": "n:3",
+          "left": {
+            "kind": "number",
+            "value": 3
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "lollipop",
+            "count": 3
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:5": "n:5",
+      "n:7": "n:7",
+      "n:3": "n:3"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 3 ứng với 3 vật, 5 ứng với 5 vật, 7 ứng với 7 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-046",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 3,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:7",
+      "number:9",
+      "number:10",
+      "object:drum",
+      "object:doll",
+      "object:block"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:10",
+          "left": {
+            "kind": "number",
+            "value": 10
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "drum",
+            "count": 10
+          }
+        },
+        {
+          "id": "n:9",
+          "left": {
+            "kind": "number",
+            "value": 9
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "doll",
+            "count": 9
+          }
+        },
+        {
+          "id": "n:7",
+          "left": {
+            "kind": "number",
+            "value": 7
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "block",
+            "count": 7
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:10": "n:10",
+      "n:9": "n:9",
+      "n:7": "n:7"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 7 ứng với 7 vật, 9 ứng với 9 vật, 10 ứng với 10 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-047",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 3,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:2",
+      "number:8",
+      "number:9",
+      "object:puzzle-piece",
+      "object:banana",
+      "object:cherry"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:2",
+          "left": {
+            "kind": "number",
+            "value": 2
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "puzzle-piece",
+            "count": 2
+          }
+        },
+        {
+          "id": "n:8",
+          "left": {
+            "kind": "number",
+            "value": 8
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "banana",
+            "count": 8
+          }
+        },
+        {
+          "id": "n:9",
+          "left": {
+            "kind": "number",
+            "value": 9
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "cherry",
+            "count": 9
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:2": "n:2",
+      "n:8": "n:8",
+      "n:9": "n:9"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 2 ứng với 2 vật, 8 ứng với 8 vật, 9 ứng với 9 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-048",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 2,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:2",
+      "number:3",
+      "number:6",
+      "object:strawberry",
+      "object:pear",
+      "object:peach"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:6",
+          "left": {
+            "kind": "number",
+            "value": 6
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "strawberry",
+            "count": 6
+          }
+        },
+        {
+          "id": "n:2",
+          "left": {
+            "kind": "number",
+            "value": 2
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "pear",
+            "count": 2
+          }
+        },
+        {
+          "id": "n:3",
+          "left": {
+            "kind": "number",
+            "value": 3
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "peach",
+            "count": 3
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:6": "n:6",
+      "n:2": "n:2",
+      "n:3": "n:3"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 2 ứng với 2 vật, 3 ứng với 3 vật, 6 ứng với 6 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-049",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 2,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:1",
+      "number:3",
+      "number:5",
+      "object:duck",
+      "object:pig",
+      "object:rabbit"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:1",
+          "left": {
+            "kind": "number",
+            "value": 1
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "duck",
+            "count": 1
+          }
+        },
+        {
+          "id": "n:3",
+          "left": {
+            "kind": "number",
+            "value": 3
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "pig",
+            "count": 3
+          }
+        },
+        {
+          "id": "n:5",
+          "left": {
+            "kind": "number",
+            "value": 5
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "rabbit",
+            "count": 5
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:1": "n:1",
+      "n:3": "n:3",
+      "n:5": "n:5"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 1 ứng với 1 vật, 3 ứng với 3 vật, 5 ứng với 5 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-050",
+    "subject": "math",
+    "type": "MATCH_PAIRS",
+    "skillId": "math.match",
+    "difficulty": 3,
+    "prompt": "Nối số với số lượng",
+    "voicePrompt": "Bé hãy ghép mỗi số với nhóm có số lượng bằng nhau nhé!",
+    "assetIds": [
+      "number:3",
+      "number:4",
+      "number:10",
+      "object:sheep",
+      "object:bird",
+      "object:cookie"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "n:4",
+          "left": {
+            "kind": "number",
+            "value": 4
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "sheep",
+            "count": 4
+          }
+        },
+        {
+          "id": "n:10",
+          "left": {
+            "kind": "number",
+            "value": 10
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "bird",
+            "count": 10
+          }
+        },
+        {
+          "id": "n:3",
+          "left": {
+            "kind": "number",
+            "value": 3
+          },
+          "right": {
+            "kind": "group",
+            "objectId": "cookie",
+            "count": 3
+          }
+        }
+      ]
+    },
+    "answer": {
+      "n:4": "n:4",
+      "n:10": "n:10",
+      "n:3": "n:3"
+    },
+    "hints": [
+      "Đếm số vật trong mỗi nhóm trước nhé.",
+      "Chọn một số, rồi chọn nhóm có cùng số lượng."
+    ],
+    "explanation": "Mỗi số ghép với nhóm có đúng số vật: 3 ứng với 3 vật, 4 ứng với 4 vật, 10 ứng với 10 vật.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-051",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 1,
+    "prompt": "Bên nào nhiều hơn?",
+    "voicePrompt": "Bên nào có nhiều cái bánh nhỏ hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:cupcake"
+    ],
+    "payload": {
+      "objectId": "cupcake",
+      "left": 3,
+      "right": 7,
+      "ask": "more"
+    },
+    "answer": "right",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số lớn hơn thì nhiều hơn."
+    ],
+    "explanation": "Bên trái có 3, bên phải có 7. Nhiều hơn là bên phải.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-052",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 1,
+    "prompt": "Bên nào ít hơn?",
+    "voicePrompt": "Bên nào có ít cái kẹo hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:candy"
+    ],
+    "payload": {
+      "objectId": "candy",
+      "left": 7,
+      "right": 10,
+      "ask": "less"
+    },
+    "answer": "left",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số nhỏ hơn thì ít hơn."
+    ],
+    "explanation": "Bên trái có 7, bên phải có 10. Ít hơn là bên trái.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-053",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 2,
+    "prompt": "Bên nào nhiều hơn?",
+    "voicePrompt": "Bên nào có nhiều cây kẹo mút hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:lollipop"
+    ],
+    "payload": {
+      "objectId": "lollipop",
+      "left": 7,
+      "right": 5,
+      "ask": "more"
+    },
+    "answer": "left",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số lớn hơn thì nhiều hơn."
+    ],
+    "explanation": "Bên trái có 7, bên phải có 5. Nhiều hơn là bên trái.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-054",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 3,
+    "prompt": "Bên nào ít hơn?",
+    "voicePrompt": "Bên nào có ít cái trống hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:drum"
+    ],
+    "payload": {
+      "objectId": "drum",
+      "left": 6,
+      "right": 7,
+      "ask": "less"
+    },
+    "answer": "left",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số nhỏ hơn thì ít hơn."
+    ],
+    "explanation": "Bên trái có 6, bên phải có 7. Ít hơn là bên trái.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-055",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 1,
+    "prompt": "Bên nào nhiều hơn?",
+    "voicePrompt": "Bên nào có nhiều con búp bê hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:doll"
+    ],
+    "payload": {
+      "objectId": "doll",
+      "left": 2,
+      "right": 5,
+      "ask": "more"
+    },
+    "answer": "right",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số lớn hơn thì nhiều hơn."
+    ],
+    "explanation": "Bên trái có 2, bên phải có 5. Nhiều hơn là bên phải.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-056",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 2,
+    "prompt": "Bên nào ít hơn?",
+    "voicePrompt": "Bên nào có ít khối gỗ hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:block"
+    ],
+    "payload": {
+      "objectId": "block",
+      "left": 9,
+      "right": 7,
+      "ask": "less"
+    },
+    "answer": "right",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số nhỏ hơn thì ít hơn."
+    ],
+    "explanation": "Bên trái có 9, bên phải có 7. Ít hơn là bên phải.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-057",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 3,
+    "prompt": "Bên nào nhiều hơn?",
+    "voicePrompt": "Bên nào có nhiều miếng ghép hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:puzzle-piece"
+    ],
+    "payload": {
+      "objectId": "puzzle-piece",
+      "left": 7,
+      "right": 8,
+      "ask": "more"
+    },
+    "answer": "right",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số lớn hơn thì nhiều hơn."
+    ],
+    "explanation": "Bên trái có 7, bên phải có 8. Nhiều hơn là bên phải.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-058",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 1,
+    "prompt": "Bên nào ít hơn?",
+    "voicePrompt": "Bên nào có ít quả chuối hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:banana"
+    ],
+    "payload": {
+      "objectId": "banana",
+      "left": 9,
+      "right": 5,
+      "ask": "less"
+    },
+    "answer": "right",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số nhỏ hơn thì ít hơn."
+    ],
+    "explanation": "Bên trái có 9, bên phải có 5. Ít hơn là bên phải.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-059",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 2,
+    "prompt": "Bên nào nhiều hơn?",
+    "voicePrompt": "Bên nào có nhiều quả anh đào hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:cherry"
+    ],
+    "payload": {
+      "objectId": "cherry",
+      "left": 1,
+      "right": 3,
+      "ask": "more"
+    },
+    "answer": "right",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số lớn hơn thì nhiều hơn."
+    ],
+    "explanation": "Bên trái có 1, bên phải có 3. Nhiều hơn là bên phải.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-060",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 3,
+    "prompt": "Bên nào ít hơn?",
+    "voicePrompt": "Bên nào có ít quả dâu tây hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:strawberry"
+    ],
+    "payload": {
+      "objectId": "strawberry",
+      "left": 8,
+      "right": 7,
+      "ask": "less"
+    },
+    "answer": "right",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số nhỏ hơn thì ít hơn."
+    ],
+    "explanation": "Bên trái có 8, bên phải có 7. Ít hơn là bên phải.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-061",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 1,
+    "prompt": "Bên nào nhiều hơn?",
+    "voicePrompt": "Bên nào có nhiều quả lê hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:pear"
+    ],
+    "payload": {
+      "objectId": "pear",
+      "left": 2,
+      "right": 5,
+      "ask": "more"
+    },
+    "answer": "right",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số lớn hơn thì nhiều hơn."
+    ],
+    "explanation": "Bên trái có 2, bên phải có 5. Nhiều hơn là bên phải.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-062",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 1,
+    "prompt": "Bên nào ít hơn?",
+    "voicePrompt": "Bên nào có ít quả đào hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:peach"
+    ],
+    "payload": {
+      "objectId": "peach",
+      "left": 9,
+      "right": 5,
+      "ask": "less"
+    },
+    "answer": "right",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số nhỏ hơn thì ít hơn."
+    ],
+    "explanation": "Bên trái có 9, bên phải có 5. Ít hơn là bên phải.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-063",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 2,
+    "prompt": "Bên nào nhiều hơn?",
+    "voicePrompt": "Bên nào có nhiều con vịt hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:duck"
+    ],
+    "payload": {
+      "objectId": "duck",
+      "left": 8,
+      "right": 6,
+      "ask": "more"
+    },
+    "answer": "left",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số lớn hơn thì nhiều hơn."
+    ],
+    "explanation": "Bên trái có 8, bên phải có 6. Nhiều hơn là bên trái.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-064",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 3,
+    "prompt": "Bên nào ít hơn?",
+    "voicePrompt": "Bên nào có ít con heo hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:pig"
+    ],
+    "payload": {
+      "objectId": "pig",
+      "left": 3,
+      "right": 2,
+      "ask": "less"
+    },
+    "answer": "right",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số nhỏ hơn thì ít hơn."
+    ],
+    "explanation": "Bên trái có 3, bên phải có 2. Ít hơn là bên phải.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-065",
+    "subject": "math",
+    "type": "COMPARE_GROUPS",
+    "skillId": "math.compare",
+    "difficulty": 1,
+    "prompt": "Bên nào nhiều hơn?",
+    "voicePrompt": "Bên nào có nhiều con thỏ hơn? Bé chạm vào nhé!",
+    "assetIds": [
+      "object:rabbit"
+    ],
+    "payload": {
+      "objectId": "rabbit",
+      "left": 5,
+      "right": 8,
+      "ask": "more"
+    },
+    "answer": "right",
+    "hints": [
+      "Đếm số vật ở mỗi bên.",
+      "Bên nào đếm được số lớn hơn thì nhiều hơn."
+    ],
+    "explanation": "Bên trái có 5, bên phải có 8. Nhiều hơn là bên phải.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-066",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.missing",
+    "difficulty": 1,
+    "prompt": "Số nào còn thiếu?",
+    "voicePrompt": "Bé nhìn dãy số và chọn số còn thiếu nhé!",
+    "assetIds": [
+      "number:1",
+      "number:2",
+      "number:3",
+      "number:4",
+      "number:5"
+    ],
+    "payload": {
+      "mode": "fill",
+      "series": [
+        1,
+        2,
+        null,
+        4,
+        5
+      ],
+      "options": [
+        3,
+        6,
+        2
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "Đọc các số theo thứ tự, số sau lớn hơn số trước một đơn vị.",
+      "Số đứng trước chỗ trống là 2, số đứng sau là 4."
+    ],
+    "explanation": "Dãy số là 1, 2, 3, 4, 5. Số còn thiếu là 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-067",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.missing",
+    "difficulty": 1,
+    "prompt": "Số nào còn thiếu?",
+    "voicePrompt": "Bé nhìn dãy số và chọn số còn thiếu nhé!",
+    "assetIds": [
+      "number:2",
+      "number:3",
+      "number:4",
+      "number:5",
+      "number:6"
+    ],
+    "payload": {
+      "mode": "fill",
+      "series": [
+        2,
+        null,
+        4,
+        5,
+        6
+      ],
+      "options": [
+        1,
+        3,
+        5
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "Đọc các số theo thứ tự, số sau lớn hơn số trước một đơn vị.",
+      "Số đứng trước chỗ trống là 2, số đứng sau là 4."
+    ],
+    "explanation": "Dãy số là 2, 3, 4, 5, 6. Số còn thiếu là 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-068",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.missing",
+    "difficulty": 1,
+    "prompt": "Số nào còn thiếu?",
+    "voicePrompt": "Bé nhìn dãy số và chọn số còn thiếu nhé!",
+    "assetIds": [
+      "number:3",
+      "number:4",
+      "number:5",
+      "number:6",
+      "number:7"
+    ],
+    "payload": {
+      "mode": "fill",
+      "series": [
+        3,
+        4,
+        5,
+        null,
+        7
+      ],
+      "options": [
+        4,
+        6,
+        3
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Đọc các số theo thứ tự, số sau lớn hơn số trước một đơn vị.",
+      "Số đứng trước chỗ trống là 5, số đứng sau là 7."
+    ],
+    "explanation": "Dãy số là 3, 4, 5, 6, 7. Số còn thiếu là 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-069",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.missing",
+    "difficulty": 1,
+    "prompt": "Số nào còn thiếu?",
+    "voicePrompt": "Bé nhìn dãy số và chọn số còn thiếu nhé!",
+    "assetIds": [
+      "number:4",
+      "number:5",
+      "number:6",
+      "number:7",
+      "number:8"
+    ],
+    "payload": {
+      "mode": "fill",
+      "series": [
+        4,
+        5,
+        null,
+        7,
+        8
+      ],
+      "options": [
+        4,
+        7,
+        6
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Đọc các số theo thứ tự, số sau lớn hơn số trước một đơn vị.",
+      "Số đứng trước chỗ trống là 5, số đứng sau là 7."
+    ],
+    "explanation": "Dãy số là 4, 5, 6, 7, 8. Số còn thiếu là 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-070",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.missing",
+    "difficulty": 2,
+    "prompt": "Số nào còn thiếu?",
+    "voicePrompt": "Bé nhìn dãy số và chọn số còn thiếu nhé!",
+    "assetIds": [
+      "number:5",
+      "number:6",
+      "number:7",
+      "number:8",
+      "number:9"
+    ],
+    "payload": {
+      "mode": "fill",
+      "series": [
+        5,
+        null,
+        7,
+        8,
+        9
+      ],
+      "options": [
+        6,
+        9,
+        4
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Đọc các số theo thứ tự, số sau lớn hơn số trước một đơn vị.",
+      "Số đứng trước chỗ trống là 5, số đứng sau là 7."
+    ],
+    "explanation": "Dãy số là 5, 6, 7, 8, 9. Số còn thiếu là 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-071",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.missing",
+    "difficulty": 2,
+    "prompt": "Số nào còn thiếu?",
+    "voicePrompt": "Bé nhìn dãy số và chọn số còn thiếu nhé!",
+    "assetIds": [
+      "number:6",
+      "number:7",
+      "number:8",
+      "number:9",
+      "number:10"
+    ],
+    "payload": {
+      "mode": "fill",
+      "series": [
+        6,
+        7,
+        8,
+        null,
+        10
+      ],
+      "options": [
+        9,
+        7,
+        11
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Đọc các số theo thứ tự, số sau lớn hơn số trước một đơn vị.",
+      "Số đứng trước chỗ trống là 8, số đứng sau là 10."
+    ],
+    "explanation": "Dãy số là 6, 7, 8, 9, 10. Số còn thiếu là 9.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-072",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.missing",
+    "difficulty": 2,
+    "prompt": "Số nào còn thiếu?",
+    "voicePrompt": "Bé nhìn dãy số và chọn số còn thiếu nhé!",
+    "assetIds": [
+      "number:7",
+      "number:8",
+      "number:9",
+      "number:10",
+      "number:11"
+    ],
+    "payload": {
+      "mode": "fill",
+      "series": [
+        7,
+        8,
+        null,
+        10,
+        11
+      ],
+      "options": [
+        6,
+        9,
+        8
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Đọc các số theo thứ tự, số sau lớn hơn số trước một đơn vị.",
+      "Số đứng trước chỗ trống là 8, số đứng sau là 10."
+    ],
+    "explanation": "Dãy số là 7, 8, 9, 10, 11. Số còn thiếu là 9.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-073",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.missing",
+    "difficulty": 2,
+    "prompt": "Số nào còn thiếu?",
+    "voicePrompt": "Bé nhìn dãy số và chọn số còn thiếu nhé!",
+    "assetIds": [
+      "number:8",
+      "number:9",
+      "number:10",
+      "number:11",
+      "number:12"
+    ],
+    "payload": {
+      "mode": "fill",
+      "series": [
+        null,
+        9,
+        10,
+        11,
+        12
+      ],
+      "options": [
+        11,
+        7,
+        8
+      ]
+    },
+    "answer": 8,
+    "hints": [
+      "Đọc các số theo thứ tự, số sau lớn hơn số trước một đơn vị.",
+      "Số đứng trước chỗ trống là đầu dãy, số đứng sau là 9."
+    ],
+    "explanation": "Dãy số là 8, 9, 10, 11, 12. Số còn thiếu là 8.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-074",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.missing",
+    "difficulty": 3,
+    "prompt": "Số nào còn thiếu?",
+    "voicePrompt": "Bé nhìn dãy số và chọn số còn thiếu nhé!",
+    "assetIds": [
+      "number:11",
+      "number:12",
+      "number:13",
+      "number:14",
+      "number:15"
+    ],
+    "payload": {
+      "mode": "fill",
+      "series": [
+        11,
+        12,
+        13,
+        14,
+        null
+      ],
+      "options": [
+        12,
+        15,
+        13
+      ]
+    },
+    "answer": 15,
+    "hints": [
+      "Đọc các số theo thứ tự, số sau lớn hơn số trước một đơn vị.",
+      "Số đứng trước chỗ trống là 14."
+    ],
+    "explanation": "Dãy số là 11, 12, 13, 14, 15. Số còn thiếu là 15.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-075",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.missing",
+    "difficulty": 3,
+    "prompt": "Số nào còn thiếu?",
+    "voicePrompt": "Bé nhìn dãy số và chọn số còn thiếu nhé!",
+    "assetIds": [
+      "number:14",
+      "number:15",
+      "number:16",
+      "number:17",
+      "number:18"
+    ],
+    "payload": {
+      "mode": "fill",
+      "series": [
+        14,
+        15,
+        null,
+        17,
+        18
+      ],
+      "options": [
+        16,
+        19,
+        13
+      ]
+    },
+    "answer": 16,
+    "hints": [
+      "Đọc các số theo thứ tự, số sau lớn hơn số trước một đơn vị.",
+      "Số đứng trước chỗ trống là 15, số đứng sau là 17."
+    ],
+    "explanation": "Dãy số là 14, 15, 16, 17, 18. Số còn thiếu là 16.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-076",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.add",
+    "difficulty": 1,
+    "prompt": "1 + 1 = ?",
+    "voicePrompt": "Có một con cừu, thêm một con cừu nữa. Tất cả có bao nhiêu con cừu?",
+    "assetIds": [
+      "object:sheep",
+      "number:0",
+      "number:1",
+      "number:2"
+    ],
+    "payload": {
+      "op": "+",
+      "a": 1,
+      "b": 1,
+      "objectId": "sheep",
+      "options": [
+        3,
+        4,
+        2
+      ]
+    },
+    "answer": 2,
+    "hints": [
+      "Đếm tất cả các vật ở cả hai nhóm.",
+      "Bắt đầu từ 1, đếm thêm 1 nữa."
+    ],
+    "explanation": "1 thêm 1 bằng 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-077",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.add",
+    "difficulty": 1,
+    "prompt": "1 + 2 = ?",
+    "voicePrompt": "Có một con chim, thêm hai con chim nữa. Tất cả có bao nhiêu con chim?",
+    "assetIds": [
+      "object:bird",
+      "number:5",
+      "number:4",
+      "number:3"
+    ],
+    "payload": {
+      "op": "+",
+      "a": 1,
+      "b": 2,
+      "objectId": "bird",
+      "options": [
+        3,
+        4,
+        2
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "Đếm tất cả các vật ở cả hai nhóm.",
+      "Bắt đầu từ 1, đếm thêm 2 nữa."
+    ],
+    "explanation": "1 thêm 2 bằng 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-078",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.add",
+    "difficulty": 1,
+    "prompt": "2 + 1 = ?",
+    "voicePrompt": "Có hai cái bánh quy, thêm một cái bánh quy nữa. Tất cả có bao nhiêu cái bánh quy?",
+    "assetIds": [
+      "object:cookie",
+      "number:2",
+      "number:3",
+      "number:6"
+    ],
+    "payload": {
+      "op": "+",
+      "a": 2,
+      "b": 1,
+      "objectId": "cookie",
+      "options": [
+        4,
+        3,
+        6
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "Đếm tất cả các vật ở cả hai nhóm.",
+      "Bắt đầu từ 2, đếm thêm 1 nữa."
+    ],
+    "explanation": "2 thêm 1 bằng 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-079",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.add",
+    "difficulty": 1,
+    "prompt": "2 + 2 = ?",
+    "voicePrompt": "Có hai cái bánh nhỏ, thêm hai cái bánh nhỏ nữa. Tất cả có bao nhiêu cái bánh nhỏ?",
+    "assetIds": [
+      "object:cupcake",
+      "number:4",
+      "number:1",
+      "number:5"
+    ],
+    "payload": {
+      "op": "+",
+      "a": 2,
+      "b": 2,
+      "objectId": "cupcake",
+      "options": [
+        4,
+        6,
+        2
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Đếm tất cả các vật ở cả hai nhóm.",
+      "Bắt đầu từ 2, đếm thêm 2 nữa."
+    ],
+    "explanation": "2 thêm 2 bằng 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-080",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.add",
+    "difficulty": 2,
+    "prompt": "3 + 2 = ?",
+    "voicePrompt": "Có ba cái kẹo, thêm hai cái kẹo nữa. Tất cả có bao nhiêu cái kẹo?",
+    "assetIds": [
+      "object:candy",
+      "number:6",
+      "number:5",
+      "number:3"
+    ],
+    "payload": {
+      "op": "+",
+      "a": 3,
+      "b": 2,
+      "objectId": "candy",
+      "options": [
+        4,
+        8,
+        5
+      ]
+    },
+    "answer": 5,
+    "hints": [
+      "Đếm tất cả các vật ở cả hai nhóm.",
+      "Bắt đầu từ 3, đếm thêm 2 nữa."
+    ],
+    "explanation": "3 thêm 2 bằng 5.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-081",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.add",
+    "difficulty": 2,
+    "prompt": "2 + 3 = ?",
+    "voicePrompt": "Có hai cây kẹo mút, thêm ba cây kẹo mút nữa. Tất cả có bao nhiêu cây kẹo mút?",
+    "assetIds": [
+      "object:lollipop",
+      "number:4",
+      "number:5",
+      "number:2"
+    ],
+    "payload": {
+      "op": "+",
+      "a": 2,
+      "b": 3,
+      "objectId": "lollipop",
+      "options": [
+        6,
+        5,
+        7
+      ]
+    },
+    "answer": 5,
+    "hints": [
+      "Đếm tất cả các vật ở cả hai nhóm.",
+      "Bắt đầu từ 2, đếm thêm 3 nữa."
+    ],
+    "explanation": "2 thêm 3 bằng 5.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-082",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.add",
+    "difficulty": 2,
+    "prompt": "3 + 3 = ?",
+    "voicePrompt": "Có ba cái trống, thêm ba cái trống nữa. Tất cả có bao nhiêu cái trống?",
+    "assetIds": [
+      "object:drum",
+      "number:9",
+      "number:5",
+      "number:6"
+    ],
+    "payload": {
+      "op": "+",
+      "a": 3,
+      "b": 3,
+      "objectId": "drum",
+      "options": [
+        4,
+        3,
+        6
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Đếm tất cả các vật ở cả hai nhóm.",
+      "Bắt đầu từ 3, đếm thêm 3 nữa."
+    ],
+    "explanation": "3 thêm 3 bằng 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-083",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.add",
+    "difficulty": 2,
+    "prompt": "4 + 3 = ?",
+    "voicePrompt": "Có bốn con búp bê, thêm ba con búp bê nữa. Tất cả có bao nhiêu con búp bê?",
+    "assetIds": [
+      "object:doll",
+      "number:9",
+      "number:7",
+      "number:8"
+    ],
+    "payload": {
+      "op": "+",
+      "a": 4,
+      "b": 3,
+      "objectId": "doll",
+      "options": [
+        4,
+        8,
+        7
+      ]
+    },
+    "answer": 7,
+    "hints": [
+      "Đếm tất cả các vật ở cả hai nhóm.",
+      "Bắt đầu từ 4, đếm thêm 3 nữa."
+    ],
+    "explanation": "4 thêm 3 bằng 7.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-084",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.add",
+    "difficulty": 3,
+    "prompt": "5 + 4 = ?",
+    "voicePrompt": "Có năm khối gỗ, thêm bốn khối gỗ nữa. Tất cả có bao nhiêu khối gỗ?",
+    "assetIds": [
+      "object:block",
+      "number:9",
+      "number:7",
+      "number:10"
+    ],
+    "payload": {
+      "op": "+",
+      "a": 5,
+      "b": 4,
+      "objectId": "block",
+      "options": [
+        9,
+        10,
+        8
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Đếm tất cả các vật ở cả hai nhóm.",
+      "Bắt đầu từ 5, đếm thêm 4 nữa."
+    ],
+    "explanation": "5 thêm 4 bằng 9.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-085",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.add",
+    "difficulty": 3,
+    "prompt": "6 + 4 = ?",
+    "voicePrompt": "Có sáu miếng ghép, thêm bốn miếng ghép nữa. Tất cả có bao nhiêu miếng ghép?",
+    "assetIds": [
+      "object:puzzle-piece",
+      "number:10",
+      "number:7",
+      "number:9"
+    ],
+    "payload": {
+      "op": "+",
+      "a": 6,
+      "b": 4,
+      "objectId": "puzzle-piece",
+      "options": [
+        7,
+        9,
+        10
+      ]
+    },
+    "answer": 10,
+    "hints": [
+      "Đếm tất cả các vật ở cả hai nhóm.",
+      "Bắt đầu từ 6, đếm thêm 4 nữa."
+    ],
+    "explanation": "6 thêm 4 bằng 10.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-086",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.subtract",
+    "difficulty": 1,
+    "prompt": "3 − 1 = ?",
+    "voicePrompt": "Có ba quả chuối, bớt đi một quả chuối. Còn lại bao nhiêu quả chuối?",
+    "assetIds": [
+      "object:banana"
+    ],
+    "payload": {
+      "op": "-",
+      "a": 3,
+      "b": 1,
+      "objectId": "banana",
+      "options": [
+        1,
+        4,
+        2
+      ]
+    },
+    "answer": 2,
+    "hints": [
+      "Gạch bớt các vật rồi đếm những vật còn lại.",
+      "Từ 3, bớt 1, đếm xem còn mấy."
+    ],
+    "explanation": "3 bớt 1 còn 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-087",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.subtract",
+    "difficulty": 1,
+    "prompt": "4 − 2 = ?",
+    "voicePrompt": "Có bốn quả anh đào, bớt đi hai quả anh đào. Còn lại bao nhiêu quả anh đào?",
+    "assetIds": [
+      "object:cherry"
+    ],
+    "payload": {
+      "op": "-",
+      "a": 4,
+      "b": 2,
+      "objectId": "cherry",
+      "options": [
+        2,
+        4,
+        1
+      ]
+    },
+    "answer": 2,
+    "hints": [
+      "Gạch bớt các vật rồi đếm những vật còn lại.",
+      "Từ 4, bớt 2, đếm xem còn mấy."
+    ],
+    "explanation": "4 bớt 2 còn 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-088",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.subtract",
+    "difficulty": 1,
+    "prompt": "5 − 2 = ?",
+    "voicePrompt": "Có năm quả dâu tây, bớt đi hai quả dâu tây. Còn lại bao nhiêu quả dâu tây?",
+    "assetIds": [
+      "object:strawberry"
+    ],
+    "payload": {
+      "op": "-",
+      "a": 5,
+      "b": 2,
+      "objectId": "strawberry",
+      "options": [
+        3,
+        5,
+        2
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "Gạch bớt các vật rồi đếm những vật còn lại.",
+      "Từ 5, bớt 2, đếm xem còn mấy."
+    ],
+    "explanation": "5 bớt 2 còn 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-089",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.subtract",
+    "difficulty": 1,
+    "prompt": "5 − 3 = ?",
+    "voicePrompt": "Có năm quả lê, bớt đi ba quả lê. Còn lại bao nhiêu quả lê?",
+    "assetIds": [
+      "object:pear"
+    ],
+    "payload": {
+      "op": "-",
+      "a": 5,
+      "b": 3,
+      "objectId": "pear",
+      "options": [
+        4,
+        1,
+        2
+      ]
+    },
+    "answer": 2,
+    "hints": [
+      "Gạch bớt các vật rồi đếm những vật còn lại.",
+      "Từ 5, bớt 3, đếm xem còn mấy."
+    ],
+    "explanation": "5 bớt 3 còn 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-090",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.subtract",
+    "difficulty": 2,
+    "prompt": "6 − 2 = ?",
+    "voicePrompt": "Có sáu quả đào, bớt đi hai quả đào. Còn lại bao nhiêu quả đào?",
+    "assetIds": [
+      "object:peach"
+    ],
+    "payload": {
+      "op": "-",
+      "a": 6,
+      "b": 2,
+      "objectId": "peach",
+      "options": [
+        4,
+        6,
+        5
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Gạch bớt các vật rồi đếm những vật còn lại.",
+      "Từ 6, bớt 2, đếm xem còn mấy."
+    ],
+    "explanation": "6 bớt 2 còn 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-091",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.subtract",
+    "difficulty": 2,
+    "prompt": "7 − 3 = ?",
+    "voicePrompt": "Có bảy con vịt, bớt đi ba con vịt. Còn lại bao nhiêu con vịt?",
+    "assetIds": [
+      "object:duck"
+    ],
+    "payload": {
+      "op": "-",
+      "a": 7,
+      "b": 3,
+      "objectId": "duck",
+      "options": [
+        4,
+        2,
+        3
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Gạch bớt các vật rồi đếm những vật còn lại.",
+      "Từ 7, bớt 3, đếm xem còn mấy."
+    ],
+    "explanation": "7 bớt 3 còn 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-092",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.subtract",
+    "difficulty": 2,
+    "prompt": "8 − 3 = ?",
+    "voicePrompt": "Có tám con heo, bớt đi ba con heo. Còn lại bao nhiêu con heo?",
+    "assetIds": [
+      "object:pig"
+    ],
+    "payload": {
+      "op": "-",
+      "a": 8,
+      "b": 3,
+      "objectId": "pig",
+      "options": [
+        2,
+        7,
+        5
+      ]
+    },
+    "answer": 5,
+    "hints": [
+      "Gạch bớt các vật rồi đếm những vật còn lại.",
+      "Từ 8, bớt 3, đếm xem còn mấy."
+    ],
+    "explanation": "8 bớt 3 còn 5.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-093",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.subtract",
+    "difficulty": 2,
+    "prompt": "8 − 5 = ?",
+    "voicePrompt": "Có tám con thỏ, bớt đi năm con thỏ. Còn lại bao nhiêu con thỏ?",
+    "assetIds": [
+      "object:rabbit"
+    ],
+    "payload": {
+      "op": "-",
+      "a": 8,
+      "b": 5,
+      "objectId": "rabbit",
+      "options": [
+        3,
+        4,
+        2
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "Gạch bớt các vật rồi đếm những vật còn lại.",
+      "Từ 8, bớt 5, đếm xem còn mấy."
+    ],
+    "explanation": "8 bớt 5 còn 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-094",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.subtract",
+    "difficulty": 3,
+    "prompt": "9 − 4 = ?",
+    "voicePrompt": "Có chín con cừu, bớt đi bốn con cừu. Còn lại bao nhiêu con cừu?",
+    "assetIds": [
+      "object:sheep"
+    ],
+    "payload": {
+      "op": "-",
+      "a": 9,
+      "b": 4,
+      "objectId": "sheep",
+      "options": [
+        8,
+        4,
+        5
+      ]
+    },
+    "answer": 5,
+    "hints": [
+      "Gạch bớt các vật rồi đếm những vật còn lại.",
+      "Từ 9, bớt 4, đếm xem còn mấy."
+    ],
+    "explanation": "9 bớt 4 còn 5.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-095",
+    "subject": "math",
+    "type": "VISUAL_ARITHMETIC",
+    "skillId": "math.subtract",
+    "difficulty": 3,
+    "prompt": "10 − 6 = ?",
+    "voicePrompt": "Có mười con chim, bớt đi sáu con chim. Còn lại bao nhiêu con chim?",
+    "assetIds": [
+      "object:bird"
+    ],
+    "payload": {
+      "op": "-",
+      "a": 10,
+      "b": 6,
+      "objectId": "bird",
+      "options": [
+        4,
+        7,
+        2
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Gạch bớt các vật rồi đếm những vật còn lại.",
+      "Từ 10, bớt 6, đếm xem còn mấy."
+    ],
+    "explanation": "10 bớt 6 còn 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-096",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.order",
+    "difficulty": 1,
+    "prompt": "Xếp từ bé đến lớn",
+    "voicePrompt": "Bé hãy xếp các số từ bé đến lớn nhé!",
+    "assetIds": [
+      "number:3",
+      "number:1",
+      "number:2"
+    ],
+    "payload": {
+      "mode": "order",
+      "numbers": [
+        3,
+        1,
+        2
+      ],
+      "direction": "asc"
+    },
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "hints": [
+      "Tìm số bé nhất đặt trước.",
+      "Chạm từng số theo thứ tự đúng."
+    ],
+    "explanation": "Thứ tự đúng là 1, 2, 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-097",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.order",
+    "difficulty": 2,
+    "prompt": "Xếp từ bé đến lớn",
+    "voicePrompt": "Bé hãy xếp các số từ bé đến lớn nhé!",
+    "assetIds": [
+      "number:5",
+      "number:2",
+      "number:4",
+      "number:1"
+    ],
+    "payload": {
+      "mode": "order",
+      "numbers": [
+        5,
+        2,
+        4,
+        1
+      ],
+      "direction": "asc"
+    },
+    "answer": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "hints": [
+      "Tìm số bé nhất đặt trước.",
+      "Chạm từng số theo thứ tự đúng."
+    ],
+    "explanation": "Thứ tự đúng là 1, 2, 4, 5.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-098",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.order",
+    "difficulty": 2,
+    "prompt": "Xếp từ bé đến lớn",
+    "voicePrompt": "Bé hãy xếp các số từ bé đến lớn nhé!",
+    "assetIds": [
+      "number:9",
+      "number:6",
+      "number:8",
+      "number:7"
+    ],
+    "payload": {
+      "mode": "order",
+      "numbers": [
+        9,
+        6,
+        8,
+        7
+      ],
+      "direction": "asc"
+    },
+    "answer": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "hints": [
+      "Tìm số bé nhất đặt trước.",
+      "Chạm từng số theo thứ tự đúng."
+    ],
+    "explanation": "Thứ tự đúng là 6, 7, 8, 9.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-099",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.order",
+    "difficulty": 3,
+    "prompt": "Xếp từ lớn đến bé",
+    "voicePrompt": "Bé hãy xếp các số từ lớn đến bé nhé!",
+    "assetIds": [
+      "number:6",
+      "number:9",
+      "number:7",
+      "number:8"
+    ],
+    "payload": {
+      "mode": "order",
+      "numbers": [
+        6,
+        9,
+        7,
+        8
+      ],
+      "direction": "desc"
+    },
+    "answer": [
+      9,
+      8,
+      7,
+      6
+    ],
+    "hints": [
+      "Tìm số lớn nhất đặt trước.",
+      "Chạm từng số theo thứ tự đúng."
+    ],
+    "explanation": "Thứ tự đúng là 9, 8, 7, 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "m-100",
+    "subject": "math",
+    "type": "SEQUENCE",
+    "skillId": "math.order",
+    "difficulty": 3,
+    "prompt": "Xếp từ bé đến lớn",
+    "voicePrompt": "Bé hãy xếp các số từ bé đến lớn nhé!",
+    "assetIds": [
+      "number:14",
+      "number:11",
+      "number:13",
+      "number:12",
+      "number:15"
+    ],
+    "payload": {
+      "mode": "order",
+      "numbers": [
+        14,
+        11,
+        13,
+        12,
+        15
+      ],
+      "direction": "asc"
+    },
+    "answer": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "hints": [
+      "Tìm số bé nhất đặt trước.",
+      "Chạm từng số theo thứ tự đúng."
+    ],
+    "explanation": "Thứ tự đúng là 11, 12, 13, 14, 15.",
+    "rewardCoins": 5
+  }
+]

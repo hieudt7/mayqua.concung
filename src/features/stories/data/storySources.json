@@ -1,0 +1,280 @@
+{
+ "_note": "Chỉ mục nguồn: tiêu đề và đường dẫn các trang bạn cung cấp, ghép với id truyện trong folkTalesVi.json. KHÔNG chứa văn bản truyện. Các trang này không nêu giấy phép sử dụng nội dung (chỉ có huy hiệu DMCA hoặc giấy phép báo chí), nên chỉ dùng để đối chiếu sự kiện và viết lại bằng lời riêng; không sao chép nguyên văn. Phạm vi: chỉ truyện cổ tích, sự tích, truyền thuyết, ngụ ngôn Việt Nam; không lập chỉ mục truyện thế giới, đồng dao hay câu đố của các trang này.",
+ "retrieved": "2026-10-23",
+ "sites": [
+  {
+   "id": "truyenthieunhi",
+   "name": "truyenthieunhi.vn",
+   "indexPages": [
+    "https://truyenthieunhi.vn/",
+    "https://truyenthieunhi.vn/truyen-cho-tre/truyen-tranh-co-tich-viet-nam",
+    "https://truyenthieunhi.vn/truyen-cho-tre/truyen-tranh-co-tich-viet-nam?page=2"
+   ],
+   "stated": "Không có thông báo bản quyền hay điều khoản; có huy hiệu DMCA; một số bài ghi tác giả (ví dụ Hiền Bùi, Giang Linh).",
+   "stories": [
+    {
+     "title": "Truyện cổ tích Việt Nam Cậu bé thông minh",
+     "url": "https://truyenthieunhi.vn/2026/01/truyen-co-tich-viet-nam-cau-be-thong-minh.html",
+     "matchedStoryId": "cau-be-thong-minh"
+    },
+    {
+     "title": "Truyện tranh cổ tích Việt Nam Cóc Kiện Trời",
+     "url": "https://truyenthieunhi.vn/2026/01/truyen-tranh-co-tich-viet-nam-coc-kien-troi.html",
+     "matchedStoryId": "coc-kien-troi"
+    },
+    {
+     "title": "Truyện tranh cổ tích Việt Nam Cậu bé Tích Chu",
+     "url": "https://truyenthieunhi.vn/2026/01/truyen-tranh-co-tich-viet-nam-cau-be-tich-chu.html",
+     "matchedStoryId": "tich-chu"
+    },
+    {
+     "title": "Truyện tranh cổ tích Việt Nam Sự tích Cây vú sữa",
+     "url": "https://truyenthieunhi.vn/2026/01/truyen-tranh-co-tich-viet-nam-su-tich-cay-vu-sua.html",
+     "matchedStoryId": "su-tich-cay-vu-sua"
+    },
+    {
+     "title": "Truyện tranh cổ tích Việt Nam Sự tích Dưa Hấu",
+     "url": "https://truyenthieunhi.vn/2026/01/truyen-tranh-co-tich-viet-nam-su-tich-dua-hau.html",
+     "matchedStoryId": "mai-an-tiem"
+    },
+    {
+     "title": "Truyện cổ tích Việt Nam Sự tích Bánh Chưng Bánh Giầy",
+     "url": "https://truyenthieunhi.vn/2026/01/truyen-co-tich-viet-nam-su-tich-banh-chung-banh-giay.html",
+     "matchedStoryId": "banh-chung-banh-giay"
+    },
+    {
+     "title": "Truyện tranh cổ tích Sự tích Chú Cuội Cung Trăng",
+     "url": "https://truyenthieunhi.vn/2026/01/truyen-tranh-co-tich-su-tich-chu-cuoi-cung-trang.html",
+     "matchedStoryId": "su-tich-chu-cuoi-cung-trang"
+    },
+    {
+     "title": "Truyện cổ tích Việt Nam Cây Tre Trăm Đốt",
+     "url": "https://truyenthieunhi.vn/2025/12/truyen-co-tich-viet-nam-cay-tre-tram-dot.html",
+     "matchedStoryId": "cay-tre-tram-dot"
+    },
+    {
+     "title": "Truyện cổ tích Việt Nam Sự tích Nỏ Thần – Mị Châu Trọng Thủy",
+     "url": "https://truyenthieunhi.vn/2025/12/truyen-co-tich-viet-nam-su-tich-no-than-mi-chau-trong-thuy.html",
+     "matchedStoryId": "an-duong-vuong-my-chau-trong-thuy"
+    },
+    {
+     "title": "Truyện cổ tích Việt Nam Thạch Sanh",
+     "url": "https://truyenthieunhi.vn/2025/12/truyen-co-tich-viet-nam-thach-sanh.html",
+     "matchedStoryId": "thach-sanh"
+    },
+    {
+     "title": "Truyện tranh cổ tích Việt Nam Sự tích Thánh Gióng",
+     "url": "https://truyenthieunhi.vn/2025/12/co-tich-viet-nam-thanh-giong.html",
+     "matchedStoryId": "thanh-giong"
+    },
+    {
+     "title": "Truyện tranh cổ tích Việt Nam Sơn Tinh Thủy Tinh",
+     "url": "https://truyenthieunhi.vn/2025/12/truyen-tranh-co-tich-viet-nam-son-tinh-thuy-tinh.html",
+     "matchedStoryId": "son-tinh-thuy-tinh"
+    },
+    {
+     "title": "Truyện tranh cổ tích Việt Nam Sự tích Cây Khế",
+     "url": "https://truyenthieunhi.vn/2025/12/truyen-tranh-co-tich-viet-nam-su-tich-cay-khe.html",
+     "matchedStoryId": "cay-khe"
+    },
+    {
+     "title": "Truyện tranh cổ tích Việt Nam Sọ Dừa",
+     "url": "https://truyenthieunhi.vn/2025/12/truyen-tranh-co-tich-viet-nam-so-dua.html",
+     "matchedStoryId": "so-dua"
+    },
+    {
+     "title": "Truyện tranh cổ tích SỰ TÍCH CON RỒNG CHÁU TIÊN",
+     "url": "https://truyenthieunhi.vn/2025/05/truyen-tranh-co-tich-su-tich-con-rong-chau-tien.html",
+     "matchedStoryId": "con-rong-chau-tien"
+    },
+    {
+     "title": "Truyện tranh cổ tích TẤM CÁM",
+     "url": "https://truyenthieunhi.vn/2025/04/truyen-tranh-co-tich-tam-cam.html",
+     "matchedStoryId": "tam-cam"
+    },
+    {
+     "title": "Truyện cổ tích: Sự tích trầu cau",
+     "url": "https://truyenthieunhi.vn/2023/05/truyen-co-tich-su-tich-trau-cau.html",
+     "matchedStoryId": "su-tich-trau-cau"
+    },
+    {
+     "title": "Truyện cổ tích SỰ TÍCH CON VOI",
+     "url": "https://truyenthieunhi.vn/2026/04/truyen-co-tich-su-tich-con-voi.html",
+     "matchedStoryId": null,
+     "status": "Chưa đọc được: trang chỉ có ảnh truyện tranh"
+    },
+    {
+     "title": "Truyện cổ tích Cây Bút Thần",
+     "url": "https://truyenthieunhi.vn/2026/02/truyen-co-tich-cay-but-than.html",
+     "matchedStoryId": "cay-but-than"
+    },
+    {
+     "title": "Truyện tranh cổ tích Sự tích 12 con giáp",
+     "url": "https://truyenthieunhi.vn/2026/01/truyen-tranh-co-tich-su-tich-12-con-giap.html",
+     "matchedStoryId": "su-tich-12-con-giap"
+    },
+    {
+     "title": "Truyện tranh Sự tích Áo bà ba",
+     "url": "https://truyenthieunhi.vn/2025/12/truyen-tranh-su-tich-ao-ba-ba.html",
+     "matchedStoryId": null,
+     "status": "Chưa đọc được: trang chỉ có ảnh truyện tranh"
+    },
+    {
+     "title": "Truyện tranh cổ tích Sự tích CON KIẾN",
+     "url": "https://truyenthieunhi.vn/2025/10/truyen-tranh-co-tich-su-tich-con-kien.html",
+     "matchedStoryId": null,
+     "status": "Chưa đọc được: trang chỉ có ảnh truyện tranh"
+    },
+    {
+     "title": "Truyện tranh Sự tích VE SẦU",
+     "url": "https://truyenthieunhi.vn/2025/10/truyen-tranh-su-tich-ve-sau.html",
+     "matchedStoryId": null,
+     "status": "Chưa đọc được: trang chỉ có ảnh truyện tranh"
+    },
+    {
+     "title": "Truyện tranh SỰ TÍCH CON NHÍM",
+     "url": "https://truyenthieunhi.vn/2025/10/truyen-tranh-su-tich-con-nhim.html",
+     "matchedStoryId": null,
+     "status": "Chưa đọc được: trang chỉ có ảnh truyện tranh"
+    },
+    {
+     "title": "Truyện tranh lịch sử về anh hùng Trần Quốc Toản",
+     "url": "https://truyenthieunhi.vn/2026/01/truyen-tranh-lich-su-ve-anh-hung-tran-quoc-toan.html",
+     "matchedStoryId": null,
+     "status": "Bỏ qua: truyện lịch sử về nhân vật có thật, ngoài phạm vi cổ tích"
+    },
+    {
+     "title": "Truyện cổ tích Bảy điều ước",
+     "url": "https://truyenthieunhi.vn/2025/08/truyen-co-tich-bay-dieu-uoc.html",
+     "matchedStoryId": "bay-dieu-uoc"
+    }
+   ]
+  },
+  {
+   "id": "avakids",
+   "name": "avakids.com",
+   "indexPages": [
+    "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005"
+   ],
+   "stated": "Không có điều khoản; ghi 'Nhóm nội dung AvaKids' và dòng nguồn cuối mỗi truyện (ví dụ 'Miền Cổ Tích', 'Việt Sử Truyện').",
+   "note": "Bài tổng hợp 31 truyện có nội dung đầy đủ trong cùng một trang; không có trang riêng cho từng truyện.",
+   "stories": [
+    {
+     "title": "Ăn khế trả vàng",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "cay-khe"
+    },
+    {
+     "title": "Tấm Cám",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "tam-cam"
+    },
+    {
+     "title": "Sọ dừa",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "so-dua"
+    },
+    {
+     "title": "Sơn Tinh Thủy Tinh",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "son-tinh-thuy-tinh"
+    },
+    {
+     "title": "Cây tre trăm đốt",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "cay-tre-tram-dot"
+    },
+    {
+     "title": "Thánh Gióng",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "thanh-giong"
+    },
+    {
+     "title": "Thạch Sanh",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "thach-sanh"
+    },
+    {
+     "title": "Sự tích cây vú sữa",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "su-tich-cay-vu-sua"
+    },
+    {
+     "title": "Ba lưỡi rìu",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": null
+    },
+    {
+     "title": "Sự tích chú Cuội cung trăng",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "su-tich-chu-cuoi-cung-trang"
+    },
+    {
+     "title": "Sự tích bánh chưng, bánh giầy",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "banh-chung-banh-giay"
+    },
+    {
+     "title": "Truyền thuyết Con Rồng Cháu Tiên",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "con-rong-chau-tien"
+    },
+    {
+     "title": "Truyền thuyết Lạc Long Quân và Âu Cơ",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "con-rong-chau-tien"
+    },
+    {
+     "title": "Cậu bé thông minh",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "cau-be-thong-minh"
+    },
+    {
+     "title": "Câu chuyện bó đũa",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "cau-chuyen-bo-dua"
+    },
+    {
+     "title": "Sự tích dưa hấu Mai An Tiêm",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "mai-an-tiem"
+    },
+    {
+     "title": "Cây nêu ngày Tết",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "su-tich-cay-neu-ngay-tet"
+    },
+    {
+     "title": "Sự tích nỏ thần - Mị Châu Trọng Thuỷ",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "an-duong-vuong-my-chau-trong-thuy"
+    },
+    {
+     "title": "Cóc kiện Trời",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "coc-kien-troi"
+    },
+    {
+     "title": "Trí khôn của ta đây",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "tri-khon-cua-ta-day"
+    },
+    {
+     "title": "Sự tích hồ Ba Bể",
+     "url": "https://www.avakids.com/me-va-be/truyen-co-tich-cho-be-hay-nhat-1579005",
+     "matchedStoryId": "su-tich-ho-ba-be"
+    }
+   ]
+  },
+  {
+   "id": "eva",
+   "name": "eva.vn",
+   "indexPages": [
+    "https://eva.vn/truyen-co-tich-cho-be-p2607c10.html"
+   ],
+   "stated": "Không có thông báo bản quyền; chỉ có giấy phép báo chí ở chân trang.",
+   "note": "Mục 'Truyện cổ tích cho bé' gồm truyện thế giới và Grimm/Andersen (khoảng 25 truyện), không có truyện cổ tích Việt Nam nào khớp bộ dữ liệu. Trang còn lẫn bài tâm sự, tin tức không liên quan. Nút 'Xem thêm' tải thêm bằng JavaScript nên chưa lấy được các trang sau.",
+   "stories": []
+  }
+ ]
+}

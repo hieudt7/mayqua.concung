@@ -1,0 +1,4412 @@
+[
+  {
+    "id": "v-001",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là bóng. Từ bóng bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:ball",
+      "letter:P",
+      "letter:D",
+      "letter:B"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "ball"
+      },
+      "options": [
+        {
+          "id": "L:P",
+          "item": {
+            "kind": "letter",
+            "value": "P"
+          }
+        },
+        {
+          "id": "L:D",
+          "item": {
+            "kind": "letter",
+            "value": "D"
+          }
+        },
+        {
+          "id": "L:B",
+          "item": {
+            "kind": "letter",
+            "value": "B"
+          }
+        }
+      ]
+    },
+    "answer": "L:B",
+    "hints": [
+      "Đọc to \"bóng\" và nghe âm đầu tiên.",
+      "Âm đầu của \"bóng\" giống tên chữ bê."
+    ],
+    "explanation": "\"bóng\" bắt đầu bằng chữ B.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-002",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là cam. Từ cam bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:orange",
+      "letter:Ă",
+      "letter:Ô",
+      "letter:C"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "orange"
+      },
+      "options": [
+        {
+          "id": "L:Ă",
+          "item": {
+            "kind": "letter",
+            "value": "Ă"
+          }
+        },
+        {
+          "id": "L:Ô",
+          "item": {
+            "kind": "letter",
+            "value": "Ô"
+          }
+        },
+        {
+          "id": "L:C",
+          "item": {
+            "kind": "letter",
+            "value": "C"
+          }
+        }
+      ]
+    },
+    "answer": "L:C",
+    "hints": [
+      "Đọc to \"cam\" và nghe âm đầu tiên.",
+      "Âm đầu của \"cam\" giống tên chữ xê."
+    ],
+    "explanation": "\"cam\" bắt đầu bằng chữ C.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-003",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là diều. Từ diều bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:kite",
+      "letter:V",
+      "letter:T",
+      "letter:D"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "kite"
+      },
+      "options": [
+        {
+          "id": "L:V",
+          "item": {
+            "kind": "letter",
+            "value": "V"
+          }
+        },
+        {
+          "id": "L:T",
+          "item": {
+            "kind": "letter",
+            "value": "T"
+          }
+        },
+        {
+          "id": "L:D",
+          "item": {
+            "kind": "letter",
+            "value": "D"
+          }
+        }
+      ]
+    },
+    "answer": "L:D",
+    "hints": [
+      "Đọc to \"diều\" và nghe âm đầu tiên.",
+      "Âm đầu của \"diều\" giống tên chữ dê."
+    ],
+    "explanation": "\"diều\" bắt đầu bằng chữ D.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-004",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là đào. Từ đào bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:peach",
+      "letter:Đ",
+      "letter:Ô",
+      "letter:Â"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "peach"
+      },
+      "options": [
+        {
+          "id": "L:Đ",
+          "item": {
+            "kind": "letter",
+            "value": "Đ"
+          }
+        },
+        {
+          "id": "L:Ô",
+          "item": {
+            "kind": "letter",
+            "value": "Ô"
+          }
+        },
+        {
+          "id": "L:Â",
+          "item": {
+            "kind": "letter",
+            "value": "Â"
+          }
+        }
+      ]
+    },
+    "answer": "L:Đ",
+    "hints": [
+      "Đọc to \"đào\" và nghe âm đầu tiên.",
+      "Âm đầu của \"đào\" giống tên chữ đê."
+    ],
+    "explanation": "\"đào\" bắt đầu bằng chữ Đ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-005",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là ếch. Từ ếch bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:frog",
+      "letter:Ê",
+      "letter:Ơ",
+      "letter:H"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "frog"
+      },
+      "options": [
+        {
+          "id": "L:Ê",
+          "item": {
+            "kind": "letter",
+            "value": "Ê"
+          }
+        },
+        {
+          "id": "L:Ơ",
+          "item": {
+            "kind": "letter",
+            "value": "Ơ"
+          }
+        },
+        {
+          "id": "L:H",
+          "item": {
+            "kind": "letter",
+            "value": "H"
+          }
+        }
+      ]
+    },
+    "answer": "L:Ê",
+    "hints": [
+      "Đọc to \"ếch\" và nghe âm đầu tiên.",
+      "Âm đầu của \"ếch\" giống tên chữ ê."
+    ],
+    "explanation": "\"ếch\" bắt đầu bằng chữ Ê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-006",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là gấu. Từ gấu bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:bear",
+      "letter:M",
+      "letter:G",
+      "letter:Y"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "bear"
+      },
+      "options": [
+        {
+          "id": "L:M",
+          "item": {
+            "kind": "letter",
+            "value": "M"
+          }
+        },
+        {
+          "id": "L:G",
+          "item": {
+            "kind": "letter",
+            "value": "G"
+          }
+        },
+        {
+          "id": "L:Y",
+          "item": {
+            "kind": "letter",
+            "value": "Y"
+          }
+        }
+      ]
+    },
+    "answer": "L:G",
+    "hints": [
+      "Đọc to \"gấu\" và nghe âm đầu tiên.",
+      "Âm đầu của \"gấu\" giống tên chữ giê."
+    ],
+    "explanation": "\"gấu\" bắt đầu bằng chữ G.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-007",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là hoa. Từ hoa bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:flower",
+      "letter:G",
+      "letter:H",
+      "letter:C"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "flower"
+      },
+      "options": [
+        {
+          "id": "L:G",
+          "item": {
+            "kind": "letter",
+            "value": "G"
+          }
+        },
+        {
+          "id": "L:H",
+          "item": {
+            "kind": "letter",
+            "value": "H"
+          }
+        },
+        {
+          "id": "L:C",
+          "item": {
+            "kind": "letter",
+            "value": "C"
+          }
+        }
+      ]
+    },
+    "answer": "L:H",
+    "hints": [
+      "Đọc to \"hoa\" và nghe âm đầu tiên.",
+      "Âm đầu của \"hoa\" giống tên chữ hát."
+    ],
+    "explanation": "\"hoa\" bắt đầu bằng chữ H.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-008",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là kiến. Từ kiến bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:ant",
+      "letter:Ă",
+      "letter:K",
+      "letter:Ơ"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "ant"
+      },
+      "options": [
+        {
+          "id": "L:Ă",
+          "item": {
+            "kind": "letter",
+            "value": "Ă"
+          }
+        },
+        {
+          "id": "L:K",
+          "item": {
+            "kind": "letter",
+            "value": "K"
+          }
+        },
+        {
+          "id": "L:Ơ",
+          "item": {
+            "kind": "letter",
+            "value": "Ơ"
+          }
+        }
+      ]
+    },
+    "answer": "L:K",
+    "hints": [
+      "Đọc to \"kiến\" và nghe âm đầu tiên.",
+      "Âm đầu của \"kiến\" giống tên chữ ca."
+    ],
+    "explanation": "\"kiến\" bắt đầu bằng chữ K.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-009",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là lá. Từ lá bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:leaf",
+      "letter:G",
+      "letter:L",
+      "letter:P"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "leaf"
+      },
+      "options": [
+        {
+          "id": "L:G",
+          "item": {
+            "kind": "letter",
+            "value": "G"
+          }
+        },
+        {
+          "id": "L:L",
+          "item": {
+            "kind": "letter",
+            "value": "L"
+          }
+        },
+        {
+          "id": "L:P",
+          "item": {
+            "kind": "letter",
+            "value": "P"
+          }
+        }
+      ]
+    },
+    "answer": "L:L",
+    "hints": [
+      "Đọc to \"lá\" và nghe âm đầu tiên.",
+      "Âm đầu của \"lá\" giống tên chữ e-lờ."
+    ],
+    "explanation": "\"lá\" bắt đầu bằng chữ L.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-010",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là mèo. Từ mèo bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:cat",
+      "letter:M",
+      "letter:Ơ",
+      "letter:R"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "cat"
+      },
+      "options": [
+        {
+          "id": "L:M",
+          "item": {
+            "kind": "letter",
+            "value": "M"
+          }
+        },
+        {
+          "id": "L:Ơ",
+          "item": {
+            "kind": "letter",
+            "value": "Ơ"
+          }
+        },
+        {
+          "id": "L:R",
+          "item": {
+            "kind": "letter",
+            "value": "R"
+          }
+        }
+      ]
+    },
+    "answer": "L:M",
+    "hints": [
+      "Đọc to \"mèo\" và nghe âm đầu tiên.",
+      "Âm đầu của \"mèo\" giống tên chữ em-mờ."
+    ],
+    "explanation": "\"mèo\" bắt đầu bằng chữ M.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-011",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là nho. Từ nho bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:grape",
+      "letter:N",
+      "letter:Ơ",
+      "letter:Ư"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "grape"
+      },
+      "options": [
+        {
+          "id": "L:N",
+          "item": {
+            "kind": "letter",
+            "value": "N"
+          }
+        },
+        {
+          "id": "L:Ơ",
+          "item": {
+            "kind": "letter",
+            "value": "Ơ"
+          }
+        },
+        {
+          "id": "L:Ư",
+          "item": {
+            "kind": "letter",
+            "value": "Ư"
+          }
+        }
+      ]
+    },
+    "answer": "L:N",
+    "hints": [
+      "Đọc to \"nho\" và nghe âm đầu tiên.",
+      "Âm đầu của \"nho\" giống tên chữ en-nờ."
+    ],
+    "explanation": "\"nho\" bắt đầu bằng chữ N.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-012",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là quà. Từ quà bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:gift",
+      "letter:E",
+      "letter:Ă",
+      "letter:Q"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "gift"
+      },
+      "options": [
+        {
+          "id": "L:E",
+          "item": {
+            "kind": "letter",
+            "value": "E"
+          }
+        },
+        {
+          "id": "L:Ă",
+          "item": {
+            "kind": "letter",
+            "value": "Ă"
+          }
+        },
+        {
+          "id": "L:Q",
+          "item": {
+            "kind": "letter",
+            "value": "Q"
+          }
+        }
+      ]
+    },
+    "answer": "L:Q",
+    "hints": [
+      "Đọc to \"quà\" và nghe âm đầu tiên.",
+      "Âm đầu của \"quà\" giống tên chữ quy."
+    ],
+    "explanation": "\"quà\" bắt đầu bằng chữ Q.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-013",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là rùa. Từ rùa bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:turtle",
+      "letter:A",
+      "letter:H",
+      "letter:R"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "turtle"
+      },
+      "options": [
+        {
+          "id": "L:A",
+          "item": {
+            "kind": "letter",
+            "value": "A"
+          }
+        },
+        {
+          "id": "L:H",
+          "item": {
+            "kind": "letter",
+            "value": "H"
+          }
+        },
+        {
+          "id": "L:R",
+          "item": {
+            "kind": "letter",
+            "value": "R"
+          }
+        }
+      ]
+    },
+    "answer": "L:R",
+    "hints": [
+      "Đọc to \"rùa\" và nghe âm đầu tiên.",
+      "Âm đầu của \"rùa\" giống tên chữ e-rờ."
+    ],
+    "explanation": "\"rùa\" bắt đầu bằng chữ R.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-014",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là sao. Từ sao bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:star",
+      "letter:S",
+      "letter:G",
+      "letter:U"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "star"
+      },
+      "options": [
+        {
+          "id": "L:S",
+          "item": {
+            "kind": "letter",
+            "value": "S"
+          }
+        },
+        {
+          "id": "L:G",
+          "item": {
+            "kind": "letter",
+            "value": "G"
+          }
+        },
+        {
+          "id": "L:U",
+          "item": {
+            "kind": "letter",
+            "value": "U"
+          }
+        }
+      ]
+    },
+    "answer": "L:S",
+    "hints": [
+      "Đọc to \"sao\" và nghe âm đầu tiên.",
+      "Âm đầu của \"sao\" giống tên chữ ét-xì."
+    ],
+    "explanation": "\"sao\" bắt đầu bằng chữ S.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-015",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Từ này bắt đầu bằng chữ nào?",
+    "voicePrompt": "Đây là táo. Từ táo bắt đầu bằng chữ nào?",
+    "assetIds": [
+      "object:apple",
+      "letter:G",
+      "letter:Đ",
+      "letter:T"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "apple"
+      },
+      "options": [
+        {
+          "id": "L:G",
+          "item": {
+            "kind": "letter",
+            "value": "G"
+          }
+        },
+        {
+          "id": "L:Đ",
+          "item": {
+            "kind": "letter",
+            "value": "Đ"
+          }
+        },
+        {
+          "id": "L:T",
+          "item": {
+            "kind": "letter",
+            "value": "T"
+          }
+        }
+      ]
+    },
+    "answer": "L:T",
+    "hints": [
+      "Đọc to \"táo\" và nghe âm đầu tiên.",
+      "Âm đầu của \"táo\" giống tên chữ tê."
+    ],
+    "explanation": "\"táo\" bắt đầu bằng chữ T.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-016",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Tìm chữ giống chữ này",
+    "voicePrompt": "Bé nhìn chữ to này, rồi tìm chữ giống hệt nhé!",
+    "assetIds": [
+      "letter:A",
+      "letter:G",
+      "letter:Q",
+      "letter:A"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "letter",
+        "value": "A"
+      },
+      "options": [
+        {
+          "id": "L:G",
+          "item": {
+            "kind": "letter",
+            "value": "G"
+          }
+        },
+        {
+          "id": "L:Q",
+          "item": {
+            "kind": "letter",
+            "value": "Q"
+          }
+        },
+        {
+          "id": "L:A",
+          "item": {
+            "kind": "letter",
+            "value": "A"
+          }
+        }
+      ]
+    },
+    "answer": "L:A",
+    "hints": [
+      "So sánh hình dạng của từng chữ.",
+      "Tìm chữ có hình giống hệt chữ to."
+    ],
+    "explanation": "Đây là chữ A, đọc là a.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-017",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Tìm chữ giống chữ này",
+    "voicePrompt": "Bé nhìn chữ to này, rồi tìm chữ giống hệt nhé!",
+    "assetIds": [
+      "letter:E",
+      "letter:P",
+      "letter:E",
+      "letter:S"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "letter",
+        "value": "E"
+      },
+      "options": [
+        {
+          "id": "L:P",
+          "item": {
+            "kind": "letter",
+            "value": "P"
+          }
+        },
+        {
+          "id": "L:E",
+          "item": {
+            "kind": "letter",
+            "value": "E"
+          }
+        },
+        {
+          "id": "L:S",
+          "item": {
+            "kind": "letter",
+            "value": "S"
+          }
+        }
+      ]
+    },
+    "answer": "L:E",
+    "hints": [
+      "So sánh hình dạng của từng chữ.",
+      "Tìm chữ có hình giống hệt chữ to."
+    ],
+    "explanation": "Đây là chữ E, đọc là e.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-018",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Tìm chữ giống chữ này",
+    "voicePrompt": "Bé nhìn chữ to này, rồi tìm chữ giống hệt nhé!",
+    "assetIds": [
+      "letter:I",
+      "letter:I",
+      "letter:Đ",
+      "letter:Ă"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "letter",
+        "value": "I"
+      },
+      "options": [
+        {
+          "id": "L:I",
+          "item": {
+            "kind": "letter",
+            "value": "I"
+          }
+        },
+        {
+          "id": "L:Đ",
+          "item": {
+            "kind": "letter",
+            "value": "Đ"
+          }
+        },
+        {
+          "id": "L:Ă",
+          "item": {
+            "kind": "letter",
+            "value": "Ă"
+          }
+        }
+      ]
+    },
+    "answer": "L:I",
+    "hints": [
+      "So sánh hình dạng của từng chữ.",
+      "Tìm chữ có hình giống hệt chữ to."
+    ],
+    "explanation": "Đây là chữ I, đọc là i.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-019",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 1,
+    "prompt": "Tìm chữ giống chữ này",
+    "voicePrompt": "Bé nhìn chữ to này, rồi tìm chữ giống hệt nhé!",
+    "assetIds": [
+      "letter:P",
+      "letter:P",
+      "letter:Ơ",
+      "letter:B"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "letter",
+        "value": "P"
+      },
+      "options": [
+        {
+          "id": "L:P",
+          "item": {
+            "kind": "letter",
+            "value": "P"
+          }
+        },
+        {
+          "id": "L:Ơ",
+          "item": {
+            "kind": "letter",
+            "value": "Ơ"
+          }
+        },
+        {
+          "id": "L:B",
+          "item": {
+            "kind": "letter",
+            "value": "B"
+          }
+        }
+      ]
+    },
+    "answer": "L:P",
+    "hints": [
+      "So sánh hình dạng của từng chữ.",
+      "Tìm chữ có hình giống hệt chữ to."
+    ],
+    "explanation": "Đây là chữ P, đọc là pê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-020",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 2,
+    "prompt": "Tìm chữ giống chữ này",
+    "voicePrompt": "Bé nhìn chữ to này, rồi tìm chữ giống hệt nhé!",
+    "assetIds": [
+      "letter:O",
+      "letter:C",
+      "letter:O",
+      "letter:Q"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "letter",
+        "value": "O"
+      },
+      "options": [
+        {
+          "id": "L:C",
+          "item": {
+            "kind": "letter",
+            "value": "C"
+          }
+        },
+        {
+          "id": "L:O",
+          "item": {
+            "kind": "letter",
+            "value": "O"
+          }
+        },
+        {
+          "id": "L:Q",
+          "item": {
+            "kind": "letter",
+            "value": "Q"
+          }
+        }
+      ]
+    },
+    "answer": "L:O",
+    "hints": [
+      "So sánh hình dạng của từng chữ.",
+      "Nhìn kỹ xem chữ có dấu nhỏ ở trên không."
+    ],
+    "explanation": "Đây là chữ O, đọc là o.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-021",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 2,
+    "prompt": "Tìm chữ giống chữ này",
+    "voicePrompt": "Bé nhìn chữ to này, rồi tìm chữ giống hệt nhé!",
+    "assetIds": [
+      "letter:U",
+      "letter:U",
+      "letter:N",
+      "letter:V"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "letter",
+        "value": "U"
+      },
+      "options": [
+        {
+          "id": "L:U",
+          "item": {
+            "kind": "letter",
+            "value": "U"
+          }
+        },
+        {
+          "id": "L:N",
+          "item": {
+            "kind": "letter",
+            "value": "N"
+          }
+        },
+        {
+          "id": "L:V",
+          "item": {
+            "kind": "letter",
+            "value": "V"
+          }
+        }
+      ]
+    },
+    "answer": "L:U",
+    "hints": [
+      "So sánh hình dạng của từng chữ.",
+      "Nhìn kỹ xem chữ có dấu nhỏ ở trên không."
+    ],
+    "explanation": "Đây là chữ U, đọc là u.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-022",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 3,
+    "prompt": "Tìm chữ giống chữ này",
+    "voicePrompt": "Bé nhìn chữ to này, rồi tìm chữ giống hệt nhé!",
+    "assetIds": [
+      "letter:Ă",
+      "letter:Ă",
+      "letter:A",
+      "letter:Â"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "letter",
+        "value": "Ă"
+      },
+      "options": [
+        {
+          "id": "L:Ă",
+          "item": {
+            "kind": "letter",
+            "value": "Ă"
+          }
+        },
+        {
+          "id": "L:A",
+          "item": {
+            "kind": "letter",
+            "value": "A"
+          }
+        },
+        {
+          "id": "L:Â",
+          "item": {
+            "kind": "letter",
+            "value": "Â"
+          }
+        }
+      ]
+    },
+    "answer": "L:Ă",
+    "hints": [
+      "So sánh hình dạng của từng chữ.",
+      "Nhìn kỹ xem chữ có dấu nhỏ ở trên không."
+    ],
+    "explanation": "Đây là chữ Ă, đọc là á.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-023",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 3,
+    "prompt": "Tìm chữ giống chữ này",
+    "voicePrompt": "Bé nhìn chữ to này, rồi tìm chữ giống hệt nhé!",
+    "assetIds": [
+      "letter:Â",
+      "letter:Ă",
+      "letter:A",
+      "letter:Â"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "letter",
+        "value": "Â"
+      },
+      "options": [
+        {
+          "id": "L:Ă",
+          "item": {
+            "kind": "letter",
+            "value": "Ă"
+          }
+        },
+        {
+          "id": "L:A",
+          "item": {
+            "kind": "letter",
+            "value": "A"
+          }
+        },
+        {
+          "id": "L:Â",
+          "item": {
+            "kind": "letter",
+            "value": "Â"
+          }
+        }
+      ]
+    },
+    "answer": "L:Â",
+    "hints": [
+      "So sánh hình dạng của từng chữ.",
+      "Nhìn kỹ xem chữ có dấu nhỏ ở trên không."
+    ],
+    "explanation": "Đây là chữ Â, đọc là ớ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-024",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 3,
+    "prompt": "Tìm chữ giống chữ này",
+    "voicePrompt": "Bé nhìn chữ to này, rồi tìm chữ giống hệt nhé!",
+    "assetIds": [
+      "letter:Ơ",
+      "letter:O",
+      "letter:Ô",
+      "letter:Ơ"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "letter",
+        "value": "Ơ"
+      },
+      "options": [
+        {
+          "id": "L:O",
+          "item": {
+            "kind": "letter",
+            "value": "O"
+          }
+        },
+        {
+          "id": "L:Ô",
+          "item": {
+            "kind": "letter",
+            "value": "Ô"
+          }
+        },
+        {
+          "id": "L:Ơ",
+          "item": {
+            "kind": "letter",
+            "value": "Ơ"
+          }
+        }
+      ]
+    },
+    "answer": "L:Ơ",
+    "hints": [
+      "So sánh hình dạng của từng chữ.",
+      "Nhìn kỹ xem chữ có dấu nhỏ ở trên không."
+    ],
+    "explanation": "Đây là chữ Ơ, đọc là ơ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-025",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.recognize",
+    "difficulty": 3,
+    "prompt": "Tìm chữ giống chữ này",
+    "voicePrompt": "Bé nhìn chữ to này, rồi tìm chữ giống hệt nhé!",
+    "assetIds": [
+      "letter:Ư",
+      "letter:V",
+      "letter:Ư",
+      "letter:U"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "letter",
+        "value": "Ư"
+      },
+      "options": [
+        {
+          "id": "L:V",
+          "item": {
+            "kind": "letter",
+            "value": "V"
+          }
+        },
+        {
+          "id": "L:Ư",
+          "item": {
+            "kind": "letter",
+            "value": "Ư"
+          }
+        },
+        {
+          "id": "L:U",
+          "item": {
+            "kind": "letter",
+            "value": "U"
+          }
+        }
+      ]
+    },
+    "answer": "L:Ư",
+    "hints": [
+      "So sánh hình dạng của từng chữ.",
+      "Nhìn kỹ xem chữ có dấu nhỏ ở trên không."
+    ],
+    "explanation": "Đây là chữ Ư, đọc là ư.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-026",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ ô.",
+    "assetIds": [
+      "letter:Ô",
+      "letter:S",
+      "letter:M",
+      "letter:Y"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:Ô",
+          "item": {
+            "kind": "letter",
+            "value": "Ô"
+          }
+        },
+        {
+          "id": "L:S",
+          "item": {
+            "kind": "letter",
+            "value": "S"
+          }
+        },
+        {
+          "id": "L:M",
+          "item": {
+            "kind": "letter",
+            "value": "M"
+          }
+        },
+        {
+          "id": "L:Y",
+          "item": {
+            "kind": "letter",
+            "value": "Y"
+          }
+        }
+      ]
+    },
+    "answer": "L:Ô",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ Ô, đọc là ô.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-027",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ vê.",
+    "assetIds": [
+      "letter:S",
+      "letter:Â",
+      "letter:V",
+      "letter:L"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:S",
+          "item": {
+            "kind": "letter",
+            "value": "S"
+          }
+        },
+        {
+          "id": "L:Â",
+          "item": {
+            "kind": "letter",
+            "value": "Â"
+          }
+        },
+        {
+          "id": "L:V",
+          "item": {
+            "kind": "letter",
+            "value": "V"
+          }
+        },
+        {
+          "id": "L:L",
+          "item": {
+            "kind": "letter",
+            "value": "L"
+          }
+        }
+      ]
+    },
+    "answer": "L:V",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ V, đọc là vê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-028",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ ích-xì.",
+    "assetIds": [
+      "letter:L",
+      "letter:X",
+      "letter:A",
+      "letter:Q"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:L",
+          "item": {
+            "kind": "letter",
+            "value": "L"
+          }
+        },
+        {
+          "id": "L:X",
+          "item": {
+            "kind": "letter",
+            "value": "X"
+          }
+        },
+        {
+          "id": "L:A",
+          "item": {
+            "kind": "letter",
+            "value": "A"
+          }
+        },
+        {
+          "id": "L:Q",
+          "item": {
+            "kind": "letter",
+            "value": "Q"
+          }
+        }
+      ]
+    },
+    "answer": "L:X",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ X, đọc là ích-xì.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-029",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ i dài.",
+    "assetIds": [
+      "letter:V",
+      "letter:Y",
+      "letter:C",
+      "letter:B"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:V",
+          "item": {
+            "kind": "letter",
+            "value": "V"
+          }
+        },
+        {
+          "id": "L:Y",
+          "item": {
+            "kind": "letter",
+            "value": "Y"
+          }
+        },
+        {
+          "id": "L:C",
+          "item": {
+            "kind": "letter",
+            "value": "C"
+          }
+        },
+        {
+          "id": "L:B",
+          "item": {
+            "kind": "letter",
+            "value": "B"
+          }
+        }
+      ]
+    },
+    "answer": "L:Y",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ Y, đọc là i dài.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-030",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ bê.",
+    "assetIds": [
+      "letter:Ư",
+      "letter:B",
+      "letter:V",
+      "letter:Ê"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:Ư",
+          "item": {
+            "kind": "letter",
+            "value": "Ư"
+          }
+        },
+        {
+          "id": "L:B",
+          "item": {
+            "kind": "letter",
+            "value": "B"
+          }
+        },
+        {
+          "id": "L:V",
+          "item": {
+            "kind": "letter",
+            "value": "V"
+          }
+        },
+        {
+          "id": "L:Ê",
+          "item": {
+            "kind": "letter",
+            "value": "Ê"
+          }
+        }
+      ]
+    },
+    "answer": "L:B",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ B, đọc là bê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-031",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ xê.",
+    "assetIds": [
+      "letter:Ă",
+      "letter:C",
+      "letter:I",
+      "letter:Ơ"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:Ă",
+          "item": {
+            "kind": "letter",
+            "value": "Ă"
+          }
+        },
+        {
+          "id": "L:C",
+          "item": {
+            "kind": "letter",
+            "value": "C"
+          }
+        },
+        {
+          "id": "L:I",
+          "item": {
+            "kind": "letter",
+            "value": "I"
+          }
+        },
+        {
+          "id": "L:Ơ",
+          "item": {
+            "kind": "letter",
+            "value": "Ơ"
+          }
+        }
+      ]
+    },
+    "answer": "L:C",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ C, đọc là xê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-032",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ dê.",
+    "assetIds": [
+      "letter:Ơ",
+      "letter:Q",
+      "letter:D",
+      "letter:Ê"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:Ơ",
+          "item": {
+            "kind": "letter",
+            "value": "Ơ"
+          }
+        },
+        {
+          "id": "L:Q",
+          "item": {
+            "kind": "letter",
+            "value": "Q"
+          }
+        },
+        {
+          "id": "L:D",
+          "item": {
+            "kind": "letter",
+            "value": "D"
+          }
+        },
+        {
+          "id": "L:Ê",
+          "item": {
+            "kind": "letter",
+            "value": "Ê"
+          }
+        }
+      ]
+    },
+    "answer": "L:D",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ D, đọc là dê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-033",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ đê.",
+    "assetIds": [
+      "letter:Ô",
+      "letter:I",
+      "letter:Đ",
+      "letter:S"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:Ô",
+          "item": {
+            "kind": "letter",
+            "value": "Ô"
+          }
+        },
+        {
+          "id": "L:I",
+          "item": {
+            "kind": "letter",
+            "value": "I"
+          }
+        },
+        {
+          "id": "L:Đ",
+          "item": {
+            "kind": "letter",
+            "value": "Đ"
+          }
+        },
+        {
+          "id": "L:S",
+          "item": {
+            "kind": "letter",
+            "value": "S"
+          }
+        }
+      ]
+    },
+    "answer": "L:Đ",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ Đ, đọc là đê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-034",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ ê.",
+    "assetIds": [
+      "letter:Ô",
+      "letter:Ê",
+      "letter:I",
+      "letter:H"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:Ô",
+          "item": {
+            "kind": "letter",
+            "value": "Ô"
+          }
+        },
+        {
+          "id": "L:Ê",
+          "item": {
+            "kind": "letter",
+            "value": "Ê"
+          }
+        },
+        {
+          "id": "L:I",
+          "item": {
+            "kind": "letter",
+            "value": "I"
+          }
+        },
+        {
+          "id": "L:H",
+          "item": {
+            "kind": "letter",
+            "value": "H"
+          }
+        }
+      ]
+    },
+    "answer": "L:Ê",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ Ê, đọc là ê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-035",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ giê.",
+    "assetIds": [
+      "letter:Q",
+      "letter:Y",
+      "letter:G",
+      "letter:K"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:Q",
+          "item": {
+            "kind": "letter",
+            "value": "Q"
+          }
+        },
+        {
+          "id": "L:Y",
+          "item": {
+            "kind": "letter",
+            "value": "Y"
+          }
+        },
+        {
+          "id": "L:G",
+          "item": {
+            "kind": "letter",
+            "value": "G"
+          }
+        },
+        {
+          "id": "L:K",
+          "item": {
+            "kind": "letter",
+            "value": "K"
+          }
+        }
+      ]
+    },
+    "answer": "L:G",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ G, đọc là giê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-036",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ hát.",
+    "assetIds": [
+      "letter:H",
+      "letter:N",
+      "letter:U",
+      "letter:X"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:H",
+          "item": {
+            "kind": "letter",
+            "value": "H"
+          }
+        },
+        {
+          "id": "L:N",
+          "item": {
+            "kind": "letter",
+            "value": "N"
+          }
+        },
+        {
+          "id": "L:U",
+          "item": {
+            "kind": "letter",
+            "value": "U"
+          }
+        },
+        {
+          "id": "L:X",
+          "item": {
+            "kind": "letter",
+            "value": "X"
+          }
+        }
+      ]
+    },
+    "answer": "L:H",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ H, đọc là hát.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-037",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ ca.",
+    "assetIds": [
+      "letter:M",
+      "letter:G",
+      "letter:S",
+      "letter:K"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:M",
+          "item": {
+            "kind": "letter",
+            "value": "M"
+          }
+        },
+        {
+          "id": "L:G",
+          "item": {
+            "kind": "letter",
+            "value": "G"
+          }
+        },
+        {
+          "id": "L:S",
+          "item": {
+            "kind": "letter",
+            "value": "S"
+          }
+        },
+        {
+          "id": "L:K",
+          "item": {
+            "kind": "letter",
+            "value": "K"
+          }
+        }
+      ]
+    },
+    "answer": "L:K",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ K, đọc là ca.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-038",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ e-lờ.",
+    "assetIds": [
+      "letter:C",
+      "letter:Ô",
+      "letter:L",
+      "letter:Ă"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:C",
+          "item": {
+            "kind": "letter",
+            "value": "C"
+          }
+        },
+        {
+          "id": "L:Ô",
+          "item": {
+            "kind": "letter",
+            "value": "Ô"
+          }
+        },
+        {
+          "id": "L:L",
+          "item": {
+            "kind": "letter",
+            "value": "L"
+          }
+        },
+        {
+          "id": "L:Ă",
+          "item": {
+            "kind": "letter",
+            "value": "Ă"
+          }
+        }
+      ]
+    },
+    "answer": "L:L",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ L, đọc là e-lờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-039",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ em-mờ.",
+    "assetIds": [
+      "letter:Ơ",
+      "letter:B",
+      "letter:T",
+      "letter:M"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:Ơ",
+          "item": {
+            "kind": "letter",
+            "value": "Ơ"
+          }
+        },
+        {
+          "id": "L:B",
+          "item": {
+            "kind": "letter",
+            "value": "B"
+          }
+        },
+        {
+          "id": "L:T",
+          "item": {
+            "kind": "letter",
+            "value": "T"
+          }
+        },
+        {
+          "id": "L:M",
+          "item": {
+            "kind": "letter",
+            "value": "M"
+          }
+        }
+      ]
+    },
+    "answer": "L:M",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ M, đọc là em-mờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-040",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ en-nờ.",
+    "assetIds": [
+      "letter:V",
+      "letter:H",
+      "letter:C",
+      "letter:N"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:V",
+          "item": {
+            "kind": "letter",
+            "value": "V"
+          }
+        },
+        {
+          "id": "L:H",
+          "item": {
+            "kind": "letter",
+            "value": "H"
+          }
+        },
+        {
+          "id": "L:C",
+          "item": {
+            "kind": "letter",
+            "value": "C"
+          }
+        },
+        {
+          "id": "L:N",
+          "item": {
+            "kind": "letter",
+            "value": "N"
+          }
+        }
+      ]
+    },
+    "answer": "L:N",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ N, đọc là en-nờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-041",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ quy.",
+    "assetIds": [
+      "letter:Q",
+      "letter:I",
+      "letter:H",
+      "letter:O"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:Q",
+          "item": {
+            "kind": "letter",
+            "value": "Q"
+          }
+        },
+        {
+          "id": "L:I",
+          "item": {
+            "kind": "letter",
+            "value": "I"
+          }
+        },
+        {
+          "id": "L:H",
+          "item": {
+            "kind": "letter",
+            "value": "H"
+          }
+        },
+        {
+          "id": "L:O",
+          "item": {
+            "kind": "letter",
+            "value": "O"
+          }
+        }
+      ]
+    },
+    "answer": "L:Q",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ Q, đọc là quy.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-042",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ e-rờ.",
+    "assetIds": [
+      "letter:N",
+      "letter:S",
+      "letter:R",
+      "letter:Ô"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:N",
+          "item": {
+            "kind": "letter",
+            "value": "N"
+          }
+        },
+        {
+          "id": "L:S",
+          "item": {
+            "kind": "letter",
+            "value": "S"
+          }
+        },
+        {
+          "id": "L:R",
+          "item": {
+            "kind": "letter",
+            "value": "R"
+          }
+        },
+        {
+          "id": "L:Ô",
+          "item": {
+            "kind": "letter",
+            "value": "Ô"
+          }
+        }
+      ]
+    },
+    "answer": "L:R",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ R, đọc là e-rờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-043",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ ét-xì.",
+    "assetIds": [
+      "letter:H",
+      "letter:S",
+      "letter:D",
+      "letter:Ê"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:H",
+          "item": {
+            "kind": "letter",
+            "value": "H"
+          }
+        },
+        {
+          "id": "L:S",
+          "item": {
+            "kind": "letter",
+            "value": "S"
+          }
+        },
+        {
+          "id": "L:D",
+          "item": {
+            "kind": "letter",
+            "value": "D"
+          }
+        },
+        {
+          "id": "L:Ê",
+          "item": {
+            "kind": "letter",
+            "value": "Ê"
+          }
+        }
+      ]
+    },
+    "answer": "L:S",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ S, đọc là ét-xì.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-044",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ tê.",
+    "assetIds": [
+      "letter:R",
+      "letter:M",
+      "letter:T",
+      "letter:U"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:R",
+          "item": {
+            "kind": "letter",
+            "value": "R"
+          }
+        },
+        {
+          "id": "L:M",
+          "item": {
+            "kind": "letter",
+            "value": "M"
+          }
+        },
+        {
+          "id": "L:T",
+          "item": {
+            "kind": "letter",
+            "value": "T"
+          }
+        },
+        {
+          "id": "L:U",
+          "item": {
+            "kind": "letter",
+            "value": "U"
+          }
+        }
+      ]
+    },
+    "answer": "L:T",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ T, đọc là tê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-045",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.listen",
+    "difficulty": 2,
+    "prompt": "Nghe và chọn chữ",
+    "voicePrompt": "Bé hãy chọn chữ a.",
+    "assetIds": [
+      "letter:A",
+      "letter:H",
+      "letter:M",
+      "letter:L"
+    ],
+    "payload": {
+      "options": [
+        {
+          "id": "L:A",
+          "item": {
+            "kind": "letter",
+            "value": "A"
+          }
+        },
+        {
+          "id": "L:H",
+          "item": {
+            "kind": "letter",
+            "value": "H"
+          }
+        },
+        {
+          "id": "L:M",
+          "item": {
+            "kind": "letter",
+            "value": "M"
+          }
+        },
+        {
+          "id": "L:L",
+          "item": {
+            "kind": "letter",
+            "value": "L"
+          }
+        }
+      ]
+    },
+    "answer": "L:A",
+    "hints": [
+      "Nghe lại tên chữ thật kỹ nhé.",
+      "Bấm nút loa để nghe lần nữa."
+    ],
+    "explanation": "Đây là chữ A, đọc là a.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-046",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 3,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:Q",
+      "letter:D",
+      "letter:Ă"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:D",
+          "left": {
+            "kind": "letter",
+            "value": "D"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "d"
+          }
+        },
+        {
+          "id": "L:Q",
+          "left": {
+            "kind": "letter",
+            "value": "Q"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "q"
+          }
+        },
+        {
+          "id": "L:Ă",
+          "left": {
+            "kind": "letter",
+            "value": "Ă"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "ă"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:Q": "L:Q",
+      "L:D": "L:D",
+      "L:Ă": "L:Ă"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "Q và q; D và d; Ă và ă là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-047",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 3,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:V",
+      "letter:Đ",
+      "letter:Â"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:Â",
+          "left": {
+            "kind": "letter",
+            "value": "Â"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "â"
+          }
+        },
+        {
+          "id": "L:V",
+          "left": {
+            "kind": "letter",
+            "value": "V"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "v"
+          }
+        },
+        {
+          "id": "L:Đ",
+          "left": {
+            "kind": "letter",
+            "value": "Đ"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "đ"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:V": "L:V",
+      "L:Đ": "L:Đ",
+      "L:Â": "L:Â"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "V và v; Đ và đ; Â và â là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-048",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 3,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:Ơ",
+      "letter:H",
+      "letter:U"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:H",
+          "left": {
+            "kind": "letter",
+            "value": "H"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "h"
+          }
+        },
+        {
+          "id": "L:Ơ",
+          "left": {
+            "kind": "letter",
+            "value": "Ơ"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "ơ"
+          }
+        },
+        {
+          "id": "L:U",
+          "left": {
+            "kind": "letter",
+            "value": "U"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "u"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:Ơ": "L:Ơ",
+      "L:H": "L:H",
+      "L:U": "L:U"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "Ơ và ơ; H và h; U và u là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-049",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 2,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:N",
+      "letter:M",
+      "letter:Y"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:N",
+          "left": {
+            "kind": "letter",
+            "value": "N"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "n"
+          }
+        },
+        {
+          "id": "L:M",
+          "left": {
+            "kind": "letter",
+            "value": "M"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "m"
+          }
+        },
+        {
+          "id": "L:Y",
+          "left": {
+            "kind": "letter",
+            "value": "Y"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "y"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:N": "L:N",
+      "L:M": "L:M",
+      "L:Y": "L:Y"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "N và n; M và m; Y và y là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-050",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 3,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:C",
+      "letter:G",
+      "letter:Ê"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:C",
+          "left": {
+            "kind": "letter",
+            "value": "C"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "c"
+          }
+        },
+        {
+          "id": "L:Ê",
+          "left": {
+            "kind": "letter",
+            "value": "Ê"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "ê"
+          }
+        },
+        {
+          "id": "L:G",
+          "left": {
+            "kind": "letter",
+            "value": "G"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "g"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:C": "L:C",
+      "L:G": "L:G",
+      "L:Ê": "L:Ê"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "C và c; G và g; Ê và ê là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-051",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 3,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:S",
+      "letter:P",
+      "letter:Ô"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:P",
+          "left": {
+            "kind": "letter",
+            "value": "P"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "p"
+          }
+        },
+        {
+          "id": "L:S",
+          "left": {
+            "kind": "letter",
+            "value": "S"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "s"
+          }
+        },
+        {
+          "id": "L:Ô",
+          "left": {
+            "kind": "letter",
+            "value": "Ô"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "ô"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:S": "L:S",
+      "L:P": "L:P",
+      "L:Ô": "L:Ô"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "S và s; P và p; Ô và ô là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-052",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 2,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:I",
+      "letter:B",
+      "letter:R"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:B",
+          "left": {
+            "kind": "letter",
+            "value": "B"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "b"
+          }
+        },
+        {
+          "id": "L:I",
+          "left": {
+            "kind": "letter",
+            "value": "I"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "i"
+          }
+        },
+        {
+          "id": "L:R",
+          "left": {
+            "kind": "letter",
+            "value": "R"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "r"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:I": "L:I",
+      "L:B": "L:B",
+      "L:R": "L:R"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "I và i; B và b; R và r là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-053",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 3,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:K",
+      "letter:X",
+      "letter:Ư"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:X",
+          "left": {
+            "kind": "letter",
+            "value": "X"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "x"
+          }
+        },
+        {
+          "id": "L:K",
+          "left": {
+            "kind": "letter",
+            "value": "K"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "k"
+          }
+        },
+        {
+          "id": "L:Ư",
+          "left": {
+            "kind": "letter",
+            "value": "Ư"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "ư"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:K": "L:K",
+      "L:X": "L:X",
+      "L:Ư": "L:Ư"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "K và k; X và x; Ư và ư là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-054",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 2,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:O",
+      "letter:A",
+      "letter:E"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:E",
+          "left": {
+            "kind": "letter",
+            "value": "E"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "e"
+          }
+        },
+        {
+          "id": "L:O",
+          "left": {
+            "kind": "letter",
+            "value": "O"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "o"
+          }
+        },
+        {
+          "id": "L:A",
+          "left": {
+            "kind": "letter",
+            "value": "A"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "a"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:O": "L:O",
+      "L:A": "L:A",
+      "L:E": "L:E"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "O và o; A và a; E và e là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-055",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 3,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:T",
+      "letter:L",
+      "letter:Ư"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:Ư",
+          "left": {
+            "kind": "letter",
+            "value": "Ư"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "ư"
+          }
+        },
+        {
+          "id": "L:L",
+          "left": {
+            "kind": "letter",
+            "value": "L"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "l"
+          }
+        },
+        {
+          "id": "L:T",
+          "left": {
+            "kind": "letter",
+            "value": "T"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "t"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:T": "L:T",
+      "L:L": "L:L",
+      "L:Ư": "L:Ư"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "T và t; L và l; Ư và ư là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-056",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 3,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:Â",
+      "letter:D",
+      "letter:P"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:Â",
+          "left": {
+            "kind": "letter",
+            "value": "Â"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "â"
+          }
+        },
+        {
+          "id": "L:P",
+          "left": {
+            "kind": "letter",
+            "value": "P"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "p"
+          }
+        },
+        {
+          "id": "L:D",
+          "left": {
+            "kind": "letter",
+            "value": "D"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "d"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:Â": "L:Â",
+      "L:D": "L:D",
+      "L:P": "L:P"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "Â và â; D và d; P và p là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-057",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 2,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:L",
+      "letter:V",
+      "letter:B"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:B",
+          "left": {
+            "kind": "letter",
+            "value": "B"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "b"
+          }
+        },
+        {
+          "id": "L:L",
+          "left": {
+            "kind": "letter",
+            "value": "L"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "l"
+          }
+        },
+        {
+          "id": "L:V",
+          "left": {
+            "kind": "letter",
+            "value": "V"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "v"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:L": "L:L",
+      "L:V": "L:V",
+      "L:B": "L:B"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "L và l; V và v; B và b là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-058",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 2,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:R",
+      "letter:N",
+      "letter:I"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:R",
+          "left": {
+            "kind": "letter",
+            "value": "R"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "r"
+          }
+        },
+        {
+          "id": "L:I",
+          "left": {
+            "kind": "letter",
+            "value": "I"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "i"
+          }
+        },
+        {
+          "id": "L:N",
+          "left": {
+            "kind": "letter",
+            "value": "N"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "n"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:R": "L:R",
+      "L:N": "L:N",
+      "L:I": "L:I"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "R và r; N và n; I và i là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-059",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 3,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:Đ",
+      "letter:C",
+      "letter:Ă"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:Đ",
+          "left": {
+            "kind": "letter",
+            "value": "Đ"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "đ"
+          }
+        },
+        {
+          "id": "L:Ă",
+          "left": {
+            "kind": "letter",
+            "value": "Ă"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "ă"
+          }
+        },
+        {
+          "id": "L:C",
+          "left": {
+            "kind": "letter",
+            "value": "C"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "c"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:Đ": "L:Đ",
+      "L:C": "L:C",
+      "L:Ă": "L:Ă"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "Đ và đ; C và c; Ă và ă là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-060",
+    "subject": "vietnamese",
+    "type": "MATCH_PAIRS",
+    "skillId": "vi.case",
+    "difficulty": 2,
+    "prompt": "Ghép chữ hoa với chữ thường",
+    "voicePrompt": "Bé hãy ghép chữ hoa với chữ thường giống nhau nhé!",
+    "assetIds": [
+      "letter:E",
+      "letter:H",
+      "letter:T"
+    ],
+    "payload": {
+      "pairs": [
+        {
+          "id": "L:E",
+          "left": {
+            "kind": "letter",
+            "value": "E"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "e"
+          }
+        },
+        {
+          "id": "L:T",
+          "left": {
+            "kind": "letter",
+            "value": "T"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "t"
+          }
+        },
+        {
+          "id": "L:H",
+          "left": {
+            "kind": "letter",
+            "value": "H"
+          },
+          "right": {
+            "kind": "lower",
+            "value": "h"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "L:E": "L:E",
+      "L:H": "L:H",
+      "L:T": "L:T"
+    },
+    "hints": [
+      "Chữ thường là phiên bản nhỏ hơn của chữ hoa.",
+      "Chú ý các dấu nhỏ trên chữ."
+    ],
+    "explanation": "E và e; H và h; T và t là cặp chữ hoa – chữ thường.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-061",
+    "subject": "vietnamese",
+    "type": "FIND_DIFFERENT",
+    "skillId": "vi.different",
+    "difficulty": 2,
+    "prompt": "Tìm chữ khác các chữ còn lại",
+    "voicePrompt": "Có một chữ khác với những chữ còn lại. Bé tìm giúp mình nhé!",
+    "assetIds": [
+      "letter:O",
+      "letter:Ô"
+    ],
+    "payload": {
+      "base": "O",
+      "odd": "Ô",
+      "tiles": 6,
+      "oddIndex": 5
+    },
+    "answer": 5,
+    "hints": [
+      "Nhìn kỹ từng chữ, so sánh với nhau.",
+      "Chữ khác có thể có thêm dấu hoặc hình hơi khác."
+    ],
+    "explanation": "Năm chữ là O, chữ khác là Ô.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-062",
+    "subject": "vietnamese",
+    "type": "FIND_DIFFERENT",
+    "skillId": "vi.different",
+    "difficulty": 2,
+    "prompt": "Tìm chữ khác các chữ còn lại",
+    "voicePrompt": "Có một chữ khác với những chữ còn lại. Bé tìm giúp mình nhé!",
+    "assetIds": [
+      "letter:Ơ",
+      "letter:O"
+    ],
+    "payload": {
+      "base": "Ơ",
+      "odd": "O",
+      "tiles": 6,
+      "oddIndex": 2
+    },
+    "answer": 2,
+    "hints": [
+      "Nhìn kỹ từng chữ, so sánh với nhau.",
+      "Chữ khác có thể có thêm dấu hoặc hình hơi khác."
+    ],
+    "explanation": "Năm chữ là Ơ, chữ khác là O.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-063",
+    "subject": "vietnamese",
+    "type": "FIND_DIFFERENT",
+    "skillId": "vi.different",
+    "difficulty": 2,
+    "prompt": "Tìm chữ khác các chữ còn lại",
+    "voicePrompt": "Có một chữ khác với những chữ còn lại. Bé tìm giúp mình nhé!",
+    "assetIds": [
+      "letter:A",
+      "letter:Ă"
+    ],
+    "payload": {
+      "base": "A",
+      "odd": "Ă",
+      "tiles": 6,
+      "oddIndex": 4
+    },
+    "answer": 4,
+    "hints": [
+      "Nhìn kỹ từng chữ, so sánh với nhau.",
+      "Chữ khác có thể có thêm dấu hoặc hình hơi khác."
+    ],
+    "explanation": "Năm chữ là A, chữ khác là Ă.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-064",
+    "subject": "vietnamese",
+    "type": "FIND_DIFFERENT",
+    "skillId": "vi.different",
+    "difficulty": 2,
+    "prompt": "Tìm chữ khác các chữ còn lại",
+    "voicePrompt": "Có một chữ khác với những chữ còn lại. Bé tìm giúp mình nhé!",
+    "assetIds": [
+      "letter:Â",
+      "letter:A"
+    ],
+    "payload": {
+      "base": "Â",
+      "odd": "A",
+      "tiles": 6,
+      "oddIndex": 0
+    },
+    "answer": 0,
+    "hints": [
+      "Nhìn kỹ từng chữ, so sánh với nhau.",
+      "Chữ khác có thể có thêm dấu hoặc hình hơi khác."
+    ],
+    "explanation": "Năm chữ là Â, chữ khác là A.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-065",
+    "subject": "vietnamese",
+    "type": "FIND_DIFFERENT",
+    "skillId": "vi.different",
+    "difficulty": 2,
+    "prompt": "Tìm chữ khác các chữ còn lại",
+    "voicePrompt": "Có một chữ khác với những chữ còn lại. Bé tìm giúp mình nhé!",
+    "assetIds": [
+      "letter:U",
+      "letter:Ư"
+    ],
+    "payload": {
+      "base": "U",
+      "odd": "Ư",
+      "tiles": 6,
+      "oddIndex": 3
+    },
+    "answer": 3,
+    "hints": [
+      "Nhìn kỹ từng chữ, so sánh với nhau.",
+      "Chữ khác có thể có thêm dấu hoặc hình hơi khác."
+    ],
+    "explanation": "Năm chữ là U, chữ khác là Ư.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-066",
+    "subject": "vietnamese",
+    "type": "FIND_DIFFERENT",
+    "skillId": "vi.different",
+    "difficulty": 2,
+    "prompt": "Tìm chữ khác các chữ còn lại",
+    "voicePrompt": "Có một chữ khác với những chữ còn lại. Bé tìm giúp mình nhé!",
+    "assetIds": [
+      "letter:Đ",
+      "letter:D"
+    ],
+    "payload": {
+      "base": "Đ",
+      "odd": "D",
+      "tiles": 6,
+      "oddIndex": 3
+    },
+    "answer": 3,
+    "hints": [
+      "Nhìn kỹ từng chữ, so sánh với nhau.",
+      "Chữ khác có thể có thêm dấu hoặc hình hơi khác."
+    ],
+    "explanation": "Năm chữ là Đ, chữ khác là D.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-067",
+    "subject": "vietnamese",
+    "type": "FIND_DIFFERENT",
+    "skillId": "vi.different",
+    "difficulty": 2,
+    "prompt": "Tìm chữ khác các chữ còn lại",
+    "voicePrompt": "Có một chữ khác với những chữ còn lại. Bé tìm giúp mình nhé!",
+    "assetIds": [
+      "letter:E",
+      "letter:Ê"
+    ],
+    "payload": {
+      "base": "E",
+      "odd": "Ê",
+      "tiles": 6,
+      "oddIndex": 5
+    },
+    "answer": 5,
+    "hints": [
+      "Nhìn kỹ từng chữ, so sánh với nhau.",
+      "Chữ khác có thể có thêm dấu hoặc hình hơi khác."
+    ],
+    "explanation": "Năm chữ là E, chữ khác là Ê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-068",
+    "subject": "vietnamese",
+    "type": "FIND_DIFFERENT",
+    "skillId": "vi.different",
+    "difficulty": 2,
+    "prompt": "Tìm chữ khác các chữ còn lại",
+    "voicePrompt": "Có một chữ khác với những chữ còn lại. Bé tìm giúp mình nhé!",
+    "assetIds": [
+      "letter:M",
+      "letter:N"
+    ],
+    "payload": {
+      "base": "M",
+      "odd": "N",
+      "tiles": 6,
+      "oddIndex": 4
+    },
+    "answer": 4,
+    "hints": [
+      "Nhìn kỹ từng chữ, so sánh với nhau.",
+      "Chữ khác có thể có thêm dấu hoặc hình hơi khác."
+    ],
+    "explanation": "Năm chữ là M, chữ khác là N.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-069",
+    "subject": "vietnamese",
+    "type": "FIND_DIFFERENT",
+    "skillId": "vi.different",
+    "difficulty": 2,
+    "prompt": "Tìm chữ khác các chữ còn lại",
+    "voicePrompt": "Có một chữ khác với những chữ còn lại. Bé tìm giúp mình nhé!",
+    "assetIds": [
+      "letter:U",
+      "letter:V"
+    ],
+    "payload": {
+      "base": "U",
+      "odd": "V",
+      "tiles": 6,
+      "oddIndex": 5
+    },
+    "answer": 5,
+    "hints": [
+      "Nhìn kỹ từng chữ, so sánh với nhau.",
+      "Chữ khác có thể có thêm dấu hoặc hình hơi khác."
+    ],
+    "explanation": "Năm chữ là U, chữ khác là V.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-070",
+    "subject": "vietnamese",
+    "type": "FIND_DIFFERENT",
+    "skillId": "vi.different",
+    "difficulty": 2,
+    "prompt": "Tìm chữ khác các chữ còn lại",
+    "voicePrompt": "Có một chữ khác với những chữ còn lại. Bé tìm giúp mình nhé!",
+    "assetIds": [
+      "letter:N",
+      "letter:H"
+    ],
+    "payload": {
+      "base": "N",
+      "odd": "H",
+      "tiles": 6,
+      "oddIndex": 3
+    },
+    "answer": 3,
+    "hints": [
+      "Nhìn kỹ từng chữ, so sánh với nhau.",
+      "Chữ khác có thể có thêm dấu hoặc hình hơi khác."
+    ],
+    "explanation": "Năm chữ là N, chữ khác là H.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-071",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 1,
+    "prompt": "Tô chữ I",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ i nhé!",
+    "assetIds": [
+      "letter:I"
+    ],
+    "payload": {
+      "letter": "I"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ I, đọc là i.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-072",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 1,
+    "prompt": "Tô chữ L",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ e-lờ nhé!",
+    "assetIds": [
+      "letter:L"
+    ],
+    "payload": {
+      "letter": "L"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ L, đọc là e-lờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-073",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 1,
+    "prompt": "Tô chữ T",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ tê nhé!",
+    "assetIds": [
+      "letter:T"
+    ],
+    "payload": {
+      "letter": "T"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ T, đọc là tê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-074",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 1,
+    "prompt": "Tô chữ H",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ hát nhé!",
+    "assetIds": [
+      "letter:H"
+    ],
+    "payload": {
+      "letter": "H"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ H, đọc là hát.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-075",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 1,
+    "prompt": "Tô chữ E",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ e nhé!",
+    "assetIds": [
+      "letter:E"
+    ],
+    "payload": {
+      "letter": "E"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ E, đọc là e.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-076",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 2,
+    "prompt": "Tô chữ O",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ o nhé!",
+    "assetIds": [
+      "letter:O"
+    ],
+    "payload": {
+      "letter": "O"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ O, đọc là o.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-077",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 2,
+    "prompt": "Tô chữ C",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ xê nhé!",
+    "assetIds": [
+      "letter:C"
+    ],
+    "payload": {
+      "letter": "C"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ C, đọc là xê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-078",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 2,
+    "prompt": "Tô chữ U",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ u nhé!",
+    "assetIds": [
+      "letter:U"
+    ],
+    "payload": {
+      "letter": "U"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ U, đọc là u.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-079",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 2,
+    "prompt": "Tô chữ V",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ vê nhé!",
+    "assetIds": [
+      "letter:V"
+    ],
+    "payload": {
+      "letter": "V"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ V, đọc là vê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-080",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 2,
+    "prompt": "Tô chữ A",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ a nhé!",
+    "assetIds": [
+      "letter:A"
+    ],
+    "payload": {
+      "letter": "A"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ A, đọc là a.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-081",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 2,
+    "prompt": "Tô chữ X",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ ích-xì nhé!",
+    "assetIds": [
+      "letter:X"
+    ],
+    "payload": {
+      "letter": "X"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ X, đọc là ích-xì.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-082",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 2,
+    "prompt": "Tô chữ N",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ en-nờ nhé!",
+    "assetIds": [
+      "letter:N"
+    ],
+    "payload": {
+      "letter": "N"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ N, đọc là en-nờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-083",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 3,
+    "prompt": "Tô chữ M",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ em-mờ nhé!",
+    "assetIds": [
+      "letter:M"
+    ],
+    "payload": {
+      "letter": "M"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ M, đọc là em-mờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-084",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 3,
+    "prompt": "Tô chữ Ê",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ ê nhé!",
+    "assetIds": [
+      "letter:Ê"
+    ],
+    "payload": {
+      "letter": "Ê"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ Ê, đọc là ê.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-085",
+    "subject": "vietnamese",
+    "type": "TRACE_LETTER",
+    "skillId": "vi.trace",
+    "difficulty": 3,
+    "prompt": "Tô chữ Ô",
+    "voicePrompt": "Bé dùng ngón tay tô theo chữ ô nhé!",
+    "assetIds": [
+      "letter:Ô"
+    ],
+    "payload": {
+      "letter": "Ô"
+    },
+    "answer": {
+      "minCoverage": 0.6
+    },
+    "hints": [
+      "Đặt ngón tay lên chữ và tô từ từ.",
+      "Tô kín cả chữ, đừng lo nếu lem ra ngoài một chút."
+    ],
+    "explanation": "Bé đã tô chữ Ô, đọc là ô.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-086",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.syllable",
+    "difficulty": 2,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là con bò. Bé ghép các chữ để thành tiếng \"bò\" nhé!",
+    "assetIds": [
+      "object:cow"
+    ],
+    "payload": {
+      "objectId": "cow",
+      "target": "bò",
+      "onsets": [
+        "b",
+        "th",
+        "t"
+      ],
+      "rhymes": [
+        "ò",
+        "oa",
+        "ỉ"
+      ]
+    },
+    "answer": {
+      "onset": "b",
+      "rhyme": "ò"
+    },
+    "hints": [
+      "Đọc to \"bò\" từ từ.",
+      "Chữ đầu là \"b\", phần còn lại là \"ò\"."
+    ],
+    "explanation": "b + ò = bò.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-087",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.syllable",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là con mèo. Bé ghép các chữ để thành tiếng \"mèo\" nhé!",
+    "assetIds": [
+      "object:cat"
+    ],
+    "payload": {
+      "objectId": "cat",
+      "target": "mèo",
+      "onsets": [
+        "m",
+        "v",
+        "th"
+      ],
+      "rhymes": [
+        "èo",
+        "oi",
+        "e"
+      ]
+    },
+    "answer": {
+      "onset": "m",
+      "rhyme": "èo"
+    },
+    "hints": [
+      "Đọc to \"mèo\" từ từ.",
+      "Chữ đầu là \"m\", phần còn lại là \"èo\"."
+    ],
+    "explanation": "m + èo = mèo.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-088",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.syllable",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là con vịt. Bé ghép các chữ để thành tiếng \"vịt\" nhé!",
+    "assetIds": [
+      "object:duck"
+    ],
+    "payload": {
+      "objectId": "duck",
+      "target": "vịt",
+      "onsets": [
+        "c",
+        "h",
+        "v"
+      ],
+      "rhymes": [
+        "ao",
+        "ỏ",
+        "ịt"
+      ]
+    },
+    "answer": {
+      "onset": "v",
+      "rhyme": "ịt"
+    },
+    "hints": [
+      "Đọc to \"vịt\" từ từ.",
+      "Chữ đầu là \"v\", phần còn lại là \"ịt\"."
+    ],
+    "explanation": "v + ịt = vịt.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-089",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.syllable",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là con heo. Bé ghép các chữ để thành tiếng \"heo\" nhé!",
+    "assetIds": [
+      "object:pig"
+    ],
+    "payload": {
+      "objectId": "pig",
+      "target": "heo",
+      "onsets": [
+        "s",
+        "h",
+        "d"
+      ],
+      "rhymes": [
+        "èo",
+        "e",
+        "eo"
+      ]
+    },
+    "answer": {
+      "onset": "h",
+      "rhyme": "eo"
+    },
+    "hints": [
+      "Đọc to \"heo\" từ từ.",
+      "Chữ đầu là \"h\", phần còn lại là \"eo\"."
+    ],
+    "explanation": "h + eo = heo.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-090",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.syllable",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là con thỏ. Bé ghép các chữ để thành tiếng \"thỏ\" nhé!",
+    "assetIds": [
+      "object:rabbit"
+    ],
+    "payload": {
+      "objectId": "rabbit",
+      "target": "thỏ",
+      "onsets": [
+        "kh",
+        "th",
+        "d"
+      ],
+      "rhymes": [
+        "ò",
+        "ỏ",
+        "ó"
+      ]
+    },
+    "answer": {
+      "onset": "th",
+      "rhyme": "ỏ"
+    },
+    "hints": [
+      "Đọc to \"thỏ\" từ từ.",
+      "Chữ đầu là \"th\", phần còn lại là \"ỏ\"."
+    ],
+    "explanation": "th + ỏ = thỏ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-091",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.syllable",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là con khỉ. Bé ghép các chữ để thành tiếng \"khỉ\" nhé!",
+    "assetIds": [
+      "object:monkey"
+    ],
+    "payload": {
+      "objectId": "monkey",
+      "target": "khỉ",
+      "onsets": [
+        "kh",
+        "m",
+        "t"
+      ],
+      "rhymes": [
+        "ỉ",
+        "ao",
+        "ó"
+      ]
+    },
+    "answer": {
+      "onset": "kh",
+      "rhyme": "ỉ"
+    },
+    "hints": [
+      "Đọc to \"khỉ\" từ từ.",
+      "Chữ đầu là \"kh\", phần còn lại là \"ỉ\"."
+    ],
+    "explanation": "kh + ỉ = khỉ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-092",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.syllable",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là con chó. Bé ghép các chữ để thành tiếng \"chó\" nhé!",
+    "assetIds": [
+      "object:dog"
+    ],
+    "payload": {
+      "objectId": "dog",
+      "target": "chó",
+      "onsets": [
+        "h",
+        "ch",
+        "l"
+      ],
+      "rhymes": [
+        "ịt",
+        "ỏ",
+        "ó"
+      ]
+    },
+    "answer": {
+      "onset": "ch",
+      "rhyme": "ó"
+    },
+    "hints": [
+      "Đọc to \"chó\" từ từ.",
+      "Chữ đầu là \"ch\", phần còn lại là \"ó\"."
+    ],
+    "explanation": "ch + ó = chó.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-093",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.syllable",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là con voi. Bé ghép các chữ để thành tiếng \"voi\" nhé!",
+    "assetIds": [
+      "object:elephant"
+    ],
+    "payload": {
+      "objectId": "elephant",
+      "target": "voi",
+      "onsets": [
+        "c",
+        "v",
+        "g"
+      ],
+      "rhymes": [
+        "ây",
+        "ỉ",
+        "oi"
+      ]
+    },
+    "answer": {
+      "onset": "v",
+      "rhyme": "oi"
+    },
+    "hints": [
+      "Đọc to \"voi\" từ từ.",
+      "Chữ đầu là \"v\", phần còn lại là \"oi\"."
+    ],
+    "explanation": "v + oi = voi.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-094",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.syllable",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là bông hoa. Bé ghép các chữ để thành tiếng \"hoa\" nhé!",
+    "assetIds": [
+      "object:flower"
+    ],
+    "payload": {
+      "objectId": "flower",
+      "target": "hoa",
+      "onsets": [
+        "nh",
+        "th",
+        "h"
+      ],
+      "rhymes": [
+        "oa",
+        "ỉ",
+        "ịt"
+      ]
+    },
+    "answer": {
+      "onset": "h",
+      "rhyme": "oa"
+    },
+    "hints": [
+      "Đọc to \"hoa\" từ từ.",
+      "Chữ đầu là \"h\", phần còn lại là \"oa\"."
+    ],
+    "explanation": "h + oa = hoa.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-095",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.syllable",
+    "difficulty": 2,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là chiếc xe. Bé ghép các chữ để thành tiếng \"xe\" nhé!",
+    "assetIds": [
+      "object:car"
+    ],
+    "payload": {
+      "objectId": "car",
+      "target": "xe",
+      "onsets": [
+        "x",
+        "nh",
+        "c"
+      ],
+      "rhymes": [
+        "oa",
+        "èo",
+        "e"
+      ]
+    },
+    "answer": {
+      "onset": "x",
+      "rhyme": "e"
+    },
+    "hints": [
+      "Đọc to \"xe\" từ từ.",
+      "Chữ đầu là \"x\", phần còn lại là \"e\"."
+    ],
+    "explanation": "x + e = xe.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-096",
+    "subject": "vietnamese",
+    "type": "MISSING_LETTER",
+    "skillId": "vi.missing",
+    "difficulty": 3,
+    "prompt": "Chữ nào còn thiếu?",
+    "voicePrompt": "Đây là chiếc xe. Bé chọn chữ còn thiếu trong tiếng \"xe\" nhé!",
+    "assetIds": [
+      "object:car"
+    ],
+    "payload": {
+      "objectId": "car",
+      "word": "xe",
+      "missingIndex": 0,
+      "options": [
+        "t",
+        "x",
+        "s"
+      ]
+    },
+    "answer": "x",
+    "hints": [
+      "Đọc to \"xe\" và nghe từng âm.",
+      "Chữ còn thiếu là chữ thứ 1 của tiếng này."
+    ],
+    "explanation": "Tiếng \"xe\" có chữ \"x\" ở vị trí thứ 1.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-097",
+    "subject": "vietnamese",
+    "type": "MISSING_LETTER",
+    "skillId": "vi.missing",
+    "difficulty": 3,
+    "prompt": "Chữ nào còn thiếu?",
+    "voicePrompt": "Đây là bông hoa. Bé chọn chữ còn thiếu trong tiếng \"hoa\" nhé!",
+    "assetIds": [
+      "object:flower"
+    ],
+    "payload": {
+      "objectId": "flower",
+      "word": "hoa",
+      "missingIndex": 1,
+      "options": [
+        "ơ",
+        "o",
+        "ô"
+      ]
+    },
+    "answer": "o",
+    "hints": [
+      "Đọc to \"hoa\" và nghe từng âm.",
+      "Chữ còn thiếu là chữ thứ 2 của tiếng này."
+    ],
+    "explanation": "Tiếng \"hoa\" có chữ \"o\" ở vị trí thứ 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-098",
+    "subject": "vietnamese",
+    "type": "MISSING_LETTER",
+    "skillId": "vi.missing",
+    "difficulty": 3,
+    "prompt": "Chữ nào còn thiếu?",
+    "voicePrompt": "Đây là con mèo. Bé chọn chữ còn thiếu trong tiếng \"mèo\" nhé!",
+    "assetIds": [
+      "object:cat"
+    ],
+    "payload": {
+      "objectId": "cat",
+      "word": "mèo",
+      "missingIndex": 0,
+      "options": [
+        "l",
+        "m",
+        "n"
+      ]
+    },
+    "answer": "m",
+    "hints": [
+      "Đọc to \"mèo\" và nghe từng âm.",
+      "Chữ còn thiếu là chữ thứ 1 của tiếng này."
+    ],
+    "explanation": "Tiếng \"mèo\" có chữ \"m\" ở vị trí thứ 1.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-099",
+    "subject": "vietnamese",
+    "type": "MISSING_LETTER",
+    "skillId": "vi.missing",
+    "difficulty": 3,
+    "prompt": "Chữ nào còn thiếu?",
+    "voicePrompt": "Đây là con voi. Bé chọn chữ còn thiếu trong tiếng \"voi\" nhé!",
+    "assetIds": [
+      "object:elephant"
+    ],
+    "payload": {
+      "objectId": "elephant",
+      "word": "voi",
+      "missingIndex": 2,
+      "options": [
+        "y",
+        "u",
+        "i"
+      ]
+    },
+    "answer": "i",
+    "hints": [
+      "Đọc to \"voi\" và nghe từng âm.",
+      "Chữ còn thiếu là chữ thứ 3 của tiếng này."
+    ],
+    "explanation": "Tiếng \"voi\" có chữ \"i\" ở vị trí thứ 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "v-100",
+    "subject": "vietnamese",
+    "type": "MISSING_LETTER",
+    "skillId": "vi.missing",
+    "difficulty": 3,
+    "prompt": "Chữ nào còn thiếu?",
+    "voicePrompt": "Đây là ngôi sao. Bé chọn chữ còn thiếu trong tiếng \"sao\" nhé!",
+    "assetIds": [
+      "object:star"
+    ],
+    "payload": {
+      "objectId": "star",
+      "word": "sao",
+      "missingIndex": 1,
+      "options": [
+        "ă",
+        "a",
+        "â"
+      ]
+    },
+    "answer": "a",
+    "hints": [
+      "Đọc to \"sao\" và nghe từng âm.",
+      "Chữ còn thiếu là chữ thứ 2 của tiếng này."
+    ],
+    "explanation": "Tiếng \"sao\" có chữ \"a\" ở vị trí thứ 2.",
+    "rewardCoins": 5
+  }
+]

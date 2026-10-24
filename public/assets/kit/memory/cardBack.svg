@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="350.2 288.4 203 203" width="203" height="203"><defs><style>.cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-22, .cls-23, .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40, .cls-41, .cls-42, .cls-43, .cls-44, .cls-45, .cls-46, .cls-47, .cls-48, .cls-49, .cls-50, .cls-51, .cls-52, .cls-53, .cls-54, .cls-55, .cls-56, .cls-57, .cls-58, .cls-59, .cls-60, .cls-61, .cls-62, .cls-63{
+        fill: none;
+      }.cls-3, .cls-4, .cls-5, .cls-7, .cls-8, .cls-9, .cls-64, .cls-65, .cls-15, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-66, .cls-23, .cls-25, .cls-67, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-36, .cls-38, .cls-68, .cls-69, .cls-40, .cls-43, .cls-70, .cls-71, .cls-44, .cls-72, .cls-50, .cls-73, .cls-51, .cls-52, .cls-53, .cls-74, .cls-57, .cls-59, .cls-75, .cls-61, .cls-76{
+        stroke-miterlimit: 10;
+      }.cls-4, .cls-5, .cls-77, .cls-6, .cls-7, .cls-8, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-16, .cls-17, .cls-18, .cls-19, .cls-21, .cls-78, .cls-22, .cls-24, .cls-25, .cls-79, .cls-80, .cls-81, .cls-27, .cls-28, .cls-29, .cls-30, .cls-32, .cls-33, .cls-34, .cls-35, .cls-37, .cls-68, .cls-82, .cls-40, .cls-41, .cls-83, .cls-43, .cls-70, .cls-71, .cls-44, .cls-72, .cls-84, .cls-48, .cls-49, .cls-50, .cls-85, .cls-51, .cls-53, .cls-54, .cls-55, .cls-56, .cls-86, .cls-57, .cls-61, .cls-87, .cls-62, .cls-63, .cls-88{
+        stroke-linecap: round;
+      }.cls-113{
+        fill: #feafb9;
+      }.cls-25, .cls-30{
+        stroke-dasharray: 3.19 4.78;
+        stroke-width: 1.15px;
+      }.cls-128{
+        fill: #8a98ff;
+      }.cls-26{
+        stroke: #e9ecff;
+      }.cls-26, .cls-45{
+        stroke-width: 2.13px;
+      }.cls-129{
+        fill: #a4daff;
+      }.cls-30{
+        stroke: #d4daff;
+      }.cls-170{
+        opacity: .5;
+      }.cls-171{
+        opacity: .26;
+      }</style></defs><g>
+      <rect class="cls-113" x="351.15" y="289.04" width="201.71" height="201.71" rx="26.87" ry="26.87"></rect>
+      <g>
+        <g class="cls-170">
+          <path class="cls-129" d="M372.72,288.39h0v202.99h0c-12.26,0-22.22-9.95-22.22-22.22v-158.56c0-12.26,9.95-22.22,22.22-22.22Z"></path>
+          <rect class="cls-129" x="395.54" y="288.39" width="22.22" height="202.99"></rect>
+          <rect class="cls-129" x="440.58" y="288.39" width="22.22" height="202.99"></rect>
+          <rect class="cls-129" x="485.61" y="288.39" width="22.22" height="202.99"></rect>
+          <path class="cls-129" d="M530.75,288.39h2.31c10.93,0,19.8,8.87,19.8,19.8v161.08c0,12.2-9.91,22.11-22.11,22.11h0c-.06,0-.1-.05-.1-.1v-202.78c0-.06.05-.1.1-.1Z"></path>
+        </g>
+        <g class="cls-171">
+          <path class="cls-128" d="M461.72,378.46h1.08v202.99h0c-12.26,0-22.22-9.95-22.22-22.22v-159.64c0-11.67,9.47-21.14,21.14-21.14Z" transform="translate(-28.27 931.64) rotate(-90)"></path>
+          <rect class="cls-128" x="440.58" y="333.43" width="22.22" height="202.99" transform="translate(16.76 886.61) rotate(-90)"></rect>
+          <rect class="cls-128" x="440.58" y="288.39" width="22.22" height="202.99" transform="translate(61.79 841.57) rotate(-90)"></rect>
+          <rect class="cls-128" x="440.58" y="243.36" width="22.22" height="202.99" transform="translate(106.83 796.54) rotate(-90)"></rect>
+          <path class="cls-128" d="M440.58,198.33h0c12.26,0,22.22,9.95,22.22,22.22v158.56c0,12.26-9.95,22.22-22.22,22.22h0v-202.99h0Z" transform="translate(151.86 751.51) rotate(-90)"></path>
+        </g>
+      </g>
+      <path class="cls-26" d="M378.97,289.04h147.97c14.31,0,25.93,11.62,25.93,25.93v147.5c0,15.61-12.67,28.28-28.28,28.28h-145.55c-15.39,0-27.88-12.49-27.88-27.88v-146.01c0-15.35,12.47-27.82,27.82-27.82Z"></path>
+      <path class="cls-30" d="M378.02,294.9h149.87c10.55,0,19.11,8.56,19.11,19.11v149.4c0,11.85-9.62,21.47-21.47,21.47h-147.45c-11.62,0-21.06-9.44-21.06-21.06v-147.91c0-11.59,9.41-21,21-21Z"></path>
+    </g></svg>

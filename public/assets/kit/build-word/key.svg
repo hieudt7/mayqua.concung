@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="364 666.5 104.9 109.8" width="104.9" height="109.8"><defs><style>.cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-22, .cls-23, .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40, .cls-41, .cls-42, .cls-43, .cls-44, .cls-45, .cls-46, .cls-47, .cls-48, .cls-49, .cls-50, .cls-51, .cls-52, .cls-53, .cls-54, .cls-55, .cls-56, .cls-57, .cls-58, .cls-59, .cls-60, .cls-61, .cls-62, .cls-63, .cls-64, .cls-65, .cls-66, .cls-67, .cls-68, .cls-69, .cls-70, .cls-71, .cls-72, .cls-73, .cls-74, .cls-75, .cls-76, .cls-77{
+        stroke-linejoin: round;
+      }.cls-1, .cls-3, .cls-4{
+        fill: #d3c9c1;
+      }.cls-1, .cls-3, .cls-4, .cls-23, .cls-25, .cls-27{
+        stroke: #d3c9c1;
+      }.cls-2, .cls-78, .cls-79, .cls-5, .cls-80, .cls-81, .cls-6, .cls-82, .cls-7, .cls-8, .cls-9, .cls-83, .cls-11, .cls-12, .cls-84, .cls-85, .cls-86, .cls-87, .cls-88, .cls-13, .cls-89, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-90, .cls-19, .cls-91, .cls-21, .cls-22, .cls-24, .cls-26, .cls-28, .cls-29, .cls-92, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-93, .cls-94, .cls-95, .cls-38, .cls-39, .cls-40, .cls-41, .cls-96, .cls-97, .cls-98, .cls-42, .cls-99, .cls-43, .cls-45, .cls-100, .cls-46, .cls-47, .cls-101, .cls-48, .cls-49, .cls-50, .cls-51, .cls-52, .cls-53, .cls-102, .cls-54, .cls-103, .cls-104, .cls-55, .cls-56, .cls-105, .cls-106, .cls-58, .cls-107, .cls-59, .cls-108, .cls-60, .cls-109, .cls-61, .cls-63, .cls-64, .cls-65, .cls-66, .cls-67, .cls-110, .cls-68, .cls-111, .cls-69, .cls-70, .cls-112, .cls-71, .cls-72, .cls-73, .cls-74, .cls-113, .cls-114, .cls-75, .cls-76, .cls-77{
+        fill: none;
+      }.cls-2, .cls-79, .cls-5, .cls-80, .cls-81, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-84, .cls-85, .cls-87, .cls-88, .cls-13, .cls-89, .cls-16, .cls-17, .cls-90, .cls-20, .cls-21, .cls-22, .cls-24, .cls-26, .cls-28, .cls-29, .cls-92, .cls-30, .cls-31, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-93, .cls-94, .cls-95, .cls-39, .cls-40, .cls-41, .cls-96, .cls-98, .cls-42, .cls-99, .cls-43, .cls-44, .cls-45, .cls-47, .cls-50, .cls-51, .cls-52, .cls-53, .cls-102, .cls-54, .cls-103, .cls-104, .cls-56, .cls-105, .cls-106, .cls-57, .cls-107, .cls-59, .cls-108, .cls-60, .cls-109, .cls-115, .cls-64, .cls-67, .cls-110, .cls-68, .cls-111, .cls-69, .cls-70, .cls-71, .cls-72, .cls-73, .cls-113, .cls-114, .cls-75, .cls-76, .cls-77{
+        stroke-linecap: round;
+      }.cls-78, .cls-79, .cls-80, .cls-81, .cls-82, .cls-116, .cls-83, .cls-84, .cls-85, .cls-86, .cls-87, .cls-88, .cls-89, .cls-90, .cls-117, .cls-91, .cls-118, .cls-92, .cls-93, .cls-94, .cls-95, .cls-96, .cls-97, .cls-98, .cls-99, .cls-100, .cls-101, .cls-102, .cls-103, .cls-104, .cls-105, .cls-106, .cls-107, .cls-108, .cls-119, .cls-120, .cls-109, .cls-115, .cls-121, .cls-110, .cls-111, .cls-112, .cls-122, .cls-113, .cls-114, .cls-123{
+        stroke-miterlimit: 10;
+      }.cls-4, .cls-23{
+        stroke-width: 2.73px;
+      }.cls-143, .cls-23, .cls-25, .cls-27, .cls-144, .cls-62{
+        fill: #fff;
+      }.cls-96, .cls-107, .cls-113{
+        stroke: #f7eed7;
+      }.cls-107{
+        stroke-dasharray: 4.55 6.37;
+        stroke-width: 1.82px;
+      }</style></defs><g>
+        <rect class="cls-4" x="363.97" y="671.44" width="104.9" height="104.9" rx="27.95" ry="27.95"></rect>
+        <rect class="cls-23" x="363.97" y="666.54" width="104.9" height="104.9" rx="19.47" ry="19.47"></rect>
+        <path class="cls-107" d="M450.2,673.22c6.61,0,11.99,5.38,11.99,11.99v67.55c0,6.61-5.38,11.99-11.99,11.99h-67.55c-6.61,0-11.99-5.38-11.99-11.99v-67.55c0-6.61,5.38-11.99,11.99-11.99h67.55"></path>
+      </g></svg>

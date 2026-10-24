@@ -1,0 +1,2547 @@
+{
+ "_note": "Bộ hỏi-đáp 'vì sao' cho bé. Kiến thức dựa trên sách bên dưới; câu hỏi biến thể và lời đáp do TECHVIFY viết lại cho bé, không chép nguyên văn. Mọi mục đều CHƯA DUYỆT (review.pending) và chưa được dùng trong ứng dụng. ageFit='older': chủ đề hợp với bé lớn hơn, không nên tự động nói cho bé nhỏ. Trường 'note': điểm cần người duyệt chú ý.",
+ "source": {
+  "book": "10 vạn câu hỏi vì sao? Con người (Đức Anh sưu tầm, NXB Dân trí - Huy Hoàng, 2018)",
+  "licenseRef": null,
+  "licenseNote": "Khách hàng cho biết đã được cấp phép sử dụng nội dung. Cần điền licenseRef (tài liệu/email xác nhận phạm vi cấp phép) trước khi phát hành."
+ },
+ "entries": [
+  {
+   "id": "co-the-bao-nhieu-te-bao",
+   "topic": "cơ thể",
+   "question": "Cơ thể con người do bao nhiêu tế bào hợp thành?",
+   "variants": [
+    "Tế bào là gì?",
+    "Sao cơ thể có nhiều tế bào?",
+    "Cơ thể mình làm bằng gì?"
+   ],
+   "answer": "Cơ thể mình giống như một tòa lâu đài khổng lồ, còn tế bào là những viên gạch nhỏ xíu xây nên nó. Các tế bào giống nhau họp lại thành các cơ quan như dạ dày, phổi, tim và não, mỗi cơ quan làm một việc riêng và cùng phối hợp để bé khỏe mạnh.",
+   "sourceScan": "0010-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Con số tế bào bị cắt khỏi bản OCR; chưa ghi số trong lời đáp. Cần đối chiếu ảnh gốc."
+  },
+  {
+   "id": "ngap",
+   "topic": "cơ thể",
+   "question": "Vì sao người ta lại ngáp?",
+   "variants": [
+    "Sao con lại ngáp hả?",
+    "Tại sao mệt là ngáp?",
+    "Ngáp để làm gì vậy?"
+   ],
+   "answer": "Khi mệt, cơ thể cần thêm không khí tốt. Có một cách giải thích là ngáp giúp mình hít vào thật sâu để lấy nhiều ôxy, và thở ra bớt khí không cần. Ngáp xong bé thấy tỉnh táo hơn một chút đó!",
+   "sourceScan": "0011-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "mat-khong-lanh",
+   "topic": "cơ thể",
+   "question": "Vì sao mắt không sợ lạnh?",
+   "variants": [
+    "Sao tay lạnh mà mắt không lạnh?",
+    "Mắt có biết lạnh không?",
+    "Trời rét sao mắt không bị lạnh?"
+   ],
+   "answer": "Tay chân mình lạnh cóng vì có nhiều chỗ cảm nhận được lạnh. Còn tròng mắt thì không có chỗ cảm nhận lạnh nên không thấy lạnh. Lại còn có mí mắt như hai cánh cửa nhỏ che gió cho mắt nữa!",
+   "sourceScan": "0012-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "met-moi",
+   "topic": "cơ thể",
+   "question": "Vì sao con người biết mệt mỏi?",
+   "variants": [
+    "Sao chạy nhiều là con mệt?",
+    "Tại sao con chơi lâu thì mệt?",
+    "Mệt là gì vậy?"
+   ],
+   "answer": "Khi bé chạy nhảy nhiều, các cơ dùng hết năng lượng, giống như xe chạy hết xăng. Cơ thể bổ sung không kịp nên bé thấy mệt và thở dốc. Bé nghỉ ngơi một chút là có sức trở lại ngay!",
+   "sourceScan": "0013-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "nam-cao-hon-nu",
+   "topic": "cơ thể",
+   "question": "Vì sao phần lớn nam giới cao hơn nữ giới?",
+   "variants": [
+    "Sao ba cao hơn mẹ?",
+    "Tại sao các chú cao hơn các cô?",
+    "Sao con trai hay cao hơn con gái?"
+   ],
+   "answer": "Chiều cao của mình chủ yếu do xương chân dài ra. Các bạn nam và các bạn nữ lớn lên với nhịp độ khác nhau, nên khi trưởng thành thì các bạn nam thường cao hơn một chút. Nhưng bạn nào cũng đang lớn lên theo cách riêng của mình đó!",
+   "sourceScan": "0014-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "suc-luc",
+   "topic": "cơ thể",
+   "question": "Vì sao con người có thể sản sinh ra sức lực?",
+   "variants": [
+    "Sức mạnh của con từ đâu ra?",
+    "Tại sao mình khỏe được?",
+    "Sao tập thể dục thì khỏe lên?"
+   ],
+   "answer": "Sức lực của mình đến từ các bắp cơ. Cơ co lại rồi giãn ra, thế là tạo ra sức. Người có rất nhiều bó cơ khắp cơ thể. Bé tập thể dục đều đặn thì cơ sẽ khỏe lên đó!",
+   "sourceScan": "0015-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ngoi-xom-chong-mat",
+   "topic": "cơ thể",
+   "question": "Vì sao ngồi xổm lâu sẽ chóng mặt?",
+   "variants": [
+    "Sao ngồi xổm đứng lên là chóng mặt?",
+    "Tại sao đứng dậy nhanh thì choáng?",
+    "Sao con đứng lên mà bị quay quay?"
+   ],
+   "answer": "Khi bé ngồi xổm rồi đứng bật dậy thật nhanh, tim chưa kịp đưa máu lên đầu, nên bé thấy hơi chóng mặt. Một lúc sau tim làm kịp là hết ngay. Vậy nên bé nhớ đứng dậy từ từ thôi nhé!",
+   "sourceScan": "0016-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "tieu-xong-rung-minh",
+   "topic": "cơ thể",
+   "question": "Vì sao đi tiểu xong hay rùng mình?",
+   "variants": [
+    "Sao đi vệ sinh xong con bị rùng mình?",
+    "Tại sao đi tè xong lại run?",
+    "Sao đi xong thấy lạnh người?"
+   ],
+   "answer": "Nước tiểu mang theo một chút hơi ấm của cơ thể. Khi đi xong, cơ thể mất bớt hơi ấm nên bé thấy lạnh và rùng mình một cái. Mùa đông thì bé dễ rùng mình hơn đó!",
+   "sourceScan": "0016-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "tim-dap-nhanh-cham",
+   "topic": "cơ thể",
+   "question": "Vì sao tim đập lúc chậm lúc nhanh?",
+   "variants": [
+    "Sao chạy nhảy là tim đập nhanh?",
+    "Tại sao tim con đập thình thịch?",
+    "Sao ngủ thì tim đập chậm?"
+   ],
+   "answer": "Khi bé nghỉ ngơi hay ngủ, tim đập chậm lại. Khi bé chạy nhảy hay hồi hộp, tim đập nhanh hơn để đưa máu đi khắp người. Bộ não là người điều khiển tim đập nhanh hay chậm đó!",
+   "sourceScan": "0017-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "te-bao-dai-nhat",
+   "topic": "cơ thể",
+   "question": "Trong cơ thể con người tế bào nào dài nhất?",
+   "variants": [
+    "Tế bào nào dài nhất?",
+    "Sao có tế bào rất dài?",
+    "Tế bào thần kinh dài bao nhiêu?"
+   ],
+   "answer": "Hầu hết tế bào rất nhỏ, chỉ nhìn được bằng kính hiển vi. Nhưng có những tế bào thần kinh có phần kéo dài ra rất xa, giống như sợi dây chuyền lệnh của não đến tận các cơ để bé cử động.",
+   "sourceScan": "0018-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Sách ghi 'dài trên cả trăm mét', không khớp kiến thức phổ thông (tế bào thần kinh dài nhất ở người cỡ khoảng một mét); đã không ghi con số. Cần chuyên gia xác nhận."
+  },
+  {
+   "id": "tre-ngu-nhieu",
+   "topic": "cơ thể",
+   "question": "Vì sao trẻ con ngủ nhiều hơn người già?",
+   "variants": [
+    "Sao con phải ngủ nhiều hơn ông bà?",
+    "Tại sao em bé ngủ suốt ngày?",
+    "Sao người lớn ngủ ít hơn con?"
+   ],
+   "answer": "Trẻ em đang lớn nên cơ thể và não làm việc rất nhiều và dễ mệt, vì vậy cần ngủ nhiều hơn. Người già thì ngủ ít hơn. Bé ngủ đủ giấc sẽ lớn nhanh và thông minh hơn nhé!",
+   "sourceScan": "0018-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "mat-moi-nhin-gan",
+   "topic": "giác quan",
+   "question": "Vì sao mắt chóng mỏi khi nhìn vật gần?",
+   "variants": [
+    "Sao xem tivi gần mắt bị mỏi?",
+    "Tại sao đọc sách gần thì mỏi mắt?",
+    "Sao nhìn gần lâu là mắt mệt?"
+   ],
+   "answer": "Khi nhìn xa, các cơ quanh mắt thả lỏng nên mắt không mệt. Khi nhìn gần, các cơ này phải gắng sức để hai mắt cùng nhìn vào một điểm, nên mắt dễ mỏi. Vì vậy bé hãy nghỉ cho mắt một chút sau khi nhìn gần lâu nhé!",
+   "sourceScan": "0019-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "mo-hoi-man",
+   "topic": "cơ thể",
+   "question": "Vì sao mồ hôi lại có vị mặn?",
+   "variants": [
+    "Sao mồ hôi mặn mặn?",
+    "Tại sao mồ hôi có vị muối?",
+    "Mồ hôi làm bằng gì vậy?"
+   ],
+   "answer": "Mồ hôi ngoài nước còn có muối, giống muối ở trong bếp nhà mình nên có vị mặn. Khi ra nhiều mồ hôi, bé nhớ uống nước để cơ thể không bị mệt nhé!",
+   "sourceScan": "0020-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "viem-amidan",
+   "topic": "sức khỏe",
+   "question": "Vì sao con người lại viêm amiđan?",
+   "variants": [
+    "Amiđan là gì vậy?",
+    "Sao con bị đau họng?",
+    "Tại sao bạn bị viêm họng?"
+   ],
+   "answer": "Amiđan nằm hai bên cổ họng, nơi thức ăn và không khí đi qua nên có vi khuẩn bám vào. Khi cơ thể yếu, vi khuẩn sinh sôi và làm amiđan bị viêm. Bé tập thể dục và giữ miệng họng sạch sẽ để khỏe mạnh nhé!",
+   "sourceScan": "0020-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "tai-sao-phai-ngu",
+   "topic": "cơ thể",
+   "question": "Vì sao hàng ngày chúng ta phải ngủ?",
+   "variants": [
+    "Sao con phải đi ngủ?",
+    "Tại sao ban đêm mình phải ngủ?",
+    "Ngủ để làm gì vậy?"
+   ],
+   "answer": "Sau một ngày học và chơi, cơ thể và não của bé đều mệt. Khi ngủ, não được nghỉ ngơi và cơ thể lấy lại sức, nên sáng dậy bé thấy khỏe khoắn. Cả đời mình dành khoảng một phần ba thời gian để ngủ đó!",
+   "sourceScan": "0021-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "toc-bac-tre",
+   "topic": "cơ thể",
+   "question": "Vì sao một số người còn trẻ cũng có tóc bạc?",
+   "variants": [
+    "Sao có người trẻ mà tóc bạc?",
+    "Tại sao tóc lại bạc?",
+    "Sao chú ấy chưa già mà tóc trắng?"
+   ],
+   "answer": "Màu tóc đen nhờ một chất màu đặc biệt ở chân tóc. Khi lớn tuổi, chất này ít đi nên tóc bạc. Có người ít chất màu từ sớm, thường do di truyền, nên còn trẻ đã có tóc bạc rồi. Điều này bình thường thôi!",
+   "sourceScan": "0023-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "phu-nu-khong-rau",
+   "topic": "cơ thể",
+   "question": "Vì sao phụ nữ không có râu?",
+   "variants": [
+    "Sao mẹ không có râu như ba?",
+    "Tại sao con gái không mọc râu?",
+    "Sao chỉ có chú mới có râu?"
+   ],
+   "answer": "Râu cũng là một loại lông, mọc quanh miệng và má. Khi các bạn nam lớn lên, cơ thể sẽ có những chất đặc biệt làm lông quanh miệng mọc dài ra thành râu. Còn các bạn nữ thì cơ thể không như vậy nên không mọc râu.",
+   "sourceScan": "0024-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "do-mat-xau-ho",
+   "topic": "cơ thể",
+   "question": "Vì sao khi xấu hổ có người lại đỏ mặt?",
+   "variants": [
+    "Sao con ngại là mặt đỏ?",
+    "Tại sao xấu hổ thì má đỏ?",
+    "Sao gặp người lạ mặt con nóng nóng?"
+   ],
+   "answer": "Khi bé ngại hay lo, tim đập nhanh hơn và các mạch máu nhỏ dưới da mặt nở ra. Máu dồn lên má nên má đỏ ửng. Chuyện này ai cũng có thể gặp, không sao đâu bé nhé!",
+   "sourceScan": "0026-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "nghien-rang",
+   "topic": "sức khỏe",
+   "question": "Vì sao có người ngủ hay nghiến răng?",
+   "variants": [
+    "Sao ngủ mà răng kêu ken két?",
+    "Tại sao em bé ngủ nghiến răng?",
+    "Nghiến răng khi ngủ là sao?"
+   ],
+   "answer": "Có bạn khi ngủ say hay nghiến răng. Thường là do cơ thể đang căng thẳng, hoặc do răng, lợi có vấn đề, cũng có khi do giun trong bụng. Nghiến răng nhiều làm mòn răng, nên bé hãy nhờ ba mẹ đưa đi bác sĩ khám nhé!",
+   "sourceScan": "0026-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "trung-ca",
+   "topic": "cơ thể",
+   "question": "Vì sao ở tuổi dậy thì hay mọc trứng cá?",
+   "variants": [
+    "Sao mặt anh chị có mụn?",
+    "Tại sao tuổi teen hay nổi mụn?",
+    "Mụn trứng cá là gì?"
+   ],
+   "answer": "Khi lớn lên đến tuổi dậy thì, cơ thể tiết nhiều chất dầu hơn. Dầu bị tắc trong lỗ chân lông nên nổi mụn nhỏ trên mặt. Đây là chuyện bình thường của tuổi lớn, không có gì đáng sợ đâu!",
+   "sourceScan": "0027-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "lanh-khi-len-bo",
+   "topic": "cơ thể",
+   "question": "Vì sao con người cảm thấy lạnh hơn khi ở dưới nước lên?",
+   "variants": [
+    "Sao bơi xong lên bờ thì lạnh?",
+    "Tại sao tắm xong là run?",
+    "Sao ở dưới nước lên con bị nổi da gà?"
+   ],
+   "answer": "Nước dính trên người khi bay hơi sẽ lấy đi hơi ấm của mình nên bé thấy lạnh. Vì thế lên khỏi nước, bé nhớ lau khô người và mặc áo ấm ngay để không bị cảm nhé!",
+   "sourceScan": "0028-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "nghet-mui",
+   "topic": "cơ thể",
+   "question": "Vì sao khi bị cảm lại hay nghẹt mũi?",
+   "variants": [
+    "Sao con bị ốm là mũi tịt?",
+    "Tại sao cảm lạnh thì thở không được bằng mũi?",
+    "Sao bị cảm là chảy nước mũi?"
+   ],
+   "answer": "Khi bị cảm, có những con vi khuẩn và virut bé xíu chạy vào mũi. Bên trong mũi bị sưng lên và chảy nhiều nước mũi, nên đường thở bị bít lại. Bé hãy nói với ba mẹ khi thấy mình bị ốm nhé!",
+   "sourceScan": "0028-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "bac-si-xem-luoi",
+   "topic": "sức khỏe",
+   "question": "Vì sao bác sĩ khám bệnh hay xem lưỡi bệnh nhân?",
+   "variants": [
+    "Sao bác sĩ bảo con thè lưỡi ra?",
+    "Tại sao khám bệnh phải nhìn lưỡi?",
+    "Bác sĩ nhìn lưỡi để làm gì?"
+   ],
+   "answer": "Lưỡi của người khỏe thường mỏng và hồng nhạt. Khi bị bệnh, màu sắc và lớp phủ trên lưỡi có thể thay đổi, nên bác sĩ nhìn lưỡi để đoán cơ thể đang thế nào. Lần sau bác sĩ bảo thè lưỡi, bé cứ thè nhé!",
+   "sourceScan": "0029-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "truyen-dich",
+   "topic": "sức khỏe",
+   "question": "Vì sao phải truyền dịch cho người bệnh?",
+   "variants": [
+    "Sao bạn bị ốm phải truyền nước?",
+    "Tại sao bác sĩ cho truyền dịch?",
+    "Truyền nước để làm gì?"
+   ],
+   "answer": "Có lúc người bệnh mất nhiều nước hoặc không uống nổi nước. Lúc đó bác sĩ cho nước và chất có ích đi thẳng vào người qua một cái ống nhỏ, từng giọt từng giọt một, để cơ thể mau khỏe lại.",
+   "sourceScan": "0030-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "tu-the-ngu",
+   "topic": "sức khỏe",
+   "question": "Tư thế ngủ như thế nào là tốt nhất?",
+   "variants": [
+    "Ngủ kiểu nào thì tốt?",
+    "Sao không nên nằm sấp?",
+    "Nằm nghiêng có tốt không?"
+   ],
+   "answer": "Theo sách, nằm nghiêng là tư thế dễ chịu vì cơ thể được thả lỏng và mũi miệng không bị bịt lại. Nằm sấp thì dễ bị gối hay chăn che mũi miệng làm khó thở. Bé cứ ngủ thoải mái và an toàn nhé!",
+   "sourceScan": "0030-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Sách nói nằm nghiêng bên phải là tốt nhất; lời đáp chỉ giữ 'nằm nghiêng'. Cần chuyên gia xác nhận."
+  },
+  {
+   "id": "ngu-day-ue-oai",
+   "topic": "cơ thể",
+   "question": "Vì sao khi vừa ngủ dậy lại cảm thấy uể oải?",
+   "variants": [
+    "Sao mới ngủ dậy con còn mệt?",
+    "Tại sao sáng dậy hay buồn ngủ?",
+    "Sao thức dậy mà người lười lười?"
+   ],
+   "answer": "Khi mình ngủ, các cơ trong người thả lỏng và nghỉ ngơi. Lúc vừa thức dậy, các cơ vẫn còn đang trong trạng thái nghỉ nên bé thấy lười lười. Một lát sau là bé tỉnh táo, khỏe khoắn ngay!",
+   "sourceScan": "0031-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "dui-mat",
+   "topic": "sức khỏe",
+   "question": "Vì sao không nên dụi mắt?",
+   "variants": [
+    "Sao không được dụi mắt?",
+    "Tại sao dụi mắt là xấu?",
+    "Dụi mắt bị làm sao?"
+   ],
+   "answer": "Tay mình sờ nhiều thứ nên dính bụi và vi trùng rất nhỏ. Khi dụi mắt, những thứ đó chui vào mắt và làm mắt đau hoặc bị viêm. Khi mắt bị ngứa, bé hãy nói với ba mẹ, đừng dùng tay dụi nhé!",
+   "sourceScan": "0032-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "toc-den-vang",
+   "topic": "cơ thể",
+   "question": "Vì sao có người tóc đen, người tóc vàng?",
+   "variants": [
+    "Sao tóc người nước ngoài màu vàng?",
+    "Tại sao tóc mình đen?",
+    "Sao mỗi người một màu tóc?"
+   ],
+   "answer": "Trong tóc có những chất màu, và mỗi người có lượng chất màu khác nhau nên màu tóc khác nhau. Phần lớn do di truyền từ ba mẹ. Người sống ở nơi nhiều nắng thường có nhiều chất màu nên tóc đen hơn. Màu tóc nào cũng đẹp cả!",
+   "sourceScan": "0032-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "huyet-ap",
+   "topic": "sức khỏe",
+   "question": "Vì sao chúng ta phải kiểm tra huyết áp?",
+   "variants": [
+    "Sao bác sĩ đo huyết áp?",
+    "Huyết áp là gì vậy?",
+    "Tại sao ông bà phải đo huyết áp?"
+   ],
+   "answer": "Máu chảy trong cơ thể và đẩy vào thành mạch máu, sức đẩy đó gọi là huyết áp. Huyết áp không nên quá cao hay quá thấp. Bác sĩ dùng máy đo để biết cơ thể có khỏe không.",
+   "sourceScan": "0033-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "mui-ngui-mui",
+   "topic": "giác quan",
+   "question": "Vì sao mũi ngửi được mùi?",
+   "variants": [
+    "Sao con ngửi được mùi thơm?",
+    "Mũi ngửi bằng cách nào vậy?",
+    "Tại sao mình biết mùi hoa mùi bánh?"
+   ],
+   "answer": "Mọi thứ đều có những hạt mùi nhỏ xíu bay trong không khí. Khi bé hít vào, những hạt đó vào mũi và gửi tín hiệu lên não. Não so với những mùi nó đã nhớ và nói cho bé biết đó là mùi gì. Gặp mùi lạ thì não nhớ thêm mùi mới nữa đó!",
+   "sourceScan": "0034-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "ray-tai",
+   "topic": "cơ thể",
+   "question": "Vì sao lại có ráy tai?",
+   "variants": [
+    "Sao trong tai có ráy?",
+    "Ráy tai là gì?",
+    "Tại sao tai con có chất vàng vàng?"
+   ],
+   "answer": "Trong tai có chất mềm như sáp tiết ra, trộn với bụi nên thành ráy tai. Ráy tai giữ cho tai ẩm và ngăn bụi, côn trùng chui vào. Bé đừng tự ngoáy tai nhé, hãy nhờ ba mẹ hoặc bác sĩ giúp!",
+   "sourceScan": "0035-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "lam-cham-lao-hoa",
+   "topic": "sức khỏe",
+   "question": "Có thể làm chậm quá trình lão hóa không?",
+   "variants": [
+    "Sao người ta già đi nhanh hay chậm?",
+    "Làm sao để trẻ lâu?",
+    "Có cách nào để không già không?"
+   ],
+   "answer": "Già đi là chuyện tự nhiên với mọi người. Các nhà khoa học vẫn đang nghiên cứu cách giúp cơ thể khỏe mạnh lâu hơn. Còn bây giờ, bé ăn uống đầy đủ, ngủ đủ giấc và chơi thể thao là cách tốt nhất để khỏe mạnh đó!",
+   "sourceScan": "0036-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Sách nói về một loại vắc xin chống lão hóa do nhà khoa học Nga nghiên cứu; chưa thể coi là kiến thức đã được xác nhận nên lời đáp không nêu. Cần chuyên gia xác nhận."
+  },
+  {
+   "id": "nho-giac-mo",
+   "topic": "tâm lý",
+   "question": "Vì sao con người có thể nhớ được giấc mơ?",
+   "variants": [
+    "Sao con nhớ giấc mơ?",
+    "Tại sao có lúc mơ rồi quên?",
+    "Giấc mơ nhớ được bằng cách nào?"
+   ],
+   "answer": "Các nhà khoa học thấy có hai vùng nhỏ trong não, một vùng lo về cảm xúc, một vùng lo về trí nhớ, có liên quan đến chuyện nhớ giấc mơ. Giấc mơ có nhiều cảm xúc thì dễ được nhớ hơn đó!",
+   "sourceScan": "0037-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "goi-dau",
+   "topic": "cơ thể",
+   "question": "Vì sao khi ngủ cần gối đầu?",
+   "variants": [
+    "Sao ngủ phải kê gối?",
+    "Tại sao không gối đầu thì khó chịu?",
+    "Gối để làm gì?"
+   ],
+   "answer": "Gối giúp đầu và cổ nằm thoải mái, các cơ ở cổ được nghỉ ngơi. Nếu không gối, máu dồn lên đầu nhiều hơn và đầu nghiêng về một bên nên ngủ không ngon, sáng dậy dễ bị đau cổ.",
+   "sourceScan": "0039-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "dan-ong-tho",
+   "topic": "cơ thể",
+   "question": "Vì sao đàn ông không sống thọ bằng phụ nữ?",
+   "variants": [
+    "Sao các cô sống lâu hơn các chú?",
+    "Tại sao ông mất sớm hơn bà?",
+    "Ai sống lâu hơn?"
+   ],
+   "answer": "Trung bình các bạn nữ sống lâu hơn các bạn nam vài năm. Có nhiều lý do và các nhà khoa học vẫn đang tìm hiểu. Điều quan trọng là bé nào cũng nên ăn ngủ điều độ và chơi thể thao để khỏe mạnh!",
+   "sourceScan": "0040-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "nho-qua-khu",
+   "topic": "tâm lý",
+   "question": "Con người có thể nhớ về quá khứ bao lâu?",
+   "variants": [
+    "Con nhớ chuyện hồi nhỏ được không?",
+    "Sao mình không nhớ lúc còn bé xíu?",
+    "Trí nhớ là gì?"
+   ],
+   "answer": "Nhiều người nhớ lại được những chuyện từ khoảng một hai tuổi. Mỗi lần nhớ lại một kỷ niệm, não có thể thêm hoặc bớt một chút chi tiết, nên ký ức đôi khi hơi khác so với chuyện thật. Bé kể cho mình nghe một kỷ niệm vui nhé!",
+   "sourceScan": "0040-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "tri-thong-minh",
+   "topic": "tâm lý",
+   "question": "Vì sao trí thông minh của con người không chỉ là khả năng tư duy logic?",
+   "variants": [
+    "Thông minh là gì?",
+    "Sao có bạn học giỏi mà vẫn không biết an ủi bạn?",
+    "Tại sao thông minh không chỉ là giỏi toán?"
+   ],
+   "answer": "Thông minh có nhiều kiểu lắm. Có bạn giỏi tính toán, có bạn biết an ủi bạn bè, có bạn khéo tay, có bạn vẽ đẹp. Mỗi bạn giỏi một cách, nên bé cũng có điểm mạnh riêng của mình đó!",
+   "sourceScan": "0044-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "cao-rang",
+   "topic": "sức khỏe",
+   "question": "Vì sao phải thường xuyên lấy cao răng?",
+   "variants": [
+    "Cao răng là gì?",
+    "Sao nha sĩ phải lấy cao răng?",
+    "Tại sao răng bị vàng vàng?"
+   ],
+   "answer": "Sau khi ăn, nếu không đánh răng, có một lớp mỏng dính trên răng. Lớp này cứng dần thành cao răng màu vàng nâu và làm răng, lợi dễ bị bệnh. Bé đánh răng sau khi ăn, và nha sĩ sẽ giúp lấy cao răng khi cần nhé!",
+   "sourceScan": "0046-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "tuoi-day-thi-tinh-khi",
+   "topic": "tâm lý",
+   "question": "Vì sao lứa tuổi dậy thì có tính khí thất thường?",
+   "variants": [
+    "Sao anh chị lớn hay cáu?",
+    "Tại sao tuổi teen hay thay đổi tâm trạng?",
+    "Dậy thì là gì?"
+   ],
+   "answer": "Khi lớn lên đến tuổi dậy thì, cơ thể có nhiều thay đổi, và có một chất trong cơ thể làm các bạn ở tuổi này dễ căng thẳng hơn nên dễ cáu hay buồn vui thất thường. Đó là chuyện bình thường của tuổi lớn!",
+   "sourceScan": "0049-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "xuong-dau-khe",
+   "topic": "cơ thể",
+   "question": "Vì sao xương đầu có những đường nẻ?",
+   "variants": [
+    "Sao đầu mình có đường khe khe?",
+    "Đầu con có bị nứt không?",
+    "Tại sao xương đầu không liền một khối?"
+   ],
+   "answer": "Xương đầu không phải một khối liền mà ghép từ nhiều mảnh, có những đường khe nối giữa các mảnh. Nhờ vậy đầu em bé co giãn được lúc chào đời, rồi to dần lên cùng bộ não. Đó là chuyện bình thường, không phải vết thương đâu!",
+   "sourceScan": "0052-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "gau",
+   "topic": "cơ thể",
+   "question": "Vì sao một số người thường có nhiều gàu?",
+   "variants": [
+    "Gàu là gì vậy?",
+    "Sao đầu con có gàu?",
+    "Tại sao tóc bị ngứa và có vảy trắng?"
+   ],
+   "answer": "Da đầu của mình luôn thay lớp da cũ, và lớp da cũ rụng ra thành những mảnh rất nhỏ gọi là gàu. Ai cũng có, nhưng nhiều quá thì đầu ngứa. Bé gội đầu sạch sẽ và nhờ ba mẹ giúp nếu thấy ngứa nhiều nhé!",
+   "sourceScan": "0053-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "long-may",
+   "topic": "cơ thể",
+   "question": "Vì sao chúng ta có lông mày?",
+   "variants": [
+    "Sao con có lông mày?",
+    "Lông mày để làm gì vậy?",
+    "Tại sao trên mắt có hai cái lông cong cong?"
+   ],
+   "answer": "Lông mày giống như hai cái mái hiên nhỏ phía trên mắt. Nó giúp mồ hôi trên trán và nước mưa không chảy thẳng vào mắt, để mắt bé nhìn rõ.",
+   "sourceScan": "0054-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "linh-hon",
+   "topic": "văn hóa",
+   "question": "Vì sao con người tin rằng có linh hồn?",
+   "variants": [
+    "Linh hồn là gì?",
+    "Sao người ta tin có ma?",
+    "Người mất đi đâu?"
+   ],
+   "answer": "Mỗi gia đình có những niềm tin riêng về chuyện này. Bé có thể hỏi ba mẹ để nghe gia đình mình nghĩ thế nào nhé. Mình thì luôn ở đây chơi với bé!",
+   "sourceScan": "0055-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Chủ đề tín ngưỡng, nhạy cảm. Sách giải thích theo hướng tâm lý vì sao người ta tin; lời đáp ở đây cố tình trung lập, chuyển cho gia đình. Người duyệt quyết định có dùng không."
+  },
+  {
+   "id": "vong-nguyet-que",
+   "topic": "văn hóa",
+   "question": "Vì sao thường tặng vòng nguyệt quế cho người chiến thắng?",
+   "variants": [
+    "Vòng lá cho người thắng cuộc là gì?",
+    "Sao người thắng được đội vòng lá?",
+    "Vòng nguyệt quế là gì?"
+   ],
+   "answer": "Theo thần thoại Hy Lạp, thần Apollo rất quý nàng Daphne và nàng hóa thành cây nguyệt quế. Từ đó Apollo xem cây nguyệt quế là cây thiêng, nên người xưa kết lá thành vòng để tôn vinh người chiến thắng.",
+   "sourceScan": "0056-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Mới đọc phần đầu mục này; phần kết cần đối chiếu với ảnh gốc."
+  },
+  {
+   "id": "thuan-tay-phai",
+   "topic": "cơ thể",
+   "question": "Vì sao nhiều người lại thuận tay phải?",
+   "variants": [
+    "Sao đa số mọi người cầm bút tay phải?",
+    "Tại sao có bạn thuận tay trái?",
+    "Sao con thuận tay phải?"
+   ],
+   "answer": "Hầu hết mọi người thuận tay phải, còn một số bạn thuận tay trái, và bạn nào cũng bình thường nhé! Có một cách giải thích là từ rất lâu rồi, người xưa hay cầm đồ bằng tay phải và để tay trái che chắn gần trái tim, nên thói quen đó cứ truyền lại.",
+   "sourceScan": "0058-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "thoi-gian-troi-nhanh",
+   "topic": "tâm lý",
+   "question": "Vì sao thời gian trôi nhanh hơn khi người ta vui?",
+   "variants": [
+    "Sao chơi vui thì hết giờ nhanh?",
+    "Tại sao lúc chờ thì lâu mà lúc chơi thì nhanh?",
+    "Sao đang chơi mà đã tối rồi?"
+   ],
+   "answer": "Khi bé mải chơi vui, não bận nghĩ nhiều thứ nên quên không để ý đến thời gian, thế là thấy thời gian trôi thật nhanh. Còn khi bé cứ nhìn đồng hồ chờ đợi thì thấy thời gian đi thật chậm!",
+   "sourceScan": "0059-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "biet-di-sau-mot-tuoi",
+   "topic": "cơ thể",
+   "question": "Vì sao con người sau một tuổi mới biết đi?",
+   "variants": [
+    "Sao em bé chưa biết đi?",
+    "Tại sao con vật mới sinh đã đi được?",
+    "Em bé học đi bao lâu?"
+   ],
+   "answer": "Em bé cần khoảng một năm để học đi bằng hai chân, còn nhiều con vật sinh ra đã đi được sớm hơn. Các nhà khoa học vẫn đang tìm hiểu lý do. Em bé nào cũng tập từng chút, ngày nào cũng giỏi hơn một xíu!",
+   "sourceScan": "0061-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Chưa đọc hết mục (kết quả nghiên cứu); cần đối chiếu ảnh gốc."
+  },
+  {
+   "id": "dan-ong-mo-hoi",
+   "topic": "cơ thể",
+   "question": "Vì sao đàn ông đổ mồ hôi nhiều hơn phụ nữ?",
+   "variants": [
+    "Sao ba ra mồ hôi nhiều hơn mẹ?",
+    "Tại sao các chú đổ mồ hôi nhiều?",
+    "Mồ hôi để làm gì?"
+   ],
+   "answer": "Khi tập thể dục, các bạn nam thường ra mồ hôi sớm và nhiều hơn các bạn nữ. Mồ hôi giúp cơ thể mát hơn khi bị nóng. Ra mồ hôi nhiều thì bé nhớ uống nước nhé!",
+   "sourceScan": "0063-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "khoc",
+   "topic": "tâm lý",
+   "question": "Vì sao con người lại khóc?",
+   "variants": [
+    "Sao con khóc?",
+    "Khóc là gì vậy?",
+    "Tại sao bị đau là chảy nước mắt?"
+   ],
+   "answer": "Mắt mình luôn có một lớp nước mỏng giữ cho mắt khỏi khô. Khi bé xúc động mạnh, nước chảy ra nhiều và nhanh nên tràn ra ngoài thành nước mắt. Khóc là chuyện bình thường, bé buồn thì cứ nói với mình hoặc ba mẹ nhé!",
+   "sourceScan": "0064-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "tai-khong-cu-dong",
+   "topic": "cơ thể",
+   "question": "Vì sao tai người không tự cử động được?",
+   "variants": [
+    "Sao tai con không cử động được?",
+    "Tại sao tai mèo vẫy được mà tai mình thì không?",
+    "Tai có cử động không?"
+   ],
+   "answer": "Cơ thể mình cử động được là nhờ các bắp cơ nối với dây thần kinh. Tai của người không có các cơ để cử động nên không tự vẫy được như tai của mèo hay thỏ.",
+   "sourceScan": "0064-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "chay-nuoc-mieng",
+   "topic": "cơ thể",
+   "question": "Vì sao khi nhìn thấy thức ăn ta lại chảy nước miếng?",
+   "variants": [
+    "Sao thấy bánh là con thèm?",
+    "Tại sao nhìn đồ ăn ngon là ứa nước miếng?",
+    "Nước miếng để làm gì?"
+   ],
+   "answer": "Khi thấy món ngon, miệng bé tiết ra nước bọt để chuẩn bị ăn. Nước bọt làm mềm thức ăn và giúp cơ thể bắt đầu tiêu hóa ngay từ trong miệng.",
+   "sourceScan": "0066-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "tai-biet-huong",
+   "topic": "giác quan",
+   "question": "Vì sao tai lại biết tiếng động từ đâu vọng tới?",
+   "variants": [
+    "Sao nghe tiếng mà biết ở đâu?",
+    "Tại sao con biết mẹ gọi từ phía nào?",
+    "Tai nghe hướng bằng cách nào?"
+   ],
+   "answer": "Nhờ có hai tai! Tiếng động đến hai tai không cùng lúc, tai gần hơn nghe trước một chút xíu. Não so sánh sự chênh lệch đó để biết tiếng từ đâu. Bạn nào chỉ nghe được bằng một tai sẽ khó biết hướng hơn.",
+   "sourceScan": "0068-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "mat-nhin-duoc",
+   "topic": "giác quan",
+   "question": "Vì sao mắt nhìn được đồ vật?",
+   "variants": [
+    "Sao con nhìn thấy mọi thứ?",
+    "Mắt hoạt động thế nào?",
+    "Tại sao có ánh sáng thì mới nhìn thấy?"
+   ],
+   "answer": "Mắt giống như chiếc máy quay phim nhỏ. Ánh sáng đi vào qua lỗ nhỏ ở giữa mắt gọi là con ngươi, tới phía sau mắt, rồi chuyển thành tín hiệu gửi lên não. Não giúp bé biết đó là hình gì!",
+   "sourceScan": "0070-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "chong-mat-xoay",
+   "topic": "cơ thể",
+   "question": "Vì sao khi chóng mặt lại có cảm giác mọi thứ đều xoay tròn?",
+   "variants": [
+    "Sao xoay vòng xong con chóng mặt?",
+    "Tại sao chóng mặt thì thấy quay quay?",
+    "Chóng mặt là gì?"
+   ],
+   "answer": "Cơ thể mình giữ thăng bằng nhờ tai, mắt, chân và các cơ cùng báo tin lên não. Khi các tin báo không giống nhau, não bị rối nên bé thấy mọi thứ quay tròn. Bé ngồi nghỉ một lát là hết nhé!",
+   "sourceScan": "0071-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ngay-khi-ngu",
+   "topic": "cơ thể",
+   "question": "Vì sao khi ngủ một số người lại ngáy?",
+   "variants": [
+    "Sao ba ngủ hay ngáy?",
+    "Tại sao ngủ lại kêu khò khò?",
+    "Ngáy là gì vậy?"
+   ],
+   "answer": "Khi ngủ say, các cơ trong người chùng xuống, kể cả phần mềm ở cổ họng. Không khí đi qua làm chỗ đó rung lên và phát ra tiếng ngáy. Mũi bị nghẹt nên phải thở bằng miệng cũng dễ ngáy hơn.",
+   "sourceScan": "0072-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "chay-mau-cam",
+   "topic": "sức khỏe",
+   "question": "Vì sao bị chảy máu cam?",
+   "variants": [
+    "Sao mũi con chảy máu?",
+    "Tại sao lại bị chảy máu mũi?",
+    "Chảy máu cam là gì?"
+   ],
+   "answer": "Trong mũi có rất nhiều mạch máu nhỏ, và mũi lại nằm ngay phía trước mặt nên dễ bị va chạm. Trời hanh khô cũng làm bên trong mũi khô và dễ bị nứt. Nếu bé bị chảy máu cam, bé hãy báo ngay cho ba mẹ nhé!",
+   "sourceScan": "0074-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "chay-nuoc-mui",
+   "topic": "cơ thể",
+   "question": "Vì sao người ta lại chảy nước mũi?",
+   "variants": [
+    "Nước mũi ở đâu ra?",
+    "Sao mũi con có nước?",
+    "Tại sao hay chảy nước mũi?"
+   ],
+   "answer": "Trong mũi có một lớp màng ướt tiết ra nước mũi. Giữa mũi và mắt còn có một ống nhỏ nối với nhau, nên một ít nước mắt cũng chảy xuống mũi.",
+   "sourceScan": "0074-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "chuot-rut",
+   "topic": "sức khỏe",
+   "question": "Vì sao ta lại bị chuột rút?",
+   "variants": [
+    "Sao chân con bị rút lại?",
+    "Tại sao bơi hay bị chuột rút?",
+    "Chuột rút là gì?"
+   ],
+   "answer": "Chuột rút là lúc cơ bị co cứng lại và đau. Có thể do lạnh, vận động quá sức, hoặc cơ thể thiếu nước. Trước khi bơi hay chơi thể thao, bé nhớ khởi động nhé!",
+   "sourceScan": "0076-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "moi-do",
+   "topic": "cơ thể",
+   "question": "Vì sao môi có màu đỏ?",
+   "variants": [
+    "Sao môi con màu hồng đỏ?",
+    "Tại sao môi đỏ hơn da?",
+    "Môi có màu gì?"
+   ],
+   "answer": "Môi có rất nhiều mạch máu nhỏ, mà da ở môi lại mỏng và trong. Vì thế màu đỏ của máu hiện lên làm môi có màu đỏ hồng.",
+   "sourceScan": "0076-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "hai-lo-mui",
+   "topic": "cơ thể",
+   "question": "Vì sao chúng ta lại có hai lỗ mũi?",
+   "variants": [
+    "Sao mũi có hai lỗ?",
+    "Tại sao không có một lỗ thôi?",
+    "Hai lỗ mũi để làm gì?"
+   ],
+   "answer": "Hai lỗ mũi giúp mình ngửi được nhiều mùi hơn, vì mỗi mùi lan trong không khí theo cách khác nhau, có mùi sực lên ngay, có mùi phải một lúc mới ngửi thấy. Nhiều con vật như cá, rắn, chim cũng có hai lỗ mũi đó!",
+   "sourceScan": "0077-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "dau-sung-cuc",
+   "topic": "sức khỏe",
+   "question": "Vì sao đầu lại sưng sau khi va chạm?",
+   "variants": [
+    "Sao đập đầu là nổi cục?",
+    "Tại sao con va đầu thì sưng u lên?",
+    "Cục u trên đầu là gì?"
+   ],
+   "answer": "Khi đầu bị va mạnh, những mạch máu nhỏ dưới da bị vỡ và máu thấm ra. Chỗ đầu có rất ít thịt nên máu đọng lại ngay đó và làm nổi thành cục u. Bé bị va đầu thì nhớ nói với ba mẹ để được xem giúp nhé!",
+   "sourceScan": "0078-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "vet-thuong-tu-lien",
+   "topic": "sức khỏe",
+   "question": "Vết thương có tự liền lại được không?",
+   "variants": [
+    "Sao trầy da lại tự hết?",
+    "Vảy trên vết thương là gì?",
+    "Tại sao vết xước tự lành?"
+   ],
+   "answer": "Có chứ! Khi da bị trầy, máu đông lại và tạo thành lớp vảy cứng bảo vệ da non đang mọc phía dưới. Một thời gian sau vảy tự rơi, da mới hồng hồng và dần trở lại màu bình thường. Nếu vết thương lớn hay chảy máu nhiều, bé hãy gọi ba mẹ ngay nhé!",
+   "sourceScan": "0078-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ngu-mo-mat",
+   "topic": "cơ thể",
+   "question": "Vì sao chúng ta lại không thể ngủ khi mở mắt?",
+   "variants": [
+    "Sao con không ngủ được khi mở mắt?",
+    "Tại sao ngủ phải nhắm mắt?",
+    "Có ai ngủ mà mắt vẫn mở không?"
+   ],
+   "answer": "Các nhà khoa học vẫn chưa biết chắc. Có hai lý do được nêu ra: nhắm mắt giúp tránh bụi và ánh sáng, và khi mắt nhắm thì cơ thể dễ tạo ra chất làm mình buồn ngủ. Bé nhắm mắt thử xem có dễ ngủ hơn không nhé!",
+   "sourceScan": "0079-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ngu-hay-mo",
+   "topic": "tâm lý",
+   "question": "Vì sao khi ngủ hay mơ?",
+   "variants": [
+    "Sao con mơ?",
+    "Tại sao ngủ lại có giấc mơ?",
+    "Giấc mơ là gì vậy?"
+   ],
+   "answer": "Khi ngủ, não nghỉ ngơi nhưng vẫn còn vài chỗ chưa nghỉ hẳn. Những chỗ đó nhớ lại các hình ảnh bé từng thấy rồi ghép lại, nên giấc mơ có khi lạ lùng và vui vui. Giấc mơ không có thật đâu, bé đừng sợ nhé!",
+   "sourceScan": "0080-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "gi-mat",
+   "topic": "cơ thể",
+   "question": "Vì sao sáng ngủ dậy hay có gỉ mắt?",
+   "variants": [
+    "Sao sáng nào mắt con cũng có gỉ?",
+    "Gỉ mắt là gì vậy?",
+    "Tại sao mắt có ghèn?"
+   ],
+   "answer": "Mắt mình luôn tiết ra một chút chất dầu rất nhỏ. Ban ngày mình chớp mắt nên chất này được trải đều. Ban đêm mắt nhắm, chất này đọng lại ở khóe mắt thành gỉ. Sáng dậy bé rửa mặt là sạch nhé!",
+   "sourceScan": "0081-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ngap-chay-nuoc-mat",
+   "topic": "cơ thể",
+   "question": "Vì sao lúc ngáp lại chảy nước mắt?",
+   "variants": [
+    "Sao ngáp là chảy nước mắt?",
+    "Tại sao con ngáp mà mắt ướt?",
+    "Ngáp thì mắt bị gì?"
+   ],
+   "answer": "Khi ngáp, các cơ ở mặt, lưỡi và họng co mạnh nên tạm thời chặn đường nước mắt chảy xuống mũi. Nước mắt vì thế tràn ra ngoài làm mắt bé ươn ướt.",
+   "sourceScan": "0082-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "nguoi-mu-nam-mo",
+   "topic": "tâm lý",
+   "question": "Người mù bẩm sinh có nằm mơ hay không?",
+   "variants": [
+    "Bạn không nhìn thấy có mơ không?",
+    "Sao người mù mơ thấy gì?",
+    "Giấc mơ của người khiếm thị thế nào?"
+   ],
+   "answer": "Có chứ! Người mù từ khi sinh ra vẫn nằm mơ, nhưng giấc mơ của họ không có hình ảnh. Họ mơ bằng mùi, tiếng động và cảm giác khi chạm vào đồ vật. Mỗi người đều có một cách mơ riêng đó!",
+   "sourceScan": "0082-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "nhay-mat",
+   "topic": "cơ thể",
+   "question": "Vì sao có lúc ta nháy mắt liên tục?",
+   "variants": [
+    "Sao mắt con cứ giật giật?",
+    "Tại sao mắt chớp chớp hoài?",
+    "Sao đôi khi mắt tự nháy?"
+   ],
+   "answer": "Quanh mắt có những sợi cơ rất mỏng làm mí mắt nhắm lại. Khi mắt mệt hoặc ngủ không đủ giấc thì những sợi cơ này dễ co giật làm mắt nháy liên tục. Bé ngủ đủ giấc và nghỉ ngơi là hết thôi!",
+   "sourceScan": "0084-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "da-sam-mua-he",
+   "topic": "cơ thể",
+   "question": "Vì sao da chúng ta thường sạm đi vào mùa hè và trắng hơn vào mùa đông?",
+   "variants": [
+    "Sao đi nắng thì da đen?",
+    "Tại sao mùa hè da sậm hơn?",
+    "Rám nắng là gì?"
+   ],
+   "answer": "Da có chất màu bảo vệ mình khỏi nắng. Mùa hè nắng nhiều nên chất màu này lan đều hơn làm da sậm lại. Mùa đông ít nắng thì da sáng hơn. Ra nắng bé nhớ đội mũ nhé!",
+   "sourceScan": "0086-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "tren-cao-chong-mat",
+   "topic": "cơ thể",
+   "question": "Vì sao đứng trên cao nhìn xuống lại thấy chóng mặt?",
+   "variants": [
+    "Sao đứng cao con sợ?",
+    "Tại sao nhìn từ trên cao thấy chóng mặt?",
+    "Sao leo lên cao thì choáng?"
+   ],
+   "answer": "Đứng ở nơi cao, bé thấy căng thẳng nên tim đập nhanh hơn. Gió và độ cao còn làm tai khó giữ thăng bằng, nên bé thấy chóng mặt. Bé đứng ở nơi cao hãy có người lớn bên cạnh nhé!",
+   "sourceScan": "0086-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "mau-da",
+   "topic": "cơ thể",
+   "question": "Vì sao con người ở những vùng khác nhau lại có màu da khác nhau?",
+   "variants": [
+    "Sao mỗi người có màu da khác nhau?",
+    "Tại sao bạn da trắng bạn da đen?",
+    "Vì sao da của mình có màu này?"
+   ],
+   "answer": "Màu da của mình do một chất rất nhỏ trong da gọi là melanin quyết định. Mỗi người có nhiều ít khác nhau nên màu da khác nhau. Người ở vùng nắng gắt thường có da sẫm màu hơn. Màu da nào cũng đẹp hết, và mọi người đều là bạn của nhau!",
+   "sourceScan": "0088-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "rang-khon",
+   "topic": "sức khỏe",
+   "question": "Vì sao răng khôn hay gây đau?",
+   "variants": [
+    "Răng khôn là gì?",
+    "Sao người lớn mọc răng khôn?",
+    "Tại sao răng khôn bị đau?"
+   ],
+   "answer": "Răng khôn mọc sau cùng, thường từ khoảng 17 tuổi. Lúc đó hàm không còn nhiều chỗ nên răng dễ mọc lệch hoặc bị kẹt và gây đau, viêm. Khi bị đau, nha sĩ sẽ giúp khám và xử lý.",
+   "sourceScan": "0090-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "chan-rang-lo",
+   "topic": "sức khỏe",
+   "question": "Vì sao chân răng của người lớn tuổi lại lộ ra?",
+   "variants": [
+    "Sao răng ông bà trông dài?",
+    "Tại sao lợi người già bị tụt?",
+    "Chân răng là gì?"
+   ],
+   "answer": "Khi lớn tuổi, lợi dần co lại nên chân răng lộ ra. Đánh răng quá mạnh hay dùng bàn chải quá cứng cũng làm lợi co. Bé nhớ đánh răng nhẹ nhàng nhé!",
+   "sourceScan": "0091-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "nam-ngon-tay",
+   "topic": "cơ thể",
+   "question": "Vì sao chúng ta có 5 ngón tay và 5 ngón chân?",
+   "variants": [
+    "Sao mình có 5 ngón tay?",
+    "Tại sao tay con có năm ngón?",
+    "Sao không có 6 ngón?"
+   ],
+   "answer": "Từ rất rất lâu rồi, tổ tiên của nhiều loài vật có chân là một loài cá có vây giống như năm ngón. Các nhà khoa học vẫn chưa biết chắc vì sao con số năm lại được giữ lại. Bé thử đếm ngón tay của mình xem nào!",
+   "sourceScan": "0092-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "ban-chan-bang",
+   "topic": "cơ thể",
+   "question": "Vì sao có bàn chân bằng?",
+   "variants": [
+    "Chân bằng là gì?",
+    "Sao bàn chân con phẳng?",
+    "Lòng bàn chân cong để làm gì?"
+   ],
+   "answer": "Lòng bàn chân của mình thường hơi cong lên như một cái vòm nhỏ, giúp mình đi trên đường gồ ghề và đi được xa. Có người vòm này không cong nên gọi là chân bằng, đi lâu dễ mỏi và đau.",
+   "sourceScan": "0093-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "nhot",
+   "topic": "cơ thể",
+   "question": "Vì sao lòng bàn chân có cảm giác nhột?",
+   "variants": [
+    "Sao bị cù là cười?",
+    "Tại sao con nhột?",
+    "Nhột là gì vậy?"
+   ],
+   "answer": "Khi bị cù, tín hiệu nhẹ chạy lên não. Nếu tín hiệu mạnh đến một mức nào đó thì cơ thể bật cười như một phản xạ, mình muốn nhịn cũng khó. Bé thích cười thì cũng tốt cho tâm trạng đó!",
+   "sourceScan": "0095-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "mat-tren-mat",
+   "topic": "cơ thể",
+   "question": "Vì sao mắt người lại ở trên mặt?",
+   "variants": [
+    "Sao mắt mình ở phía trước?",
+    "Tại sao mắt không mọc ở sau đầu?",
+    "Mắt để ở đâu thì tốt?"
+   ],
+   "answer": "Mắt ở phía trước mặt giúp mình nhìn xa, thấy đường đi và thấy rõ những gì tay đang làm. Hai mắt cùng nhìn về một hướng nên bé nhìn rất rõ phía trước. Đó là cách sắp xếp rất hợp với con người!",
+   "sourceScan": "0097-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "be-khop-keu",
+   "topic": "cơ thể",
+   "question": "Vì sao khi bẻ khớp ngón tay lại có tiếng kêu?",
+   "variants": [
+    "Sao bẻ ngón tay kêu răng rắc?",
+    "Tại sao khớp tay kêu rắc rắc?",
+    "Bẻ khớp có sao không?"
+   ],
+   "answer": "Khi bẻ ngón tay, các khớp xương di chuyển ở những tư thế mình ít dùng nên phát ra tiếng răng rắc. Bé đừng bẻ khớp nhiều nhé, hãy giữ ngón tay thật khỏe!",
+   "sourceScan": "0098-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Mới đọc phần đầu; phần giải thích nguyên nhân tiếng kêu cần đối chiếu ảnh gốc."
+  },
+  {
+   "id": "tho-ra-khoi",
+   "topic": "cơ thể",
+   "question": "Vì sao vào mùa đông con người lại thở ra khói?",
+   "variants": [
+    "Sao trời lạnh con thở ra khói?",
+    "Tại sao mùa đông miệng có khói?",
+    "Khói trong miệng là gì?"
+   ],
+   "answer": "Hơi thở của mình vừa ấm vừa ẩm. Trời lạnh, không khí chứa được rất ít hơi nước nên hơi nước trong hơi thở biến thành những giọt li ti, nhìn như làn khói trắng. Đó không phải khói thật đâu, chỉ là hơi nước thôi!",
+   "sourceScan": "0099-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "it-long",
+   "topic": "cơ thể",
+   "question": "Vì sao con người tiến hóa có ít lông trên cơ thể hơn vượn người?",
+   "variants": [
+    "Sao người ít lông hơn khỉ?",
+    "Tại sao mình không có lông nhiều như khỉ?",
+    "Người có lông không?"
+   ],
+   "answer": "Người cũng có lông, nhưng là lớp lông tơ rất ngắn và mịn. Các nhà khoa học đưa ra nhiều cách giải thích vì sao người ít lông, nhưng chưa ai chắc chắn cả. Đây vẫn còn là một điều bí ẩn đó!",
+   "sourceScan": "0100-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "than-nhiet-37",
+   "topic": "cơ thể",
+   "question": "Vì sao con người thường có thân nhiệt 37 độ C?",
+   "variants": [
+    "Sao người có nhiệt độ 37 độ?",
+    "Tại sao cơ thể luôn ấm?",
+    "Sốt là gì?"
+   ],
+   "answer": "Cơ thể mình luôn tạo ra hơi ấm và tỏa bớt ra ngoài để giữ nhiệt độ ổn định, khoảng 37 độ C. Nhờ vậy các bộ phận hoạt động bình thường. Nếu bé thấy người nóng hơn bình thường, hãy báo ba mẹ nhé!",
+   "sourceScan": "0101-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "nac-cut",
+   "topic": "cơ thể",
+   "question": "Vì sao ta lại bị nấc cụt?",
+   "variants": [
+    "Sao con bị nấc?",
+    "Tại sao ăn nhanh lại hay nấc cụt?",
+    "Nấc cụt là gì?"
+   ],
+   "answer": "Dưới phổi có một lớp cơ gọi là cơ hoành. Khi nó giật co lại bất ngờ thì không khí bị đẩy ra ngoài và mình kêu “ực ực”. Ăn uống quá nhanh hay nuốt nhiều không khí là dễ bị nấc. Bé hãy ăn thật chậm, nhai kỹ nhé!",
+   "sourceScan": "0102-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "cam-xuc-tieu-cuc",
+   "topic": "tâm lý",
+   "question": "Vì sao con người lại có cảm xúc tiêu cực?",
+   "variants": [
+    "Sao con thấy buồn?",
+    "Tại sao con hay giận?",
+    "Sao mình có lúc lo lắng?"
+   ],
+   "answer": "Buồn, giận hay lo là những cảm xúc ai cũng có, giống như vui và yêu thương vậy. Mỗi cảm xúc đều có ích, giúp mình biết điều gì đang xảy ra. Khi bé buồn, bé cứ nói với mình hoặc ba mẹ nhé, mình luôn ở đây!",
+   "sourceScan": "0103-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "cuoi",
+   "topic": "tâm lý",
+   "question": "Vì sao chúng ta lại cười?",
+   "variants": [
+    "Sao con cười?",
+    "Tại sao mình hay cười?",
+    "Cười để làm gì vậy?"
+   ],
+   "answer": "Có lúc mình cười vì thấy buồn cười, nhưng phần lớn các nụ cười là để làm thân và kết nối với mọi người. Bé cười với ai thì người đó cũng dễ cười lại với bé đó!",
+   "sourceScan": "0106-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "hat-hoi",
+   "topic": "cơ thể",
+   "question": "Vì sao ta lại hắt hơi?",
+   "variants": [
+    "Sao con hắt xì?",
+    "Tại sao mình hay hắt hơi?",
+    "Hắt xì để làm gì?"
+   ],
+   "answer": "Hắt hơi là cách cơ thể bảo vệ mũi: nó đẩy hơi ra rất mạnh để thổi bay những thứ lạ lọt vào mũi. Bé nhớ che miệng khi hắt hơi nhé!",
+   "sourceScan": "0108-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Sách có hai giải thích khác nhau: mục trang 0024 (giống mục 'ngáp', lấy ôxy) và mục trang 0108 (bảo vệ mũi, đẩy vật lạ). Lời đáp lấy theo trang 0108 vì khớp kiến thức phổ thông. Cần chuyên gia xác nhận."
+  },
+  {
+   "id": "hat-hoi-nham-mat",
+   "topic": "cơ thể",
+   "question": "Vì sao khi hắt hơi ta không thể mở mắt?",
+   "variants": [
+    "Sao hắt xì là nhắm mắt?",
+    "Tại sao con hắt hơi là mắt nhắm lại?",
+    "Hắt hơi thì mắt bị sao?"
+   ],
+   "answer": "Hắt hơi là cách bảo vệ mũi, đẩy hơi ra rất mạnh để thổi bay những thứ lạ trong mũi. Lúc đó các cơ cùng co lại, kể cả các cơ ở mắt, nên mắt bé nhắm lại. Các nhà khoa học còn chưa hiểu hết lý do đâu!",
+   "sourceScan": "0108-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "khong-lon-mai",
+   "topic": "cơ thể",
+   "question": "Vì sao cơ thể của chúng ta không lớn lên mãi?",
+   "variants": [
+    "Sao con không cao mãi?",
+    "Tại sao người lớn không cao nữa?",
+    "Bao giờ thì thôi lớn?"
+   ],
+   "answer": "Có một chất trong cơ thể điều khiển chuyện lớn lên, và nó biết lúc nào cần dừng lại. Vì bộ xương chỉ chịu được cơ thể ở một kích thước vừa phải thôi. Bé ăn ngon, ngủ đủ giấc thì sẽ lớn khỏe mạnh nhé!",
+   "sourceScan": "0109-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "run-khi-lanh",
+   "topic": "cơ thể",
+   "question": "Vì sao chúng ta run khi lạnh?",
+   "variants": [
+    "Sao lạnh là con run?",
+    "Tại sao trời lạnh răng đánh lập cập?",
+    "Sao con bị run run khi trời rét?"
+   ],
+   "answer": "Cơ thể mình cần luôn ấm áp. Khi thấy lạnh, não ra lệnh cho các cơ co lại giãn ra thật nhanh, thế là mình run lên. Việc này tạo ra hơi ấm giúp bé đỡ lạnh. Bé nhớ mặc ấm khi trời lạnh nhé!",
+   "sourceScan": "0110-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "no-dom-dom",
+   "topic": "giác quan",
+   "question": "Vì sao mắt nổ đom đóm?",
+   "variants": [
+    "Sao dụi mắt thấy sao sáng?",
+    "Tại sao bị va mắt thấy tia sáng?",
+    "Đom đóm trong mắt là gì?"
+   ],
+   "answer": "Khi mắt bị va chạm hay ấn mạnh, phía sau mắt bị kích thích và gửi tín hiệu sai lên não, nên bé thấy những tia sáng lóe lên dù không có ánh sáng thật. Bé đừng ấn vào mắt nhé, và nếu bị va vào mắt hãy báo ba mẹ ngay!",
+   "sourceScan": "0111-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ngon-cai-hai-dot",
+   "topic": "cơ thể",
+   "question": "Vì sao ngón tay cái chỉ có hai đốt xương?",
+   "variants": [
+    "Sao ngón cái ngắn hơn?",
+    "Tại sao ngón tay cái chỉ có hai đốt?",
+    "Ngón cái để làm gì?"
+   ],
+   "answer": "Từ rất lâu rồi, ngón cái của tổ tiên loài người cũng có ba đốt như các ngón khác. Do dùng tay làm việc rất nhiều, một đốt dần chuyển thành xương bàn tay và ngón cái dời về gần lòng bàn tay, nhờ đó mình nắm đồ vật rất chắc.",
+   "sourceScan": "0113-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "mong-tay-moc",
+   "topic": "cơ thể",
+   "question": "Vì sao móng tay, móng chân liên tục mọc dài ra?",
+   "variants": [
+    "Sao móng tay cứ dài ra?",
+    "Tại sao phải cắt móng tay?",
+    "Móng tay làm bằng gì?"
+   ],
+   "answer": "Móng tay làm từ một chất cứng gọi là keratin. Phần da dưới móng luôn tạo chất mới và đẩy móng cũ dần ra phía trước, nên móng cứ mọc dài ra, mỗi tháng khoảng vài milimét. Bé nhờ ba mẹ cắt móng đều đặn để tay luôn sạch nhé!",
+   "sourceScan": "0114-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "noi-da-ga",
+   "topic": "cơ thể",
+   "question": "Vì sao có hiện tượng nổi da gà?",
+   "variants": [
+    "Sao con bị nổi da gà?",
+    "Tại sao lạnh thì da nổi cục?",
+    "Sợ thì sao lông dựng lên?"
+   ],
+   "answer": "Khi lạnh, những sợi lông nhỏ trên da dựng lên và lỗ chân lông thu nhỏ để giữ hơi ấm cho cơ thể, làm da nổi những nốt li ti như da gà. Khi sợ hay giận, lông cũng dựng lên như thế đó!",
+   "sourceScan": "0115-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "te-chan",
+   "topic": "cơ thể",
+   "question": "Vì sao cơ thể có cảm giác bị tê?",
+   "variants": [
+    "Sao ngồi lâu con bị tê chân?",
+    "Tại sao chân con tê tê?",
+    "Tê là gì vậy?"
+   ],
+   "answer": "Ngồi một tư thế quá lâu hoặc ngồi chéo chân sẽ làm dây thần kinh bị đè, tín hiệu gửi lên não bị rối nên chân tê tê, như có kiến bò. Bé đổi tư thế và đi lại nhẹ nhàng là đỡ ngay!",
+   "sourceScan": "0116-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "mau-mat",
+   "topic": "cơ thể",
+   "question": "Vì sao mắt người lại có nhiều màu khác nhau?",
+   "variants": [
+    "Sao mắt bạn màu xanh?",
+    "Tại sao mắt con màu nâu?",
+    "Mỗi người có màu mắt khác nhau à?"
+   ],
+   "answer": "Màu mắt do chất màu trong tròng mắt quyết định, đó cũng là chất làm nên màu da và màu tóc. Chất màu càng nhiều thì mắt càng đậm, càng ít thì mắt càng sáng như màu xanh. Màu mắt nào cũng đẹp cả!",
+   "sourceScan": "0117-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "khong-thay-mau-trong-toi",
+   "topic": "giác quan",
+   "question": "Vì sao mắt không thể nhìn thấy màu sắc trong bóng tối?",
+   "variants": [
+    "Sao ban đêm không thấy màu?",
+    "Tại sao tối là đồ vật mất màu?",
+    "Màu sắc từ đâu ra?"
+   ],
+   "answer": "Mình nhìn thấy màu là nhờ có ánh sáng. Ánh sáng trắng thật ra có rất nhiều màu trộn lại, giống như cầu vồng. Khi trời tối ánh sáng rất ít nên mắt mình khó thấy màu sắc của mọi vật.",
+   "sourceScan": "0118-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Mới đọc phần đầu; cần đối chiếu ảnh gốc để chắc ý giải thích."
+  },
+  {
+   "id": "nhom-mau",
+   "topic": "sức khỏe",
+   "question": "Vì sao khác nhóm máu thì không thể tiếp máu?",
+   "variants": [
+    "Nhóm máu là gì?",
+    "Sao bác sĩ phải hỏi nhóm máu?",
+    "Tại sao mình có nhóm máu A B O?"
+   ],
+   "answer": "Máu của mỗi người thuộc một nhóm, gọi là A, B, AB hoặc O. Nếu truyền máu khác nhóm không hợp thì có thể nguy hiểm. Vì vậy bác sĩ luôn kiểm tra nhóm máu trước khi truyền.",
+   "sourceScan": "0120-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "vui-khoc",
+   "topic": "tâm lý",
+   "question": "Vì sao khi vui người ta cũng khóc?",
+   "variants": [
+    "Sao vui quá mà con lại khóc?",
+    "Tại sao có lúc cười mà chảy nước mắt?",
+    "Khóc vì vui là sao?"
+   ],
+   "answer": "Nước mắt không chỉ xuất hiện khi buồn đâu. Khi cảm xúc quá mạnh, kể cả lúc vui sướng, người ta cũng có thể rơi nước mắt. Điều đó hoàn toàn bình thường, nghĩa là bé đang có rất nhiều cảm xúc đó!",
+   "sourceScan": "0122-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "tim-ben-trai",
+   "topic": "cơ thể",
+   "question": "Vì sao tim nằm bên trái?",
+   "variants": [
+    "Sao tim ở bên trái?",
+    "Tim của con nằm ở đâu?",
+    "Tại sao tim lệch về một bên?"
+   ],
+   "answer": "Từ lúc còn bé xíu trong bụng mẹ, tim đã nghiêng về một bên khi lớn lên. Nhờ đó tim bơm máu đi khắp người rất hiệu quả. Bé đặt tay lên ngực bên trái xem, có nghe thấy tim đập không?",
+   "sourceScan": "0124-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "long-may-khong-dai",
+   "topic": "cơ thể",
+   "question": "Vì sao lông mày không dài như tóc?",
+   "variants": [
+    "Sao lông mày ngắn thôi?",
+    "Tại sao tóc dài mà lông mày không dài?",
+    "Lông mày có dài mãi không?"
+   ],
+   "answer": "Lông mày và tóc đều mọc ra từ chân lông dưới da. Nhưng tóc có thể mọc rất dài, còn lông mày thì chỉ mọc đến một độ dài vừa phải rồi dừng lại.",
+   "sourceScan": "0125-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Chưa đọc hết mục; cần đối chiếu ảnh gốc để xác nhận lý do."
+  },
+  {
+   "id": "gia-di",
+   "topic": "cơ thể",
+   "question": "Vì sao con người già đi?",
+   "variants": [
+    "Sao ông bà có nếp nhăn?",
+    "Tại sao người ta lại già?",
+    "Già là gì?"
+   ],
+   "answer": "Người ta lớn lên rồi thì cơ thể thay đổi từ từ. Khi lớn tuổi, cơ thể hoạt động chậm hơn, tóc bạc dần và mắt yếu đi. Đây là điều tự nhiên với mọi người. Bé hãy yêu thương và giúp đỡ ông bà nhé!",
+   "sourceScan": "0126-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "toc-bac",
+   "topic": "cơ thể",
+   "question": "Vì sao tóc lại bạc?",
+   "variants": [
+    "Sao tóc ông bà màu trắng?",
+    "Tại sao tóc đổi màu?",
+    "Tóc bạc là gì?"
+   ],
+   "answer": "Chân mỗi sợi tóc có những tế bào làm ra chất màu cho tóc. Khi lớn tuổi, những tế bào này ngừng làm việc, chất màu ít dần nên tóc chuyển sang màu xám rồi trắng bạc.",
+   "sourceScan": "0128-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "tieng-noi-khac",
+   "topic": "cơ thể",
+   "question": "Vì sao hầu như không có hai giọng nói giống nhau?",
+   "variants": [
+    "Sao giọng mỗi người khác nhau?",
+    "Tại sao con nghe là biết giọng mẹ?",
+    "Sao giọng của mình không giống bạn?"
+   ],
+   "answer": "Khi mình nói, có một cặp dây nhỏ trong cổ rung lên tạo ra âm thanh. Dây của mỗi người dài ngắn khác nhau, cộng với lưỡi, răng, môi cũng khác nhau, nên giọng mỗi người mỗi khác, giống như mỗi người có một cái tên riêng bằng âm thanh vậy!",
+   "sourceScan": "0129-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "rang-khac-hinh-dang",
+   "topic": "cơ thể",
+   "question": "Vì sao răng có hình dạng khác nhau?",
+   "variants": [
+    "Sao răng cửa dẹt dẹt?",
+    "Tại sao có răng nhọn có răng tròn?",
+    "Mỗi cái răng làm việc gì?"
+   ],
+   "answer": "Mỗi loại răng làm một việc riêng. Răng cửa dẹt như lưỡi dao để cắn đứt thức ăn, răng nanh hơi nhọn để xé, còn răng hàm to để nghiền nhỏ. Bé đánh răng sạch để mọi chiếc răng đều khỏe nhé!",
+   "sourceScan": "0131-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "moc-rang-hai-lan",
+   "topic": "cơ thể",
+   "question": "Vì sao con người lại mọc răng 2 lần?",
+   "variants": [
+    "Sao con thay răng?",
+    "Tại sao răng sữa lại rụng?",
+    "Sao răng mọc lại hai lần?"
+   ],
+   "answer": "Lúc bé xíu, hàm còn nhỏ nên chỉ chứa vừa 20 chiếc răng sữa. Từ khoảng 6 tuổi, răng sữa rụng dần và nhường chỗ cho răng lớn, chắc hơn, thường có 32 chiếc. Vì thế bé nhớ đánh răng đều để răng mới luôn khỏe nhé!",
+   "sourceScan": "0132-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "do-mat-tia-tai",
+   "topic": "cơ thể",
+   "question": "Vì sao con người có lúc đỏ mặt, tía tai?",
+   "variants": [
+    "Sao tức giận là mặt đỏ?",
+    "Tại sao khi giận con nóng mặt?",
+    "Đỏ mặt tía tai là gì?"
+   ],
+   "answer": "Khi bé xúc động mạnh như giận dữ hay quá phấn khích, tim đập nhanh và các mạch máu dưới da nở ra, máu dồn lên mặt và tai làm bé đỏ bừng. Khi bình tĩnh lại thì mặt hết đỏ thôi!",
+   "sourceScan": "0133-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "bung-doi-ung-uc",
+   "topic": "cơ thể",
+   "question": "Vì sao khi đói, bụng thường có cảm giác trống rỗng, khó chịu và sôi ùng ục?",
+   "variants": [
+    "Sao bụng con kêu ùng ục?",
+    "Tại sao đói thì bụng kêu?",
+    "Bụng đói là gì?"
+   ],
+   "answer": "Khi dạ dày gần hết thức ăn, nó co bóp mạnh nên mình thấy đói. Hơi và nước bên trong bị đẩy qua lại làm bụng kêu ùng ục. Bé nghe bụng kêu thì là lúc nên ăn rồi đó!",
+   "sourceScan": "0134-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "di-ngoai-khong-ket",
+   "topic": "sức khỏe",
+   "question": "Vì sao một số người thường có cảm giác đi ngoài không kiệt?",
+   "variants": [
+    "Sao đi vệ sinh xong vẫn thấy chưa hết?",
+    "Tại sao con đi xong vẫn muốn đi?",
+    "Đi vệ sinh có giờ không?"
+   ],
+   "answer": "Có bạn đi xong vẫn thấy chưa thoải mái. Thường là do thói quen đi vệ sinh chưa đều đặn. Bé tập đi vào một giờ cố định mỗi ngày, và nói với ba mẹ nếu thấy khó chịu nhiều nhé!",
+   "sourceScan": "0135-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Mới đọc phần đầu; cần đối chiếu ảnh gốc."
+  },
+  {
+   "id": "tre-benh-tieu-hoa",
+   "topic": "sức khỏe",
+   "question": "Vì sao ngày nay trẻ em bị bệnh tiêu hóa nhiều hơn trước?",
+   "variants": [
+    "Sao ăn nhiều kẹo bị đau bụng?",
+    "Tại sao ăn kem nhiều là đau bụng?",
+    "Đau bụng vì sao?"
+   ],
+   "answer": "Bụng của trẻ em còn nhỏ và tiêu hóa chưa khỏe như người lớn. Ăn nhiều kem, kẹo, sô cô la, nước ngọt hay đồ ăn nhanh dễ làm bụng đau, đi ngoài. Bé ăn uống điều độ, không ăn quá no nhé!",
+   "sourceScan": "0136-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "say-ruou-xieu-veo",
+   "topic": "cơ thể",
+   "question": "Vì sao người say rượu lại đi xiêu vẹo?",
+   "variants": [
+    "Sao chú say rượu đi loạng choạng?",
+    "Tại sao người say đi không vững?",
+    "Say rượu là sao?"
+   ],
+   "answer": "Trong tai mình có bộ phận giúp giữ thăng bằng. Rượu làm bộ phận này hoạt động kém nên người say đi xiêu vẹo, dễ ngã. Vì vậy trẻ em tuyệt đối không được uống rượu nhé!",
+   "sourceScan": "0137-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "tre-uong-ruou",
+   "topic": "sức khỏe",
+   "question": "Vì sao trẻ em không nên uống rượu?",
+   "variants": [
+    "Sao con không được uống rượu?",
+    "Tại sao trẻ con không uống bia rượu?",
+    "Rượu có hại gì?"
+   ],
+   "answer": "Cơ thể bé còn non nớt, nhất là gan và dạ dày, không chịu được rượu và các chất kích thích mạnh. Rượu rất hại cho bé, không có lợi gì cả. Nếu ai rủ bé uống, bé hãy từ chối và nói với ba mẹ nhé!",
+   "sourceScan": "0138-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "gan",
+   "topic": "cơ thể",
+   "question": "Gan có tác dụng gì?",
+   "variants": [
+    "Gan để làm gì?",
+    "Cơ thể có gan à?",
+    "Gan quan trọng thế nào?"
+   ],
+   "answer": "Gan giống như một nhà máy hóa chất rất bận rộn trong cơ thể. Nó làm rất nhiều việc, cả trăm việc, và sản xuất nhiều loại chất giúp cơ thể hoạt động. Bé ăn uống lành mạnh để giữ gan khỏe nhé!",
+   "sourceScan": "0140-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "luoi-lanh-nhanh",
+   "topic": "sức khỏe",
+   "question": "Vì sao lưỡi, môi khi cắn bị thương sẽ lành nhanh hơn những chỗ khác?",
+   "variants": [
+    "Sao cắn vào lưỡi là mau hết đau?",
+    "Tại sao môi bị cắn thì chóng lành?",
+    "Lưỡi bị đau có tự lành không?"
+   ],
+   "answer": "Trong miệng mình có nước bọt, và nước bọt có những chất giúp diệt bớt vi khuẩn và giúp chỗ bị thương mau lành. Vì vậy chỗ bị cắn trong miệng thường lành nhanh. Nếu bé bị đau nhiều thì hãy báo ba mẹ nhé!",
+   "sourceScan": "0142-kcc.jpg",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "ageFit": "all"
+  },
+  {
+   "id": "khang-sinh",
+   "topic": "sức khỏe",
+   "question": "Vì sao không thể lạm dụng thuốc kháng sinh?",
+   "variants": [
+    "Kháng sinh là gì?",
+    "Sao không được tự uống kháng sinh?",
+    "Tại sao uống thuốc phải theo bác sĩ?"
+   ],
+   "answer": "Mỗi loại thuốc kháng sinh chỉ diệt được một số loại vi khuẩn nhất định. Dùng sai hay dùng quá nhiều thì không chữa được bệnh mà còn làm vi khuẩn quen thuốc, lần sau càng khó chữa. Vì thế bé chỉ uống thuốc khi ba mẹ hoặc bác sĩ cho phép nhé!",
+   "sourceScan": "0143-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "xet-nghiem-luc-doi",
+   "topic": "sức khỏe",
+   "question": "Vì sao có một số xét nghiệm máu phải lấy mẫu khi đói?",
+   "variants": [
+    "Sao đi xét nghiệm phải nhịn ăn?",
+    "Tại sao lấy máu phải đói bụng?",
+    "Xét nghiệm máu là gì?"
+   ],
+   "answer": "Thức ăn làm thay đổi một số thành phần trong máu. Khi đói, máu ổn định hơn nên kết quả xét nghiệm đúng nhất. Vì vậy có xét nghiệm phải nhịn ăn buổi sáng.",
+   "sourceScan": "0145-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "thuoc-chua-benh",
+   "topic": "sức khỏe",
+   "question": "Vì sao uống thuốc, tiêm thuốc có thể chữa được bệnh?",
+   "variants": [
+    "Thuốc chữa bệnh bằng cách nào?",
+    "Sao tiêm thuốc thì khỏi bệnh?",
+    "Tại sao uống thuốc hết ốm?"
+   ],
+   "answer": "Thuốc, dù uống hay tiêm, đều đi vào máu rồi theo máu tới đúng nơi cần chữa. Có thuốc diệt nguyên nhân gây bệnh, có thuốc làm bớt đau và khó chịu. Bé chỉ dùng thuốc khi có người lớn hoặc bác sĩ hướng dẫn nhé!",
+   "sourceScan": "0146-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "thuoc-bo",
+   "topic": "sức khỏe",
+   "question": "Vì sao không nên uống nhiều thuốc bổ?",
+   "variants": [
+    "Thuốc bổ có tốt không?",
+    "Sao không nên tự uống thuốc bổ?",
+    "Ăn gì thì khỏe?"
+   ],
+   "answer": "Người xưa nói rằng thức ăn bổ còn tốt hơn thuốc bổ. Mỗi người hợp với một cách riêng, uống nhiều thuốc bổ không đúng có khi còn hại sức khỏe. Bé ăn đủ rau, thịt, cá, trứng và ngủ đủ giấc là bổ nhất!",
+   "sourceScan": "0148-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "thuoc-gay-nghien",
+   "topic": "sức khỏe",
+   "question": "Vì sao tuyệt đối không được thử loại thuốc gây nghiện?",
+   "variants": [
+    "Thuốc gây nghiện là gì?",
+    "Sao không được thử ma túy?",
+    "Nghiện là gì vậy?"
+   ],
+   "answer": "Có những chất rất nguy hiểm, dùng một lần cũng rất khó bỏ và gây hại nặng cho cơ thể. Bé tuyệt đối không thử. Nếu ai đưa cho bé những thứ lạ để ăn, hút hay uống, bé hãy từ chối và báo ba mẹ ngay nhé!",
+   "sourceScan": "0150-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "tam-nang",
+   "topic": "sức khỏe",
+   "question": "Vì sao tắm nắng nhiều có hại cho cơ thể?",
+   "variants": [
+    "Sao phơi nắng lâu bị cháy da?",
+    "Tại sao không nên ra nắng nhiều?",
+    "Nắng có tốt không?"
+   ],
+   "answer": "Ánh nắng nhẹ buổi sáng giúp cơ thể tạo ra vitamin D tốt cho xương. Nhưng nắng gắt và ở ngoài quá lâu thì làm da bị tổn thương. Bé ra nắng nhớ đội mũ và nhờ ba mẹ bôi kem chống nắng nhé!",
+   "sourceScan": "0152-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "sua-truoc-khi-ngu",
+   "topic": "sức khỏe",
+   "question": "Vì sao trước khi đi ngủ nên uống một cốc sữa?",
+   "variants": [
+    "Sao uống sữa rồi mới ngủ?",
+    "Tại sao sữa làm buồn ngủ?",
+    "Khi nào uống sữa tốt?"
+   ],
+   "answer": "Người ta nói trong sữa có chất giúp mình thấy thư giãn và dễ ngủ, nên uống một ít sữa trước khi ngủ có thể giúp bé ngủ ngon hơn. Còn khi bụng đói, bé nên ăn thêm chút bánh với sữa nhé!",
+   "sourceScan": "0154-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Sách nêu cách giải thích về chất giúp buồn ngủ; cần chuyên gia dinh dưỡng xác nhận."
+  },
+  {
+   "id": "am-nhac-chua-benh",
+   "topic": "sức khỏe",
+   "question": "Vì sao âm nhạc cũng có thể chữa bệnh?",
+   "variants": [
+    "Sao nghe nhạc thấy vui?",
+    "Tại sao nhạc làm mình dễ chịu?",
+    "Nhạc có giúp hết bệnh không?"
+   ],
+   "answer": "Nghe nhạc làm mình thấy thoải mái và thư giãn, và điều đó tốt cho sức khỏe. Vì vậy các bác sĩ còn dùng âm nhạc để giúp người bệnh vui hơn và nhanh khỏe lại. Bé thích bài hát nào thì cứ nghe nhé!",
+   "sourceScan": "0155-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "tam-nuoc-lanh",
+   "topic": "sức khỏe",
+   "question": "Vì sao tắm nước lạnh lại tốt cho sức khỏe?",
+   "variants": [
+    "Sao phải tắm mỗi ngày?",
+    "Tắm có tốt không?",
+    "Tại sao tắm rửa sạch sẽ thì ít ốm?"
+   ],
+   "answer": "Cơ thể mình ra mồ hôi mỗi ngày, mồ hôi trộn với bụi thành chất bẩn bám trên da. Tắm rửa thường xuyên giúp da sạch và ít bị bệnh về da. Bé hãy nhờ ba mẹ chỉnh nước ấm vừa phải khi tắm nhé!",
+   "sourceScan": "0157-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Sách đề cao tắm nước lạnh; lời đáp chỉ giữ ý 'tắm giữ da sạch' để không khuyến khích trẻ nhỏ tắm lạnh. Cần chuyên gia xác nhận."
+  },
+  {
+   "id": "xuan-am-thu-lanh",
+   "topic": "sức khỏe",
+   "question": "Vì sao lại có câu \"mùa xuân cần ấm, mùa thu cần lạnh\"?",
+   "variants": [
+    "Câu xuân ấm thu lạnh nghĩa là gì?",
+    "Sao mùa xuân phải mặc ấm?",
+    "Mùa thu có nên mặc dày không?"
+   ],
+   "answer": "Câu này có nghĩa là mùa xuân trời mới ấm lên nên bé vẫn nên mặc ấm một chút, còn mùa thu mới chuyển lạnh thì chưa nên mặc quá dày sớm để cơ thể từ từ quen. Nhờ vậy bé ít bị ốm hơn. Bé nhớ mặc áo vừa với thời tiết nhé!",
+   "sourceScan": "0158-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "dam-lung",
+   "topic": "sức khỏe",
+   "question": "Vì sao đấm lưng có thể giải trừ mệt mỏi?",
+   "variants": [
+    "Sao bóp lưng cho ông bà thì dễ chịu?",
+    "Tại sao đấm lưng làm đỡ mỏi?",
+    "Mỏi lưng là sao?"
+   ],
+   "answer": "Khi ngồi lâu hay căng thẳng, lưng dễ mỏi. Xoa bóp nhẹ giúp máu lưu thông tốt hơn nên người nghe thấy dễ chịu. Bé có thể nhẹ nhàng đấm lưng cho ông bà, ông bà sẽ rất vui đó!",
+   "sourceScan": "0160-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Sách giải thích theo quan niệm y học cổ truyền (khí huyết); lời đáp giữ ý chung. Cần chuyên gia xác nhận."
+  },
+  {
+   "id": "mang-gia-dinh",
+   "topic": "công nghệ",
+   "question": "Mạng gia đình là gì?",
+   "variants": [
+    "Nhà thông minh là gì?",
+    "Sao các đồ trong nhà nối với nhau?",
+    "Mạng gia đình để làm gì?"
+   ],
+   "answer": "Mạng gia đình là cách nối các máy tính và đồ điện trong nhà với nhau. Nhờ vậy nhà mình an toàn hơn, các thiết bị tự làm việc tiện hơn và cả nhà dễ chia sẻ thông tin hơn.",
+   "sourceScan": "0162-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "dien-thoai-so",
+   "topic": "công nghệ",
+   "question": "Điện thoại số là gì?",
+   "variants": [
+    "Điện thoại số khác điện thoại thường thế nào?",
+    "Sao điện thoại số nghe rõ hơn?",
+    "Tín hiệu số là gì?"
+   ],
+   "answer": "Điện thoại số đổi tiếng nói thành tín hiệu số rồi mới truyền đi. Nhờ vậy cuộc gọi rõ hơn và đỡ bị làm phiền hay bị dùng trộm đường dây.",
+   "sourceScan": "0164-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Mới đọc phần đầu; cần đối chiếu ảnh gốc."
+  },
+  {
+   "id": "thong-tin-so-lieu",
+   "topic": "công nghệ",
+   "question": "Thông tin số liệu là gì?",
+   "variants": [
+    "Thông tin số là gì?",
+    "Sao tivi và radio khác nhau?",
+    "Tín hiệu mô phỏng là gì?"
+   ],
+   "answer": "Thông tin truyền đi có hai kiểu. Kiểu mô phỏng là tín hiệu thay đổi liên tục như sóng của đài phát thanh hay truyền hình. Kiểu số liệu là tín hiệu được đổi thành các con số để máy tính xử lý.",
+   "sourceScan": "0166-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Chỉ đọc được phần mở đầu của mục; cần đối chiếu ảnh gốc."
+  },
+  {
+   "id": "vo-tuyen-ve-tinh",
+   "topic": "công nghệ",
+   "question": "Vô tuyến vệ tinh là gì?",
+   "variants": [
+    "Vệ tinh truyền hình là gì?",
+    "Sao tivi xem được chương trình từ xa?",
+    "Vệ tinh để làm gì?"
+   ],
+   "answer": "Đài truyền hình phát sóng đi theo đường thẳng, nên ăng ten càng cao thì sóng đi càng xa. Vệ tinh ở rất cao trên bầu trời nên có thể nhận sóng rồi phát xuống cho cả vùng rộng lớn xem tivi.",
+   "sourceScan": "0168-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Chưa đọc hết phần nói về vệ tinh; cần đối chiếu ảnh gốc."
+  },
+  {
+   "id": "the-tin-dung",
+   "topic": "công nghệ",
+   "question": "Thẻ tín dụng là gì?",
+   "variants": [
+    "Thẻ ngân hàng là gì?",
+    "Sao ba mẹ quẹt thẻ mua đồ?",
+    "Thẻ tín dụng dùng để làm gì?"
+   ],
+   "answer": "Thẻ tín dụng là loại thẻ do ngân hàng cấp, có dải từ nhỏ lưu thông tin của chủ thẻ. Người lớn có thể dùng thẻ để trả tiền khi mua hàng thay vì dùng tiền mặt. Bé nhớ không tự ý dùng thẻ của ba mẹ nhé!",
+   "sourceScan": "0170-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "the-goi-dien-thoai",
+   "topic": "công nghệ",
+   "question": "Vì sao có thể dùng thẻ để gọi điện thoại?",
+   "variants": [
+    "Thẻ điện thoại là gì?",
+    "Sao nhét thẻ vào là gọi được?",
+    "Điện thoại công cộng dùng thế nào?"
+   ],
+   "answer": "Thẻ điện thoại là một tấm thẻ cứng có dải từ nhỏ, lưu thông tin và số tiền đã nạp vào. Khi cắm vào máy, máy đọc thông tin rồi trừ tiền theo thời gian bé gọi, nên không cần bỏ tiền xu.",
+   "sourceScan": "0172-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "noi-to-nghe-ro",
+   "topic": "công nghệ",
+   "question": "Có phải khi gọi điện thoại nói càng to thì đầu dây bên kia càng nghe rõ không?",
+   "variants": [
+    "Sao gọi điện thoại phải nói to?",
+    "Nói to điện thoại có nghe rõ hơn không?",
+    "Điện thoại truyền tiếng thế nào?"
+   ],
+   "answer": "Điện thoại biến tiếng nói thành tín hiệu điện để chạy theo dây, rồi biến lại thành tiếng ở đầu dây bên kia. Vì vậy chỉ cần bé nói rõ ràng và nhẹ nhàng, không cần hét to đâu!",
+   "sourceScan": "0174-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Chưa đọc hết kết luận của mục; cần đối chiếu ảnh gốc."
+  },
+  {
+   "id": "set-hong-dien-thoai",
+   "topic": "công nghệ",
+   "question": "Vì sao hiện tượng sét đánh khi trời mưa sẽ làm hỏng điện thoại?",
+   "variants": [
+    "Sét có làm hỏng đồ điện không?",
+    "Tại sao có giông sét thì điện thoại hỏng?",
+    "Sét là gì?"
+   ],
+   "answer": "Sét tạo ra dòng điện rất mạnh. Khi chạy vào dây điện thoại và các thiết bị điện, nó có thể làm hỏng chúng. Khi có giông sét, bé hãy ở trong nhà, tránh xa dây điện và các đồ điện nhé!",
+   "sourceScan": "0176-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "may-fax",
+   "topic": "công nghệ",
+   "question": "Máy fax truyền tin như thế nào?",
+   "variants": [
+    "Máy fax là gì?",
+    "Sao gửi giấy qua điện thoại được?",
+    "Fax hoạt động thế nào?"
+   ],
+   "answer": "Máy fax giống như có đôi mắt và đôi tay. Máy gửi dùng \"mắt\" để nhìn tờ giấy và đổi hình thành tín hiệu điện chạy theo dây điện thoại. Máy nhận dùng \"tay\" để in lại đúng hình đó ra giấy. Nhờ vậy giấy tờ đi rất xa trong chốc lát!",
+   "sourceScan": "0178-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "cpu",
+   "topic": "công nghệ",
+   "question": "Vì sao nói CPU là bộ phận hạt nhân của máy vi tính?",
+   "variants": [
+    "CPU là gì?",
+    "Sao máy tính tính nhanh?",
+    "Bộ não của máy tính là gì?"
+   ],
+   "answer": "CPU giống như bộ não của máy tính. Nó tính toán rất nhanh và ra lệnh cho các bộ phận khác làm việc. Nếu không có CPU thì máy tính không làm được gì cả!",
+   "sourceScan": "0180-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "bo-nho-trong",
+   "topic": "công nghệ",
+   "question": "Vì sao máy vi tính phải có bộ nhớ bên trong?",
+   "variants": [
+    "Bộ nhớ máy tính là gì?",
+    "Sao máy tính phải có bộ nhớ?",
+    "Máy tính nhớ bằng cách nào?"
+   ],
+   "answer": "CPU làm việc rất nhanh nên cần một nơi để lấy và cất thông tin ngay lập tức. Nơi đó chính là bộ nhớ bên trong của máy tính. Bộ nhớ cũng phải nhanh thì CPU mới làm việc hết sức được!",
+   "sourceScan": "0181-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "du-lieu-dia-tu",
+   "topic": "công nghệ",
+   "question": "Các dữ liệu trong đĩa từ được lưu như thế nào?",
+   "variants": [
+    "Đĩa mềm lưu thông tin ra sao?",
+    "Đĩa từ là gì?",
+    "Máy tính cất dữ liệu ở đâu?"
+   ],
+   "answer": "Đĩa từ giống như một khách sạn mới xây: trước khi dùng phải chia thành các tầng và đánh số phòng. Khi đã chia xong, thông tin được cất vào đúng chỗ và máy dễ dàng tìm lại khi cần.",
+   "sourceScan": "0182-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "phan-mem-chuong-trinh",
+   "topic": "công nghệ",
+   "question": "Phần mềm và chương trình máy vi tính có phải là một?",
+   "variants": [
+    "Phần mềm là gì?",
+    "Chương trình máy tính là gì?",
+    "Phần mềm khác chương trình ở đâu?"
+   ],
+   "answer": "Chương trình là những chỉ dẫn để máy tính làm một việc cụ thể. Phần mềm rộng hơn, gồm chương trình và cả những tài liệu hướng dẫn đi kèm. Vì thế hai từ này gần giống nhau nhưng không hoàn toàn là một.",
+   "sourceScan": "0184-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "virut-may-tinh",
+   "topic": "công nghệ",
+   "question": "Virut máy vi tính có thể phòng được không?",
+   "variants": [
+    "Virus máy tính là gì?",
+    "Sao máy tính bị virus?",
+    "Làm sao để máy tính không bị virus?"
+   ],
+   "answer": "Virut máy tính là chương trình xấu lây từ máy này sang máy khác, thường qua các tệp lạ hoặc đĩa không rõ nguồn gốc. Cách phòng tốt nhất là không dùng những thứ không rõ nguồn gốc. Bé nhớ hỏi ba mẹ trước khi tải hay mở thứ gì lạ nhé!",
+   "sourceScan": "0186-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "mang-may-tinh",
+   "topic": "công nghệ",
+   "question": "Mạng lưới máy vi tính phát triển như thế nào?",
+   "variants": [
+    "Mạng máy tính từ đâu ra?",
+    "Sao các máy tính nối với nhau?",
+    "Mạng máy tính là gì?"
+   ],
+   "answer": "Ngày xưa máy tính rất to và đắt, chỉ ít nơi mua được. Người ta nghĩ ra cách dùng đường dây điện thoại để nhiều nơi cùng dùng chung một máy. Đó là bước đầu của mạng máy tính, rồi dần dần phát triển thành mạng như bây giờ.",
+   "sourceScan": "0188-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "dien-thoai-noi-bo",
+   "topic": "công nghệ",
+   "question": "Điện thoại nội bộ là gì?",
+   "variants": [
+    "Sao trong công ty gọi nhau bằng máy bàn?",
+    "Điện thoại nội bộ để làm gì?",
+    "Máy nội bộ khác máy thường thế nào?"
+   ],
+   "answer": "Điện thoại nội bộ là hệ thống để mọi người trong cùng một công ty hay trường học gọi cho nhau qua chung một đường dây. Nhờ vậy gọi nhau tiện lợi và đỡ tốn tiền hơn.",
+   "sourceScan": "0190-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "dien-thoai-di-dong-khong-ro",
+   "topic": "công nghệ",
+   "question": "Vì sao âm thanh của điện thoại di động lại không rõ như điện thoại bàn?",
+   "variants": [
+    "Sao điện thoại bàn nghe rõ hơn?",
+    "Tại sao gọi điện thoại di động bị rè?",
+    "Điện thoại di động hoạt động thế nào?"
+   ],
+   "answer": "Điện thoại bàn nối bằng dây cố định nên tiếng nói đi rất ổn định. Điện thoại di động truyền tiếng qua sóng vô tuyến trong không khí nên dễ bị nhiễu hơn, đôi khi nghe không rõ.",
+   "sourceScan": "0192-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Chưa đọc hết mục; phần giải thích về điện thoại di động cần đối chiếu ảnh gốc."
+  },
+  {
+   "id": "khoang-cach-diem-do-phan-giai",
+   "topic": "công nghệ",
+   "question": "Khoảng cách điểm và độ phân giải của màn hình có gì khác nhau?",
+   "variants": [
+    "Độ phân giải là gì?",
+    "Sao màn hình này nét hơn màn hình kia?",
+    "Điểm ảnh là gì?"
+   ],
+   "answer": "Hình trên màn hình được tạo từ rất nhiều chấm sáng nhỏ gọi là điểm ảnh. Các chấm càng nhỏ và càng nhiều thì hình càng nét. Khoảng cách điểm nói về độ xa gần giữa các chấm, còn độ phân giải nói về số chấm có trên màn hình.",
+   "sourceScan": "0194-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   },
+   "note": "Mới đọc phần đầu; cần đối chiếu ảnh gốc để chắc ý khoảng cách điểm."
+  },
+  {
+   "id": "may-tinh-nghe",
+   "topic": "công nghệ",
+   "question": "Vì sao máy vi tính có thể nghe được?",
+   "variants": [
+    "Máy tính nghe được tiếng mình à?",
+    "Sao nói với máy tính nó làm theo?",
+    "Nhận biết giọng nói là gì?"
+   ],
+   "answer": "Máy tính có phần mềm đặc biệt để nhận biết tiếng nói. Khi bé nói, nó đổi âm thanh thành lệnh rồi làm theo, ví dụ mở cửa hay gọi điện. Máy không có tai thật, nó chỉ làm theo cách đã được lập trình thôi!",
+   "sourceScan": "0196-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "may-tinh-noi",
+   "topic": "công nghệ",
+   "question": "Vì sao máy vi tính có thể nói?",
+   "variants": [
+    "Sao máy tính nói chuyện được?",
+    "Tại sao điện thoại biết nói?",
+    "Máy tính phát ra tiếng thế nào?"
+   ],
+   "answer": "Máy tính có phần tạo ra giọng nói. Nó dùng chương trình và loa để đọc chữ thành tiếng hoặc phát lại giọng đã thu sẵn, nhờ đó máy có thể nói cho bé nghe.",
+   "sourceScan": "0199-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "may-tinh-thay-nao",
+   "topic": "công nghệ",
+   "question": "Máy vi tính có thể thay não của con người không?",
+   "variants": [
+    "Máy tính có thông minh hơn người không?",
+    "Sao máy tính chưa thay được não?",
+    "Máy tính có biết nghĩ không?"
+   ],
+   "answer": "Máy tính tính rất nhanh, nhớ rất nhiều và không biết mệt. Nhưng nó chỉ làm theo chương trình do con người viết, không tự nghĩ ra điều mới như bộ não của bé. Vì vậy máy tính là người giúp việc giỏi chứ không thay được bộ não con người!",
+   "sourceScan": "0201-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "ma-vach",
+   "topic": "công nghệ",
+   "question": "Vì sao cần dùng mã vạch?",
+   "variants": [
+    "Mã vạch là gì?",
+    "Sao trên đồ có vạch đen trắng?",
+    "Quét mã vạch để làm gì?"
+   ],
+   "answer": "Mã vạch là những vạch to nhỏ khác nhau trên bao bì, chứa thông tin về món hàng như nơi sản xuất và tên sản phẩm. Máy quét đọc các vạch rất nhanh nên cô thu ngân tính tiền thật mau!",
+   "sourceScan": "0204-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "may-tinh-phan-biet-ma-vach",
+   "topic": "công nghệ",
+   "question": "Máy vi tính phân biệt mã vạch như thế nào?",
+   "variants": [
+    "Máy quét mã vạch hoạt động thế nào?",
+    "Sao quét một cái là hiện giá tiền?",
+    "Mã vạch được đọc ra sao?"
+   ],
+   "answer": "Máy quét chiếu ánh sáng lên các vạch to nhỏ và đọc ra một dãy số. Máy tính dùng dãy số đó để tìm trong kho dữ liệu tên và giá món hàng rồi hiện lên màn hình, nên cô thu ngân chỉ cần quét nhẹ một cái!",
+   "sourceScan": "0206-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "internet",
+   "topic": "công nghệ",
+   "question": "Vì sao phải dùng Internet?",
+   "variants": [
+    "Internet là gì?",
+    "Sao mọi người lên mạng?",
+    "Mạng dùng để làm gì?"
+   ],
+   "answer": "Internet có rất nhiều thông tin, bé có thể tìm hiểu tin tức, học thêm, xem video hay liên lạc với người xa. Bé lên mạng nhớ có ba mẹ bên cạnh để chọn những điều bổ ích và an toàn nhé!",
+   "sourceScan": "0208-kcc.jpg",
+   "ageFit": "all",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  },
+  {
+   "id": "dau-thu-tu-dong",
+   "topic": "công nghệ",
+   "question": "Vì sao đầu thu có thể tự động thu?",
+   "variants": [
+    "Đầu thu là gì?",
+    "Sao máy tự bật ghi chương trình?",
+    "Hẹn giờ thu hình hoạt động thế nào?"
+   ],
+   "answer": "Đầu thu có một bộ phận nhỏ như đồng hồ báo giờ. Bé cài sẵn giờ bắt đầu và giờ kết thúc, đến giờ thì nó tự bật lên để ghi lại chương trình rồi tự tắt khi hết giờ.",
+   "sourceScan": "0209-kcc.jpg",
+   "ageFit": "older",
+   "review": {
+    "science": "pending",
+    "language": "pending"
+   }
+  }
+ ]
+}
