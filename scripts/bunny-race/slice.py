@@ -83,10 +83,12 @@ def backgrounds():
         im.save(os.path.join(OUT, 'bg', f'{name}.webp'), quality=82, method=6)
 
 def blobs(im, grow=1, min_area=900):
-    """Bounding boxes of the opaque pieces of a sheet; `grow` merges parts that nearly touch (a flag and its pole)."""
+    """The opaque pieces of a sheet as (box, mask): the box holds every opaque pixel of the piece (whole outline and glow
+    included), the mask keeps that piece's own pixels only. `grow` merges parts that nearly touch (a flag and its pole)."""
     a = im.getchannel('A').point(lambda v: 255 if v > 24 else 0)
     s = 4
-    small = a.resize((a.width // s, a.height // s), Image.NEAREST).filter(ImageFilter.MaxFilter(grow * 2 + 1))
+    # a cell counts as opaque if ANY pixel in it is (a thin outline must not fall between the samples)
+    small = a.reduce(s).point(lambda v: 255 if v > 0 else 0).filter(ImageFilter.MaxFilter(grow * 2 + 1))
     px, (w, h) = small.load(), small.size
     seen = [[False] * w for _ in range(h)]
     out = []
@@ -102,18 +104,112 @@ def blobs(im, grow=1, min_area=900):
                         if 0 <= nx < w and 0 <= ny < h and px[nx, ny] and not seen[ny][nx]:
                             seen[ny][nx] = True; stack.append((nx, ny))
                 if len(xs) >= min_area // (s * s):
-                    box = (min(xs) * s, min(ys) * s, (max(xs) + 1) * s, (max(ys) + 1) * s)
-                    # this piece's own pixels only, so a neighbour's crumbs that fall inside the box are not kept
-                    # only the piece's own box is built: a full-sheet mask per piece is slow
-                    bw, bh = box[2] - box[0], box[3] - box[1]
-                    mask = Image.new('L', (bw // s + 1, bh // s + 1), 0)
-                    mp = mask.load()
+                    x0, y0 = min(xs), min(ys)
+                    cells = Image.new('L', (max(xs) - x0 + 1, max(ys) - y0 + 1), 0)
+                    cp = cells.load()
                     for cx, cy in zip(xs, ys):
-                        mp[cx - box[0] // s, cy - box[1] // s] = 255
-                    mask = mask.resize(((bw // s + 1) * s, (bh // s + 1) * s), Image.NEAREST).crop((0, 0, bw, bh)).filter(ImageFilter.MaxFilter(grow * 2 * s + 1))
-                    out.append((box, mask))
+                        cp[cx - x0, cy - y0] = 255
+                    # only this piece's box is built (a full-sheet mask per piece is slow)
+                    mask = cells.resize((cells.width * s, cells.height * s), Image.NEAREST)
+                    out.append(((x0 * s, y0 * s, x0 * s + mask.width, y0 * s + mask.height), mask))
     out.sort(key=lambda b: (b[0][1] // 60, b[0][0]))
     return out
+
+def cut_piece(im, box, mask):
+    """A piece cut by its own outline, with the empty border trimmed."""
+    piece = im.crop(box)
+    piece.putalpha(ImageChops.multiply(piece.getchannel('A'), mask))
+    bb = piece.getchannel('A').point(lambda v: 255 if v > 8 else 0).getbbox()
+    return piece.crop(bb) if bb else piece
+
+def keep_main(piece, erode=5):
+    """Keeps the biggest piece of a crop even where a neighbour's outline touches it: the touching part is thin, so it is cut
+    by shrinking the shape, taking the biggest part, and growing it back (inside the original outline)."""
+    a = piece.getchannel('A').point(lambda v: 255 if v > 24 else 0).filter(ImageFilter.MinFilter(erode))
+    w, h = a.size
+    px = a.load()
+    seen = [[False] * w for _ in range(h)]
+    best = []
+    for y in range(h):
+        for x in range(w):
+            if px[x, y] and not seen[y][x]:
+                stack, comp = [(x, y)], []
+                seen[y][x] = True
+                while stack:
+                    cx, cy = stack.pop()
+                    comp.append((cx, cy))
+                    for nx, ny in ((cx + 1, cy), (cx - 1, cy), (cx, cy + 1), (cx, cy - 1)):
+                        if 0 <= nx < w and 0 <= ny < h and px[nx, ny] and not seen[ny][nx]:
+                            seen[ny][nx] = True; stack.append((nx, ny))
+                if len(comp) > len(best):
+                    best = comp
+    if not best:
+        return piece
+    core = Image.new('L', (w, h), 0)
+    cp = core.load()
+    for x, y in best:
+        cp[x, y] = 255
+    core = core.filter(ImageFilter.MaxFilter(erode))
+    piece = piece.copy()
+    piece.putalpha(ImageChops.multiply(piece.getchannel('A'), core))
+    bb = piece.getchannel('A').point(lambda v: 255 if v > 8 else 0).getbbox()
+    return piece.crop(bb) if bb else piece
+
+def cut_by_box(im, box, found, boxes=(), erode=5):
+    """The piece under the centre of `box`, cut by its own outline (the white edge of a button is part of it). Buttons whose
+    edges touch form one piece: then `boxes` (all the boxes of the sheet) tell where one ends and the next begins, and each
+    pixel of the touching edge goes to the nearest box. With no piece under the centre, the crop of `box` is cleaned."""
+    cx, cy = (box[0] + box[2]) // 2, (box[1] + box[3]) // 2
+    hit = [f for f in found if f[0][0] <= cx < f[0][2] and f[0][1] <= cy < f[0][3] and f[1].getpixel((cx - f[0][0], cy - f[0][1])) > 0]
+    if not hit:
+        return isolate(im.crop(box))
+    b, mask = min(hit, key=lambda f: (f[0][2] - f[0][0]) * (f[0][3] - f[0][1]))
+    mates = [o for o in boxes if o != box and b[0] <= (o[0] + o[2]) // 2 < b[2] and b[1] <= (o[1] + o[3]) // 2 < b[3] and mask.getpixel(((o[0] + o[2]) // 2 - b[0], (o[1] + o[3]) // 2 - b[1])) > 0]
+    if not mates:
+        return cut_piece(im, b, mask)
+    piece = im.crop(b)
+    alpha = ImageChops.multiply(piece.getchannel('A'), mask)
+    ap = alpha.load()
+    rects = [tuple(v - o for v, o in zip(r, (b[0], b[1], b[0], b[1]))) for r in [box, *mates]]
+    own, others = rects[0], rects[1:]
+    mid = lambda r: ((r[0] + r[2]) / 2, (r[1] + r[3]) / 2)
+    ocx, ocy = mid(own)
+    def valley(lo, hi, count):
+        """Where two touching pieces meet: the emptiest line between their centres (the middle if several are as empty)."""
+        lo, hi = int(max(lo, 0)), int(hi)
+        counts = [count(i) for i in range(lo, hi + 1)]
+        least = min(counts)
+        spots = [lo + i for i, c in enumerate(counts) if c == least]
+        return spots[len(spots) // 2]
+    # for each neighbour, the line that separates it from us, and which side of it is ours
+    cuts = []
+    for o in others:
+        mcx, mcy = mid(o)
+        if abs(mcx - ocx) >= abs(mcy - ocy):
+            ys = range(max(own[1], 0), min(own[3], alpha.height))
+            x = valley(min(ocx, mcx), max(ocx, mcx), lambda c: sum(1 for y in ys if c < alpha.width and ap[c, y] > 24))
+            cuts.append(('x', x, ocx < mcx))
+        else:
+            xs = range(max(own[0], 0), min(own[2], alpha.width))
+            y = valley(min(ocy, mcy), max(ocy, mcy), lambda r: sum(1 for x in xs if r < alpha.height and ap[x, r] > 24))
+            cuts.append(('y', y, ocy < mcy))
+    def dist2(x, y, r):
+        dx, dy = max(r[0] - x, 0, x - r[2]), max(r[1] - y, 0, y - r[3])
+        return dx * dx + dy * dy
+    for y in range(alpha.height):
+        for x in range(alpha.width):
+            if not ap[x, y]:
+                continue
+            ours = dist2(x, y, own) <= 18 * 18
+            for axis, at, ours_is_low in cuts:
+                v = x if axis == 'x' else y
+                ours = ours and ((v <= at) if ours_is_low else (v >= at))
+            if not ours:
+                ap[x, y] = 0
+    piece.putalpha(alpha)
+    bb = alpha.point(lambda v: 255 if v > 8 else 0).getbbox()
+    # what is left of a neighbour that reached into the box is a separate crumb: keep the biggest piece only
+    return keep_main(piece.crop(bb) if bb else piece, erode)
 
 SHEETS = {'props': 5, 'ui': 2, 'panels': 3, 'question': 4, 'items': 6, 'mascots': 0}
 
@@ -123,12 +219,12 @@ UI_CROPS = {
     'btn-retry': (392, 478, 748, 585), 'btn-replay': (758, 478, 1095, 585), 'btn-other': (376, 600, 755, 708),
     'icon-home': (28, 745, 142, 857), 'icon-pause': (264, 745, 380, 857), 'icon-sound': (983, 745, 1097, 857),
     'ribbon-age': (580, 1115, 1100, 1245), 'ribbon-blank': (32, 1000, 548, 1128),
-    'track': (116, 884, 1108, 992), 'track-bunny': (28, 878, 124, 990),
+    'track': (114, 884, 1108, 992), 'track-bunny': (28, 878, 110, 990),
 }
 
 # accessories cut by hand from the 'items' sheet (assest ...-6): several of them touch in one blob
 ACCESSORY_CROPS = {
-    'acc-cap-blue': (28, 38, 288, 208), 'acc-cap-yellow': (272, 40, 502, 208), 'acc-cap-green': (498, 40, 738, 208),
+    'acc-cap-blue': (28, 38, 272, 208), 'acc-cap-yellow': (272, 40, 498, 208), 'acc-cap-green': (498, 40, 738, 208),
     'acc-bow-pink': (738, 52, 922, 208), 'acc-bow-blue': (926, 56, 1110, 200), 'acc-crown': (32, 222, 238, 404),
     'acc-medal': (256, 210, 402, 410), 'acc-trophy': (406, 210, 614, 416), 'acc-clip-strawberry': (608, 252, 778, 390),
     'acc-clip-star': (806, 268, 968, 378), 'acc-clip-carrot': (972, 250, 1110, 398),
@@ -137,24 +233,28 @@ ACCESSORY_CROPS = {
 }
 UI_ITEM_CROPS = {'btn-claim': (28, 600, 370, 708), 'ribbon-reward': (15, 1255, 330, 1362), 'ribbon-collection': (335, 1255, 592, 1362)}
 
+# pieces that are not used but touch used ones: they tell the cutter where a used piece ends
+DECOYS = [(595, 1255, 838, 1362), (840, 1255, 1110, 1362), (758, 600, 1095, 708), (150, 745, 262, 857), (386, 745, 498, 857), (505, 745, 617, 857), (623, 745, 737, 857), (745, 745, 857, 857), (865, 745, 977, 857)]
+
 def isolate(piece, grow=1):
     """Keeps the biggest piece in a crop and clears the crumbs of its neighbours, then trims the empty border."""
     found = blobs(piece, grow=grow, min_area=400)
     if found:
         box, mask = max(found, key=lambda f: (f[0][2] - f[0][0]) * (f[0][3] - f[0][1]))
-        piece = piece.crop(box)
-        piece.putalpha(ImageChops.multiply(piece.getchannel('A'), mask))
-    bb = piece.getchannel('A').point(lambda v: 255 if v > 24 else 0).getbbox()
-    return piece.crop(bb)
+        return cut_piece(piece, box, mask)
+    return piece
 
 def ui_crops():
     os.makedirs(os.path.join(OUT, 'sprites'), exist_ok=True)
     ui = Image.open(by_suffix('assest', 2)).convert('RGBA')
+    found = blobs(ui, grow=0, min_area=300)
+    boxes = [*{**UI_CROPS, **UI_ITEM_CROPS}.values(), *DECOYS]
     for name, box in {**UI_CROPS, **UI_ITEM_CROPS}.items():
-        isolate(ui.crop(box)).save(os.path.join(OUT, 'sprites', f'{name}.webp'), quality=90, method=6)
+        (isolate(ui.crop(box)) if name.startswith('track') else cut_by_box(ui, box, found, boxes)).save(os.path.join(OUT, 'sprites', f'{name}.webp'), quality=90, method=6)
     items = Image.open(by_suffix('assest', 6)).convert('RGBA')
+    found = blobs(items, grow=0, min_area=300)
     for name, box in ACCESSORY_CROPS.items():
-        isolate(items.crop(box)).save(os.path.join(OUT, 'sprites', f'{name}.webp'), quality=90, method=6)
+        cut_by_box(items, box, found, list(ACCESSORY_CROPS.values()), erode=11).save(os.path.join(OUT, 'sprites', f'{name}.webp'), quality=90, method=6)
 
 def sprites(sheet_dir=None, names=None):
     names = names or {}
@@ -176,9 +276,7 @@ def sprites(sheet_dir=None, names=None):
         for i, (b, mask) in enumerate(found):
             name = names.get(f'{key}:{i}')
             if name:
-                piece = im.crop(b)
-                piece.putalpha(ImageChops.multiply(piece.getchannel('A'), mask))
-                piece.save(os.path.join(OUT, 'sprites', f'{name}.webp'), quality=90, method=6)
+                cut_piece(im, b, mask).save(os.path.join(OUT, 'sprites', f'{name}.webp'), quality=90, method=6)
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()

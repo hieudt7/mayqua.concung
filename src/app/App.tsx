@@ -24,6 +24,7 @@ const ColoringEditor = lazy(() => import('@/features/creative/ColoringEditor'));
 const NailSalon = lazy(() => import('@/features/creative/NailSalon'));
 const Album = lazy(() => import('@/features/creative/Album'));
 const StatueStudio = lazy(() => import('@/features/creative/statue/StatueStudio'));
+const MazePage = lazy(() => import('@/features/maze/MazePage'));
 const BunnyRacePage = lazy(() => import('@/features/bunnyrace/BunnyRacePage'));
 const DollhousePage = lazy(() => import('@/features/dollhouse/DollhousePage'));
 
@@ -60,6 +61,7 @@ const router = createBrowserRouter([
       { path: '/creative/statue', element: <Navigate to="/creative/statue/dragon" replace /> },
       { path: '/creative/statue/:statueId', element: <StatueStudio /> },
       { path: '/games/bunny-race', element: <BunnyRacePage /> },
+      { path: '/games/maze', element: <MazePage /> },
       { path: '/games/:gameId', element: <LegacyGameRedirect /> },
       { path: '/dollhouse', element: <DollhousePage /> },
       { path: '/shop', element: <ShopPage /> },
