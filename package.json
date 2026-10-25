@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "preview": "vite preview",
+    "preview": "vite preview --host",
     "test": "vitest run",
     "assets": "node scripts/build-assets.mjs",
     "questions": "node scripts/generate-questions.ts",

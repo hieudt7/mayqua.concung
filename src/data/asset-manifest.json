@@ -217,6 +217,76 @@
         "/assets/mascots/shiba/idle/1.png",
         "/assets/mascots/shiba/idle/1.png"
       ]
+    },
+    "squishy": {
+      "happy": [
+        "/assets/mascots/squishy/happy/0.png",
+        "/assets/mascots/squishy/happy/1.png",
+        "/assets/mascots/squishy/happy/2.png",
+        "/assets/mascots/squishy/happy/3.png",
+        "/assets/mascots/squishy/happy/4.png",
+        "/assets/mascots/squishy/happy/5.png",
+        "/assets/mascots/squishy/happy/6.png",
+        "/assets/mascots/squishy/happy/7.png"
+      ],
+      "celebrate": [
+        "/assets/mascots/squishy/celebrate/0.png",
+        "/assets/mascots/squishy/celebrate/1.png",
+        "/assets/mascots/squishy/celebrate/2.png",
+        "/assets/mascots/squishy/celebrate/3.png",
+        "/assets/mascots/squishy/celebrate/4.png",
+        "/assets/mascots/squishy/celebrate/5.png",
+        "/assets/mascots/squishy/celebrate/6.png",
+        "/assets/mascots/squishy/celebrate/7.png"
+      ],
+      "thinking": [
+        "/assets/mascots/squishy/thinking/0.png",
+        "/assets/mascots/squishy/thinking/1.png",
+        "/assets/mascots/squishy/thinking/2.png",
+        "/assets/mascots/squishy/thinking/3.png",
+        "/assets/mascots/squishy/thinking/4.png",
+        "/assets/mascots/squishy/thinking/5.png",
+        "/assets/mascots/squishy/thinking/6.png",
+        "/assets/mascots/squishy/thinking/7.png"
+      ],
+      "pointing": [
+        "/assets/mascots/squishy/pointing/0.png",
+        "/assets/mascots/squishy/pointing/1.png",
+        "/assets/mascots/squishy/pointing/2.png",
+        "/assets/mascots/squishy/pointing/3.png",
+        "/assets/mascots/squishy/pointing/4.png",
+        "/assets/mascots/squishy/pointing/5.png",
+        "/assets/mascots/squishy/pointing/6.png",
+        "/assets/mascots/squishy/pointing/7.png"
+      ],
+      "counting": [
+        "/assets/mascots/squishy/counting/0.png",
+        "/assets/mascots/squishy/counting/1.png",
+        "/assets/mascots/squishy/counting/2.png",
+        "/assets/mascots/squishy/counting/3.png",
+        "/assets/mascots/squishy/counting/4.png",
+        "/assets/mascots/squishy/counting/5.png",
+        "/assets/mascots/squishy/counting/6.png",
+        "/assets/mascots/squishy/counting/7.png"
+      ],
+      "idle": [
+        "/assets/mascots/squishy/idle/0.png",
+        "/assets/mascots/squishy/idle/0.png",
+        "/assets/mascots/squishy/idle/1.png",
+        "/assets/mascots/squishy/idle/1.png",
+        "/assets/mascots/squishy/idle/2.png",
+        "/assets/mascots/squishy/idle/2.png",
+        "/assets/mascots/squishy/idle/3.png",
+        "/assets/mascots/squishy/idle/3.png",
+        "/assets/mascots/squishy/idle/4.png",
+        "/assets/mascots/squishy/idle/4.png",
+        "/assets/mascots/squishy/idle/3.png",
+        "/assets/mascots/squishy/idle/3.png",
+        "/assets/mascots/squishy/idle/2.png",
+        "/assets/mascots/squishy/idle/2.png",
+        "/assets/mascots/squishy/idle/1.png",
+        "/assets/mascots/squishy/idle/1.png"
+      ]
     }
   },
   "letters": {

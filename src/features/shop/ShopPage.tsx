@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 import { BackButton, CoinBadge, Page } from '@/shared/components/ui';
 import { selectActiveChild, useProfileStore } from '@/features/onboarding/profileStore';
 import { useBalance, useEconomyStore } from '@/features/economy/economyStore';
@@ -6,9 +6,8 @@ import { useCompanion } from '@/features/companion/CompanionProvider';
 import { Mascot } from '@/features/companion/components/Mascot';
 import { FurnitureThumb } from '@/features/dollhouse/components/FurnitureThumb';
 import { celebrateAt } from '@/shared/fx/fx';
-import { furnitureCatalog, mascotCatalog, type CatalogItem } from './catalog';
+import { furnitureCatalog, type CatalogItem } from './catalog';
 
-type Tab = 'furniture' | 'mascot';
 const ERRORS: Record<string, string> = {
   insufficient_funds: 'Chưa đủ xu rồi, mình học thêm để có xu nhé!',
   already_owned: 'Bé đã có món này rồi!',
@@ -18,18 +17,17 @@ const ERRORS: Record<string, string> = {
 
 export default function ShopPage() {
   const child = useProfileStore(selectActiveChild)!;
-  const grantMascot = useProfileStore((s) => s.grantMascot);
   const coins = useBalance(child.id);
   const owned = useEconomyStore((s) => s.inventory[child.id] ?? []);
   const buy = useEconomyStore((s) => s.buy);
   const { emit } = useCompanion();
-  const [tab, setTab] = useState<Tab>('furniture');
   const [confirming, setConfirming] = useState<CatalogItem | null>(null);
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
   // One idempotency key per confirmation dialog: a double-tap on "Mua" can never charge twice.
   const idemKey = useRef<string>('');
 
-  const items = useMemo<CatalogItem[]>(() => (tab === 'furniture' ? furnitureCatalog.filter((f) => f.price > 0) : mascotCatalog), [tab]);
+  // companions are all unlocked, so the shop sells furniture only
+  const items: CatalogItem[] = furnitureCatalog.filter((f) => f.price > 0);
 
   const open = (item: CatalogItem) => {
     idemKey.current = `buy:${child.id}:${item.id}:${globalThis.crypto?.randomUUID?.() ?? Date.now()}`;
@@ -40,7 +38,6 @@ export default function ShopPage() {
     if (!confirming) return;
     const r = buy({ childId: child.id, itemId: confirming.id, idempotencyKey: idemKey.current });
     if (r.ok) {
-      if (confirming.kind === 'mascot') grantMascot(child.id, confirming.id);
       emit('ITEM_PURCHASED');
       celebrateAt(window.innerWidth / 2, window.innerHeight / 2);
       setMessage({ ok: true, text: `Bé đã mua ${confirming.name}!` });
@@ -54,10 +51,6 @@ export default function ShopPage() {
     <Page bg="clouds">
       <div className="topbar"><BackButton to="/home" /><h1 className="title">Cửa hàng</h1><CoinBadge amount={coins} /></div>
       <div className="page-center" style={{ maxWidth: 980 }}>
-        <div role="tablist" style={{ display: 'flex', gap: 12 }}>
-          <button role="tab" aria-selected={tab === 'furniture'} className={`btn ${tab === 'furniture' ? 'lilac' : 'ghost'}`} onClick={() => setTab('furniture')}>Nội thất</button>
-          <button role="tab" aria-selected={tab === 'mascot'} className={`btn ${tab === 'mascot' ? 'lilac' : 'ghost'}`} onClick={() => setTab('mascot')}>Bạn đồng hành</button>
-        </div>
         {message && <p role="status" className="card pop" style={{ fontWeight: 800, fontSize: 24, background: message.ok ? '#effaf5' : '#fff0f0' }}>{message.text}</p>}
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: 18, width: '100%' }}>
           {items.map((item) => {

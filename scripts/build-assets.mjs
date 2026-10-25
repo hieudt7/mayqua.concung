@@ -10,8 +10,8 @@ const M = join(ROOT, 'docs/craftpix-net-454346-free-kids-math-game-ui-kit-number
 const OUT = join(ROOT, 'public/assets');
 
 // only the folders this script owns (public/assets/kit and fonts are produced elsewhere)
-// the shiba mascot is built by scripts/build-shiba.py from other sources: keep its frames and its manifest entry
-const shibaManifest = (() => { try { return JSON.parse(readFileSync(join(ROOT, 'src/data/asset-manifest.json'), 'utf8')).mascots?.shiba; } catch { return undefined; } })();
+// the shiba and squishy mascots are built by scripts/build-shiba.py / build-squishy.py from other sources: keep their frames and manifest entries
+const extraMascots = (() => { try { const m = JSON.parse(readFileSync(join(ROOT, 'src/data/asset-manifest.json'), 'utf8')).mascots ?? {}; return { shiba: m.shiba, squishy: m.squishy }; } catch { return {}; } })();
 for (const d of ['letters', 'numbers', 'objects', 'ui', 'backgrounds']) rmSync(join(OUT, d), { recursive: true, force: true });
 for (const d of ['bunny', 'cat']) rmSync(join(OUT, 'mascots', d), { recursive: true, force: true });
 const slug = (s) => s.toLowerCase().replace(/\.[a-z]+$/, '').replace(/0$/, '').trim().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -119,7 +119,7 @@ manifest.notes.push('Kit only ships A–Z. Vietnamese letters Ă Â Đ Ê Ô Ơ 
 manifest.notes.push('License: CraftPix free license (https://craftpix.net/file-licenses/). Confirm terms with legal before release.');
 
 mkdirSync(join(ROOT, 'src/data'), { recursive: true });
-if (shibaManifest) manifest.mascots.shiba = shibaManifest;
+for (const [id, frames] of Object.entries(extraMascots)) if (frames) manifest.mascots[id] = frames;
 writeFileSync(join(ROOT, 'src/data/asset-manifest.json'), JSON.stringify(manifest, null, 2));
 const count = (o) => Object.keys(o).length;
 console.log(`mascots=${count(manifest.mascots)} letters=${count(manifest.letters)} numbers=${count(manifest.numbers)} objects=${count(manifest.objects)} ui=${count(manifest.ui)} backgrounds=${manifest.backgrounds.length}`);

@@ -82,7 +82,7 @@ export const furnitureCatalog: FurnitureItem[] = [
 export const mascotCatalog: MascotItem[] = [
   { kind: 'mascot', id: 'bunny', name: 'Bạn Thỏ', price: 50 },
   { kind: 'mascot', id: 'cat', name: 'Bạn Mèo', price: 50 },
-  { kind: 'mascot', id: 'shiba', name: 'Bạn Shiba', price: 50 },
+  { kind: 'mascot', id: 'squishy', name: 'Bạn Bánh Bao', price: 50 },
 ];
 
 export const catalog: CatalogItem[] = [...furnitureCatalog, ...mascotCatalog];

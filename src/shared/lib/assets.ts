@@ -1,8 +1,9 @@
 import manifest from '@/data/asset-manifest.json';
 
-export type MascotId = 'bunny' | 'cat' | 'shiba';
-export const MASCOT_IDS: readonly MascotId[] = ['bunny', 'cat', 'shiba'];
-export const MASCOT_NAMES: Record<MascotId, string> = { bunny: 'Bạn Thỏ', cat: 'Bạn Mèo', shiba: 'Bạn Shiba' };
+export type MascotId = 'bunny' | 'cat' | 'shiba' | 'squishy';
+// shiba is hidden for now (not offered anywhere); its id, name, voice and frames stay so a profile that already has it keeps working
+export const MASCOT_IDS: readonly MascotId[] = ['bunny', 'cat', 'squishy'];
+export const MASCOT_NAMES: Record<MascotId, string> = { bunny: 'Bạn Thỏ', cat: 'Bạn Mèo', shiba: 'Bạn Shiba', squishy: 'Bạn Bánh Bao' };
 export type SpriteState = 'idle' | 'happy' | 'celebrate' | 'thinking' | 'pointing' | 'counting' | 'sad' | 'jump';
 
 type Manifest = typeof manifest;

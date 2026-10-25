@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import type { ChildProfile, ParentSettings } from '@/shared/types';
-import type { MascotId } from '@/shared/lib/assets';
+import { MASCOT_IDS, type MascotId } from '@/shared/lib/assets';
 
 interface ProfileState {
   children: ChildProfile[];
@@ -30,7 +30,7 @@ export const useProfileStore = create<ProfileState>()(
           displayName: displayName.trim(),
           pronunciationHint: pronunciationHint?.trim() || undefined,
           activeMascot: mascot,
-          ownedMascots: [mascot],
+          ownedMascots: [...MASCOT_IDS], // every companion is unlocked, nothing to buy
           createdAt: new Date().toISOString(),
         };
         set((s) => ({ children: [...s.children, child], activeChildId: id }));
@@ -40,7 +40,7 @@ export const useProfileStore = create<ProfileState>()(
       grantMascot: (childId, mascot) =>
         set((s) => ({ children: s.children.map((c) => (c.id === childId && !c.ownedMascots.includes(mascot) ? { ...c, ownedMascots: [...c.ownedMascots, mascot] } : c)) })),
       setActiveMascot: (childId, mascot) =>
-        set((s) => ({ children: s.children.map((c) => (c.id === childId && c.ownedMascots.includes(mascot) ? { ...c, activeMascot: mascot } : c)) })),
+        set((s) => ({ children: s.children.map((c) => (c.id === childId && MASCOT_IDS.includes(mascot) ? { ...c, activeMascot: mascot } : c)) })),
       updateSettings: (patch) => set((s) => ({ settings: { ...s.settings, ...patch } })),
       deleteChild: (id) =>
         set((s) => {

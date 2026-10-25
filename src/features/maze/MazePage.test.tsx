@@ -40,6 +40,8 @@ const toLevel = (n: number) => {
   click('Bắt đầu');
 };
 const letterOnScreen = () => document.querySelector('.mz-card .big')!.getAttribute('aria-label')!.replace('Chữ ', '');
+// the lines the game itself says, as opposed to the random cheer at the house (some cheers also start with "Đúng rồi")
+const GAME_LINE = /^(Bé ơi, giúp chữ|Chào |Màn \d|Đúng rồi! Đây là chữ|Chưa đúng rồi)/;
 const garden = () => (window as unknown as { __maze: { map: number; houses: string[]; letter: string; width: number } }).__maze;
 const mockPicture = () => {
   const { width } = garden();
@@ -245,7 +247,7 @@ describe('MazePage', () => {
     let said = '';
     const letter = letterOnScreen();
     speak.mockImplementation((t: string, opts?: { onEnd?: () => void }) => {
-      if (!/giúp chữ|Chào|Màn|Đúng rồi|Chưa đúng/.test(t)) { said = t; finishPraise = opts?.onEnd; } else opts?.onEnd?.();
+      if (!GAME_LINE.test(t)) { said = t; finishPraise = opts?.onEnd; } else opts?.onEnd?.();
     });
     playRound();
     expect(said).not.toBe('');
@@ -262,7 +264,7 @@ describe('MazePage', () => {
   it('moves on after 10 s at most if the voice never finishes', () => {
     mount();
     toLevel(1);
-    speak.mockImplementation((t: string, opts?: { onEnd?: () => void }) => (/giúp chữ|Chào|Màn|Đúng rồi|Chưa đúng/.test(t) ? opts?.onEnd?.() : undefined));
+    speak.mockImplementation((t: string, opts?: { onEnd?: () => void }) => (GAME_LINE.test(t) ? opts?.onEnd?.() : undefined));
     playRound();
     tick(9900);
     expect(screen.queryByRole('status', { name: /đã về nhà/ })).not.toBeNull();

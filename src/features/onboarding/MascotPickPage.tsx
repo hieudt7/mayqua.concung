@@ -10,7 +10,7 @@ import { useViewport } from '@/shared/hooks/useViewport';
 const CHOICES: { id: MascotId; name: string; color: string }[] = [
   { id: 'bunny', name: 'Bạn Thỏ', color: 'var(--sky)' },
   { id: 'cat', name: 'Bạn Mèo', color: 'var(--peach)' },
-  { id: 'shiba', name: 'Bạn Shiba', color: 'var(--sun)' },
+  { id: 'squishy', name: 'Bạn Bánh Bao', color: 'var(--sun)' },
 ];
 
 export default function MascotPickPage() {

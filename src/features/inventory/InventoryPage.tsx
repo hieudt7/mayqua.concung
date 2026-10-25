@@ -15,7 +15,7 @@ export default function InventoryPage() {
   const placed = localHouseRepository.load(child.id)?.placements ?? [];
   const count = (id: string) => placed.filter((p) => p.furnitureId === id).length;
   const furniture = furnitureCatalog.filter((f) => owned.includes(f.id));
-  const mascots = mascotCatalog.filter((m) => owned.includes(m.id));
+  const mascots = mascotCatalog; // every companion is unlocked
 
   return (
     <Page bg="clouds">

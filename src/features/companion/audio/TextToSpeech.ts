@@ -21,7 +21,7 @@ function pickVoice(): SpeechSynthesisVoice | null {
 }
 
 /** Voice per mascot for the local VieNeu server (preset names from tools/tts). */
-export const DEFAULT_VOICES: Record<MascotId, string> = { bunny: 'Trúc Ly', cat: 'Thiện Minh', shiba: 'Thiện Minh' };
+export const DEFAULT_VOICES: Record<MascotId, string> = { bunny: 'Trúc Ly', cat: 'Thiện Minh', shiba: 'Thiện Minh', squishy: 'Trúc Ly' };
 /** Chosen in Parent → Cài đặt (stored in settings.voices); falls back to the defaults. */
 export const voiceFor = (mascot: MascotId) => useProfileStore.getState().settings.voices?.[mascot] ?? DEFAULT_VOICES[mascot];
 
