@@ -6,6 +6,7 @@ import { Mascot } from '@/features/companion/components/Mascot';
 import { FurnitureThumb } from '@/features/dollhouse/components/FurnitureThumb';
 import { localHouseRepository } from '@/features/dollhouse/services/housePersistence';
 import { furnitureCatalog, mascotCatalog } from '@/features/shop/catalog';
+import { isFeatureOn } from '@/shared/config/features';
 
 /** Ownership list. Furniture can be placed any number of times once owned (MVP rule); stowing never removes ownership. */
 export default function InventoryPage() {
@@ -40,7 +41,7 @@ export default function InventoryPage() {
             </div>
           ))}
         </div>
-        <button type="button" className="btn big lilac" onClick={() => nav('/dollhouse')}>Đặt đồ trong nhà</button>
+        {isFeatureOn('dollhouse') && <button type="button" className="btn big lilac" onClick={() => nav('/dollhouse')}>Đặt đồ trong nhà</button>}
       </div>
     </Page>
   );

@@ -1,8 +1,9 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, type ReactNode } from 'react';
 import { createBrowserRouter, Navigate, Outlet, RouterProvider, useParams } from 'react-router-dom';
 import { miniById } from '@/features/minigames/registry';
 import { CompanionProvider } from '@/features/companion/CompanionProvider';
 import { UnitProvider } from '@/shared/hooks/UnitContext';
+import { isFeatureOn, type Feature } from '@/shared/config/features';
 import { selectActiveChild, useProfileStore } from '@/features/onboarding/profileStore';
 
 const MascotPickPage = lazy(() => import('@/features/onboarding/MascotPickPage'));
@@ -29,6 +30,9 @@ const MascotMazePage = lazy(() => import('@/features/mascotmaze/MascotMazePage')
 const XepMeoPage = lazy(() => import('@/features/xepmeo/XepMeoPage'));
 const BunnyRacePage = lazy(() => import('@/features/bunnyrace/BunnyRacePage'));
 const DollhousePage = lazy(() => import('@/features/dollhouse/DollhousePage'));
+
+/** The page while its feature flag is on; otherwise back to the games list. */
+const flagged = (f: Feature, page: ReactNode) => (isFeatureOn(f) ? page : <Navigate to="/games" replace />);
 
 function RequireChild() {
   const child = useProfileStore(selectActiveChild);
@@ -58,16 +62,16 @@ const router = createBrowserRouter([
       { path: '/games', element: <GamesHub /> },
       { path: '/creative/coloring', element: <ColoringGallery /> },
       { path: '/creative/coloring/:pageId', element: <ColoringEditor /> },
-      { path: '/creative/nails', element: <NailSalon /> },
+      { path: '/creative/nails', element: flagged('nails', <NailSalon />) },
       { path: '/creative/album', element: <Album /> },
-      { path: '/creative/statue', element: <Navigate to="/creative/statue/dragon" replace /> },
-      { path: '/creative/statue/:statueId', element: <StatueStudio /> },
+      { path: '/creative/statue', element: flagged('statue', <Navigate to="/creative/statue/dragon" replace />) },
+      { path: '/creative/statue/:statueId', element: flagged('statue', <StatueStudio />) },
       { path: '/games/bunny-race', element: <BunnyRacePage /> },
       { path: '/games/maze', element: <MazePage /> },
       { path: '/games/mascot-maze', element: <MascotMazePage /> },
       { path: '/games/xep-meo', element: <XepMeoPage /> },
       { path: '/games/:gameId', element: <LegacyGameRedirect /> },
-      { path: '/dollhouse', element: <DollhousePage /> },
+      { path: '/dollhouse', element: flagged('dollhouse', <DollhousePage />) },
       { path: '/shop', element: <ShopPage /> },
       { path: '/inventory', element: <InventoryPage /> },
       { path: '/mascots', element: <MascotsPage /> },
