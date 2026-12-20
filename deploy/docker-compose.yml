@@ -1,0 +1,21 @@
+# KidsLand (Mayqua Concung) trên VPS dùng chung. Thư mục trên máy chủ: /opt/kidsland.
+# web: Caddy phục vụ bản build tĩnh (site/) và chuyển /tts/* sang VieNeu-TTS (vieneu-tts:8000), tự gắn khoá API.
+# Proxy chung (/opt/proxy) giữ cổng 80/443 và trỏ kidsland.csolution.com.vn vào kidsland-web:80 qua mạng "proxy".
+services:
+  web:
+    image: caddy:2-alpine
+    container_name: kidsland-web
+    restart: unless-stopped
+    env_file: .env # VIENEU_API_KEY, chép từ /opt/vieneu-tts/.env trên chính VPS; quyền 600, không commit
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./site:/srv:ro
+    networks: [proxy]
+    mem_limit: 64m
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+networks:
+  proxy:
+    external: true

@@ -4,10 +4,10 @@ import { NarratorVoiceSelect, VoiceSelect } from './VoiceSelect';
 import { useProfileStore } from '@/features/onboarding/profileStore';
 import { LAB_VOICES } from '../audio/VoiceLabPage';
 
-vi.mock('../audio/TextToSpeech', () => ({ speak: vi.fn(), DEFAULT_VOICES: { bunny: 'Trúc Ly', cat: 'Thiện Minh' } }));
+vi.mock('../audio/TextToSpeech', async (orig) => ({ ...(await orig<typeof import('../audio/TextToSpeech')>()), speak: vi.fn(), DEFAULT_VOICES: { bunny: 'Trúc Ly', cat: 'Thiện Minh' } }));
 
 beforeEach(() => {
-  vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ ok: true, voices: LAB_VOICES.map((v) => v.name) }))));
+  vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ object: 'list', data: LAB_VOICES.map((v) => ({ id: v.name })) }))));
   useProfileStore.setState({ settings: { soundOn: true, micEnabled: false, aiEnabled: false, weatherOn: false } });
 });
 afterEach(() => {
@@ -44,7 +44,7 @@ describe('VoiceSelect', () => {
   it('says how to start the server when it cannot be reached', async () => {
     vi.stubGlobal('fetch', vi.fn(async () => Promise.reject(new Error('down'))));
     render(<VoiceSelect mascot="cat" name="Bi" />);
-    expect(await screen.findByText(/npm run tts/)).toBeTruthy();
+    expect(await screen.findByText('npm run tts:vps')).toBeTruthy();
   });
 });
 

@@ -42,8 +42,8 @@ describe('VoiceLabPage', () => {
     fireEvent.click(screen.getByRole('button', { name: '🔊 Nghe Thiện Minh' }));
     await waitFor(() => expect(plays).toHaveBeenCalled());
     const [url, init] = fetchMock.mock.calls[0] as unknown as [string, RequestInit];
-    expect(url).toBe('/tts/speak');
-    expect(JSON.parse(String(init.body))).toEqual({ text: LAB_TEXT, voice: 'Thiện Minh' });
+    expect(url).toBe('/tts/v1/audio/speech');
+    expect(JSON.parse(String(init.body))).toMatchObject({ input: LAB_TEXT, voice: 'Thiện Minh', response_format: 'wav' });
   });
 
   it('says how to start the server when it cannot be reached', async () => {

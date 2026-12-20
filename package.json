@@ -10,7 +10,9 @@
     "test": "vitest run",
     "assets": "node scripts/build-assets.mjs",
     "questions": "node scripts/generate-questions.ts",
-    "tts": "sh tools/tts/run-server.sh"
+    "tts": "sh tools/tts/run-server.sh",
+    "tts:vps": "sh scripts/tts-vps.sh",
+    "deploy": "sh deploy/deploy.sh"
   },
   "dependencies": {
     "@fontsource/baloo-2": "^5.3.0",

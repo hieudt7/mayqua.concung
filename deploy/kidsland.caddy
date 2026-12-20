@@ -1,0 +1,10 @@
+# KidsLand / Mayqua Concung (/opt/kidsland). Chép vào /opt/proxy/sites/ trên VPS dùng chung.
+kidsland.csolution.com.vn {
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+	reverse_proxy kidsland-web:80
+}

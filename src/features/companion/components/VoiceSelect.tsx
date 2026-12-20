@@ -1,15 +1,15 @@
 import { useEffect, useState } from 'react';
 import { useProfileStore } from '@/features/onboarding/profileStore';
-import { DEFAULT_VOICES, speak } from '../audio/TextToSpeech';
+import { DEFAULT_VOICES, fetchServerVoices, speak } from '../audio/TextToSpeech';
 import { COMPANION_VOICES, DEFAULT_NARRATOR, NARRATOR_VOICES, REGIONS, groupVoices, type Gender, type Region, type VoiceOption } from '../audio/voices';
 import { MASCOT_NAMES, type MascotId } from '@/shared/lib/assets';
 import { SPEECH, fill } from '@/features/companion/speech';
 
-/** Voices the local TTS server really has (`npm run tts`); null while loading, [] when it cannot be reached. */
+/** Voices the TTS server really has; null while loading, [] when it cannot be reached. */
 function useServerVoices() {
   const [voices, setVoices] = useState<string[] | null>(null);
   useEffect(() => {
-    fetch('/tts/health').then((r) => r.json()).then((j) => setVoices(j.voices as string[])).catch(() => setVoices([]));
+    fetchServerVoices().then(setVoices, () => setVoices([]));
   }, []);
   return voices;
 }
@@ -40,7 +40,7 @@ export function VoiceSelect({ mascot, name }: { mascot: MascotId; name: string }
   const voices = useServerVoices();
   const label = MASCOT_NAMES[mascot];
   if (voices === null) return <p className="subtitle">Đang tải danh sách giọng…</p>;
-  if (voices.length === 0) return <p className="subtitle">Chưa kết nối server giọng nói — chạy <code>npm run tts</code> để chọn giọng.</p>;
+  if (voices.length === 0) return <p className="subtitle">Chưa kết nối server giọng nói — chạy <code>npm run tts:vps</code> (hoặc <code>npm run tts</code>) để chọn giọng.</p>;
   const cur = settings.voices?.[mascot] ?? DEFAULT_VOICES[mascot];
   return (
     <div style={rowStyle}>
@@ -59,7 +59,7 @@ export function MascotVoicePicker({ mascot }: { mascot: MascotId }) {
   const { settings, updateSettings } = useProfileStore();
   const voices = useServerVoices();
   if (voices === null) return <p className="subtitle">Đang tải danh sách giọng…</p>;
-  if (voices.length === 0) return <p className="subtitle">Chưa kết nối server giọng nói — chạy <code>npm run tts</code> để chọn giọng.</p>;
+  if (voices.length === 0) return <p className="subtitle">Chưa kết nối server giọng nói — chạy <code>npm run tts:vps</code> (hoặc <code>npm run tts</code>) để chọn giọng.</p>;
   const label = MASCOT_NAMES[mascot];
   const cur = settings.voices?.[mascot] ?? DEFAULT_VOICES[mascot];
   const curOption = COMPANION_VOICES.find((v) => v.name === cur) ?? COMPANION_VOICES[0];
@@ -98,7 +98,7 @@ export function NarratorVoiceSelect() {
   const { settings, updateSettings } = useProfileStore();
   const voices = useServerVoices();
   if (voices === null) return <p className="subtitle">Đang tải danh sách giọng…</p>;
-  if (voices.length === 0) return <p className="subtitle">Chưa kết nối server giọng nói — chạy <code>npm run tts</code> để chọn giọng.</p>;
+  if (voices.length === 0) return <p className="subtitle">Chưa kết nối server giọng nói — chạy <code>npm run tts:vps</code> (hoặc <code>npm run tts</code>) để chọn giọng.</p>;
   const cur = settings.narratorVoice ?? DEFAULT_NARRATOR;
   return (
     <div style={rowStyle}>

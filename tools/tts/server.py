@@ -1,5 +1,6 @@
 """Local Vietnamese TTS for the web app (VieNeu-TTS v3 Turbo, CPU/ONNX). Binds to 127.0.0.1 only.
 Run: tools/tts/run-server.sh   → POST /speak {"text": "...", "voice": "Trúc Ly"} returns audio/wav.
+Also serves the same OpenAI-style routes as the VPS service (POST /v1/audio/speech, GET /v1/voices), which the app uses.
 Results are cached on disk by (voice, text), so repeated lines are instant."""
 import hashlib, io, pathlib, threading
 import soundfile as sf
@@ -33,6 +34,22 @@ class Req(BaseModel):
 @app.get("/health")
 def health():
     return {"ok": True, "voices": sorted(VOICES)}
+
+class SpeechReq(BaseModel):
+    input: str
+    voice: str = "Trúc Ly"
+    response_format: str = "wav"
+    sample_rate: int | None = None  # accepted for compatibility; the local server returns its native rate
+
+@app.get("/v1/voices")
+def voices():
+    return {"object": "list", "data": [{"id": v} for v in sorted(VOICES)]}
+
+@app.post("/v1/audio/speech")
+def speech(r: SpeechReq):
+    if r.response_format != "wav":
+        raise HTTPException(400, "only wav is supported")
+    return speak(Req(text=r.input, voice=r.voice))
 
 @app.post("/speak")
 def speak(r: Req):

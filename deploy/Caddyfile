@@ -1,0 +1,51 @@
+# Caddy bên trong container kidsland-web: chỉ nghe HTTP nội bộ, HTTPS do proxy chung lo.
+{
+	auto_https off
+	admin off
+}
+
+:80 {
+	encode zstd gzip
+
+	# Giọng đọc: chỉ mở đúng hai đường app dùng. Các đường khác của VieNeu (nhất là POST /v1/voices = clone giọng) bị chặn.
+	@ttsVoices {
+		method GET
+		path /tts/v1/voices
+	}
+	@ttsSpeech {
+		method POST
+		path /tts/v1/audio/speech
+	}
+	handle @ttsVoices {
+		uri strip_prefix /tts
+		reverse_proxy vieneu-tts:8000 {
+			header_up Authorization "Bearer {env.VIENEU_API_KEY}"
+		}
+	}
+	handle @ttsSpeech {
+		# App gửi từng câu ≤ 300 ký tự; 4 KB là đủ và chặn văn bản dài làm nghẽn server dùng chung.
+		request_body {
+			max_size 4KB
+		}
+		uri strip_prefix /tts
+		reverse_proxy vieneu-tts:8000 {
+			header_up Authorization "Bearer {env.VIENEU_API_KEY}"
+		}
+	}
+	handle /tts/* {
+		respond 404
+	}
+
+	# File JS/CSS do Vite build có mã băm trong tên: cache lâu. Ảnh trong public/assets không có mã băm nên không đánh dấu immutable.
+	@hashed path_regexp ^/assets/[^/]+-[A-Za-z0-9_-]{8}\.(js|css)$
+	header @hashed Cache-Control "public, max-age=31536000, immutable"
+	@html path / /index.html
+	header @html Cache-Control "no-cache"
+
+	handle {
+		root * /srv
+		# SPA (createBrowserRouter): đường dẫn không phải file thì trả index.html.
+		try_files {path} /index.html
+		file_server
+	}
+}
