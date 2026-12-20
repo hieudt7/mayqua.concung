@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { CoinBadge } from '@/shared/components/ui';
 import { FitBox } from '@/shared/components/FitBox';
 import { confettiRain } from '@/shared/fx/fx';
-import { selectActiveChild, useProfileStore } from '@/features/onboarding/profileStore';
+import { selectActiveChild, selectRegion, useProfileStore } from '@/features/onboarding/profileStore';
 import { useBalance } from '@/features/economy/economyStore';
 import { useCompanion } from '@/features/companion/CompanionProvider';
 import { lineFor } from '@/features/companion/lines';
@@ -184,7 +184,8 @@ function Race({ age, soundOn, onAgain, onLeave }: { age: AgeId; soundOn: boolean
   const child = useProfileStore(selectActiveChild)!;
   const coins = useBalance(child.id);
   const { say, silence, childName } = useCompanion();
-  const [race, dispatch] = useReducer(raceReducer, age, (a) => startRace(pickRaceQuestions(a)));
+  const region = useProfileStore(selectRegion);
+  const [race, dispatch] = useReducer(raceReducer, age, (a) => startRace(pickRaceQuestions(a, Math.random, undefined, RACE_LENGTH, region)));
   const { phase, index, questions } = race;
   const q = questions[index];
   const [gain, setGain] = useState<number | null>(null);

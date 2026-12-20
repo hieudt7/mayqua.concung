@@ -173,8 +173,8 @@
     "type": "COUNT_OBJECTS",
     "skillId": "math.count",
     "difficulty": 2,
-    "prompt": "Có bao nhiêu con heo?",
-    "voicePrompt": "Bé hãy đếm xem có bao nhiêu con heo nhé!",
+    "prompt": "Có bao nhiêu con lợn?",
+    "voicePrompt": "Bé hãy đếm xem có bao nhiêu con lợn nhé!",
     "assetIds": [
       "object:pig"
     ],
@@ -189,10 +189,10 @@
     },
     "answer": 7,
     "hints": [
-      "Chạm vào từng con heo để đếm, mỗi lần một cái.",
+      "Chạm vào từng con lợn để đếm, mỗi lần một cái.",
       "Đếm từng cái một: một, hai, ba, bốn, năm, sáu, bảy."
     ],
-    "explanation": "Có 7 con heo. Số 7 đọc là bảy.",
+    "explanation": "Có 7 con lợn. Số 7 đọc là bảy.",
     "rewardCoins": 5
   },
   {
@@ -2721,7 +2721,7 @@
     "skillId": "math.compare",
     "difficulty": 3,
     "prompt": "Bên nào ít hơn?",
-    "voicePrompt": "Bên nào có ít con heo hơn? Bé chạm vào nhé!",
+    "voicePrompt": "Bên nào có ít con lợn hơn? Bé chạm vào nhé!",
     "assetIds": [
       "object:pig"
     ],
@@ -3661,7 +3661,7 @@
     "skillId": "math.subtract",
     "difficulty": 2,
     "prompt": "8 − 3 = ?",
-    "voicePrompt": "Có tám con heo, bớt đi ba con heo. Còn lại bao nhiêu con heo?",
+    "voicePrompt": "Có tám con lợn, bớt đi ba con lợn. Còn lại bao nhiêu con lợn?",
     "assetIds": [
       "object:pig"
     ],

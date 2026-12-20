@@ -1,4 +1,5 @@
-import { useRef, useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
+import { selectRegion, useProfileStore } from '@/features/onboarding/profileStore';
 import { ring, shake } from '@/shared/fx/fx';
 import { speak, voiceFor } from '@/features/companion/audio/TextToSpeech';
 import { useCompanion } from '@/features/companion/CompanionProvider';
@@ -12,11 +13,12 @@ import { miniById } from '../registry';
 import { SPEECH } from '@/features/companion/speech';
 
 const def = miniById('match-letters')!;
-const make = (r: () => number) => makeMatchLetters(r);
 // the dotted connector in the design: #6a50b4, 4.79px, dash 6.81 9.53, round caps
 const LINE = { stroke: '#6a50b4', strokeWidth: 4.79, strokeDasharray: '6.81 9.53', strokeLinecap: 'round' as const, fill: 'none' };
 
 export default function MatchLetters() {
+  const region = useProfileStore(selectRegion);
+  const make = useCallback((r: () => number) => makeMatchLetters(r, 6, region), [region]);
   const game = useMiniGame<MatchLettersRound>(def.id, make);
   return (
     <MiniFrame2 gameId={def.id} def={def} game={game} voicePrompt={SPEECH.minigames["match-letters"]}>

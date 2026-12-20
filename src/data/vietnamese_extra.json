@@ -1,0 +1,1275 @@
+[
+  {
+    "id": "vx-001",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Từ này bắt đầu bằng chữ ghép nào?",
+    "voicePrompt": "Đây là chó. Từ chó bắt đầu bằng chữ ghép nào?",
+    "assetIds": [
+      "object:dog"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "dog"
+      },
+      "options": [
+        {
+          "id": "D:ph",
+          "item": {
+            "kind": "text",
+            "value": "ph"
+          }
+        },
+        {
+          "id": "D:ch",
+          "item": {
+            "kind": "text",
+            "value": "ch"
+          }
+        },
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        }
+      ]
+    },
+    "answer": "D:ch",
+    "hints": [
+      "Đọc to \"chó\" và nghe âm đầu tiên.",
+      "Âm đầu của \"chó\" đọc là \"chờ\", viết bằng hai chữ cái."
+    ],
+    "explanation": "\"chó\" bắt đầu bằng chữ ghép ch, đọc là chờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-002",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Từ này bắt đầu bằng chữ ghép nào?",
+    "voicePrompt": "Đây là chim. Từ chim bắt đầu bằng chữ ghép nào?",
+    "assetIds": [
+      "object:bird"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "bird"
+      },
+      "options": [
+        {
+          "id": "D:ch",
+          "item": {
+            "kind": "text",
+            "value": "ch"
+          }
+        },
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        },
+        {
+          "id": "D:ng",
+          "item": {
+            "kind": "text",
+            "value": "ng"
+          }
+        }
+      ]
+    },
+    "answer": "D:ch",
+    "hints": [
+      "Đọc to \"chim\" và nghe âm đầu tiên.",
+      "Âm đầu của \"chim\" đọc là \"chờ\", viết bằng hai chữ cái."
+    ],
+    "explanation": "\"chim\" bắt đầu bằng chữ ghép ch, đọc là chờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-003",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Từ này bắt đầu bằng chữ ghép nào?",
+    "voicePrompt": "Đây là chanh. Từ chanh bắt đầu bằng chữ ghép nào?",
+    "assetIds": [
+      "object:lemon"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "lemon"
+      },
+      "options": [
+        {
+          "id": "D:ph",
+          "item": {
+            "kind": "text",
+            "value": "ph"
+          }
+        },
+        {
+          "id": "D:ch",
+          "item": {
+            "kind": "text",
+            "value": "ch"
+          }
+        },
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        }
+      ]
+    },
+    "answer": "D:ch",
+    "hints": [
+      "Đọc to \"chanh\" và nghe âm đầu tiên.",
+      "Âm đầu của \"chanh\" đọc là \"chờ\", viết bằng hai chữ cái."
+    ],
+    "explanation": "\"chanh\" bắt đầu bằng chữ ghép ch, đọc là chờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-004",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Từ này bắt đầu bằng chữ ghép nào?",
+    "voicePrompt": "Đây là chuối. Từ chuối bắt đầu bằng chữ ghép nào?",
+    "assetIds": [
+      "object:banana"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "banana"
+      },
+      "options": [
+        {
+          "id": "D:ph",
+          "item": {
+            "kind": "text",
+            "value": "ph"
+          }
+        },
+        {
+          "id": "D:ch",
+          "item": {
+            "kind": "text",
+            "value": "ch"
+          }
+        },
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        }
+      ]
+    },
+    "answer": "D:ch",
+    "hints": [
+      "Đọc to \"chuối\" và nghe âm đầu tiên.",
+      "Âm đầu của \"chuối\" đọc là \"chờ\", viết bằng hai chữ cái."
+    ],
+    "explanation": "\"chuối\" bắt đầu bằng chữ ghép ch, đọc là chờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-005",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Từ này bắt đầu bằng chữ ghép nào?",
+    "voicePrompt": "Đây là khỉ. Từ khỉ bắt đầu bằng chữ ghép nào?",
+    "assetIds": [
+      "object:monkey"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "monkey"
+      },
+      "options": [
+        {
+          "id": "D:gi",
+          "item": {
+            "kind": "text",
+            "value": "gi"
+          }
+        },
+        {
+          "id": "D:ph",
+          "item": {
+            "kind": "text",
+            "value": "ph"
+          }
+        },
+        {
+          "id": "D:kh",
+          "item": {
+            "kind": "text",
+            "value": "kh"
+          }
+        }
+      ]
+    },
+    "answer": "D:kh",
+    "hints": [
+      "Đọc to \"khỉ\" và nghe âm đầu tiên.",
+      "Âm đầu của \"khỉ\" đọc là \"khờ\", viết bằng hai chữ cái."
+    ],
+    "explanation": "\"khỉ\" bắt đầu bằng chữ ghép kh, đọc là khờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-006",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Từ này bắt đầu bằng chữ ghép nào?",
+    "voicePrompt": "Đây là thỏ. Từ thỏ bắt đầu bằng chữ ghép nào?",
+    "assetIds": [
+      "object:rabbit"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "rabbit"
+      },
+      "options": [
+        {
+          "id": "D:ng",
+          "item": {
+            "kind": "text",
+            "value": "ng"
+          }
+        },
+        {
+          "id": "D:nh",
+          "item": {
+            "kind": "text",
+            "value": "nh"
+          }
+        },
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        }
+      ]
+    },
+    "answer": "D:th",
+    "hints": [
+      "Đọc to \"thỏ\" và nghe âm đầu tiên.",
+      "Âm đầu của \"thỏ\" đọc là \"thờ\", viết bằng hai chữ cái."
+    ],
+    "explanation": "\"thỏ\" bắt đầu bằng chữ ghép th, đọc là thờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-007",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Từ này bắt đầu bằng chữ ghép nào?",
+    "voicePrompt": "Đây là thuyền. Từ thuyền bắt đầu bằng chữ ghép nào?",
+    "assetIds": [
+      "object:yacht"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "yacht"
+      },
+      "options": [
+        {
+          "id": "D:ng",
+          "item": {
+            "kind": "text",
+            "value": "ng"
+          }
+        },
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        },
+        {
+          "id": "D:gi",
+          "item": {
+            "kind": "text",
+            "value": "gi"
+          }
+        }
+      ]
+    },
+    "answer": "D:th",
+    "hints": [
+      "Đọc to \"thuyền\" và nghe âm đầu tiên.",
+      "Âm đầu của \"thuyền\" đọc là \"thờ\", viết bằng hai chữ cái."
+    ],
+    "explanation": "\"thuyền\" bắt đầu bằng chữ ghép th, đọc là thờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-008",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Từ này bắt đầu bằng chữ ghép nào?",
+    "voicePrompt": "Đây là nho. Từ nho bắt đầu bằng chữ ghép nào?",
+    "assetIds": [
+      "object:grape"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "grape"
+      },
+      "options": [
+        {
+          "id": "D:nh",
+          "item": {
+            "kind": "text",
+            "value": "nh"
+          }
+        },
+        {
+          "id": "D:ph",
+          "item": {
+            "kind": "text",
+            "value": "ph"
+          }
+        },
+        {
+          "id": "D:kh",
+          "item": {
+            "kind": "text",
+            "value": "kh"
+          }
+        }
+      ]
+    },
+    "answer": "D:nh",
+    "hints": [
+      "Đọc to \"nho\" và nghe âm đầu tiên.",
+      "Âm đầu của \"nho\" đọc là \"nhờ\", viết bằng hai chữ cái."
+    ],
+    "explanation": "\"nho\" bắt đầu bằng chữ ghép nh, đọc là nhờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-009",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Từ này bắt đầu bằng chữ ghép nào?",
+    "voicePrompt": "Đây là nhà. Từ nhà bắt đầu bằng chữ ghép nào?",
+    "assetIds": [
+      "object:house"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "house"
+      },
+      "options": [
+        {
+          "id": "D:nh",
+          "item": {
+            "kind": "text",
+            "value": "nh"
+          }
+        },
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        },
+        {
+          "id": "D:kh",
+          "item": {
+            "kind": "text",
+            "value": "kh"
+          }
+        }
+      ]
+    },
+    "answer": "D:nh",
+    "hints": [
+      "Đọc to \"nhà\" và nghe âm đầu tiên.",
+      "Âm đầu của \"nhà\" đọc là \"nhờ\", viết bằng hai chữ cái."
+    ],
+    "explanation": "\"nhà\" bắt đầu bằng chữ ghép nh, đọc là nhờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-010",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Từ này bắt đầu bằng chữ ghép nào?",
+    "voicePrompt": "Đây là trứng. Từ trứng bắt đầu bằng chữ ghép nào?",
+    "assetIds": [
+      "object:egg"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "egg"
+      },
+      "options": [
+        {
+          "id": "D:tr",
+          "item": {
+            "kind": "text",
+            "value": "tr"
+          }
+        },
+        {
+          "id": "D:nh",
+          "item": {
+            "kind": "text",
+            "value": "nh"
+          }
+        },
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        }
+      ]
+    },
+    "answer": "D:tr",
+    "hints": [
+      "Đọc to \"trứng\" và nghe âm đầu tiên.",
+      "Âm đầu của \"trứng\" đọc là \"trờ\", viết bằng hai chữ cái."
+    ],
+    "explanation": "\"trứng\" bắt đầu bằng chữ ghép tr, đọc là trờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-011",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Từ này bắt đầu bằng chữ ghép nào?",
+    "voicePrompt": "Đây là trống. Từ trống bắt đầu bằng chữ ghép nào?",
+    "assetIds": [
+      "object:drum"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "drum"
+      },
+      "options": [
+        {
+          "id": "D:kh",
+          "item": {
+            "kind": "text",
+            "value": "kh"
+          }
+        },
+        {
+          "id": "D:ng",
+          "item": {
+            "kind": "text",
+            "value": "ng"
+          }
+        },
+        {
+          "id": "D:tr",
+          "item": {
+            "kind": "text",
+            "value": "tr"
+          }
+        }
+      ]
+    },
+    "answer": "D:tr",
+    "hints": [
+      "Đọc to \"trống\" và nghe âm đầu tiên.",
+      "Âm đầu của \"trống\" đọc là \"trờ\", viết bằng hai chữ cái."
+    ],
+    "explanation": "\"trống\" bắt đầu bằng chữ ghép tr, đọc là trờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-012",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Từ này bắt đầu bằng chữ ghép nào?",
+    "voicePrompt": "Đây là ngựa. Từ ngựa bắt đầu bằng chữ ghép nào?",
+    "assetIds": [
+      "object:rocking-horse"
+    ],
+    "payload": {
+      "stimulus": {
+        "kind": "object",
+        "value": "rocking-horse"
+      },
+      "options": [
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        },
+        {
+          "id": "D:tr",
+          "item": {
+            "kind": "text",
+            "value": "tr"
+          }
+        },
+        {
+          "id": "D:ng",
+          "item": {
+            "kind": "text",
+            "value": "ng"
+          }
+        }
+      ]
+    },
+    "answer": "D:ng",
+    "hints": [
+      "Đọc to \"ngựa\" và nghe âm đầu tiên.",
+      "Âm đầu của \"ngựa\" đọc là \"ngờ\", viết bằng hai chữ cái."
+    ],
+    "explanation": "\"ngựa\" bắt đầu bằng chữ ghép ng, đọc là ngờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-013",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Nghe và chọn chữ ghép",
+    "voicePrompt": "Bé hãy chọn chữ ghép chờ.",
+    "assetIds": [],
+    "payload": {
+      "options": [
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        },
+        {
+          "id": "D:ch",
+          "item": {
+            "kind": "text",
+            "value": "ch"
+          }
+        },
+        {
+          "id": "D:kh",
+          "item": {
+            "kind": "text",
+            "value": "kh"
+          }
+        }
+      ]
+    },
+    "answer": "D:ch",
+    "hints": [
+      "Nghe lại thật kỹ nhé.",
+      "Chữ ghép được viết bằng hai chữ cái đứng cạnh nhau."
+    ],
+    "explanation": "Chữ ghép ch đọc là chờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-014",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Nghe và chọn chữ ghép",
+    "voicePrompt": "Bé hãy chọn chữ ghép khờ.",
+    "assetIds": [],
+    "payload": {
+      "options": [
+        {
+          "id": "D:kh",
+          "item": {
+            "kind": "text",
+            "value": "kh"
+          }
+        },
+        {
+          "id": "D:ng",
+          "item": {
+            "kind": "text",
+            "value": "ng"
+          }
+        },
+        {
+          "id": "D:ch",
+          "item": {
+            "kind": "text",
+            "value": "ch"
+          }
+        }
+      ]
+    },
+    "answer": "D:kh",
+    "hints": [
+      "Nghe lại thật kỹ nhé.",
+      "Chữ ghép được viết bằng hai chữ cái đứng cạnh nhau."
+    ],
+    "explanation": "Chữ ghép kh đọc là khờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-015",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Nghe và chọn chữ ghép",
+    "voicePrompt": "Bé hãy chọn chữ ghép thờ.",
+    "assetIds": [],
+    "payload": {
+      "options": [
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        },
+        {
+          "id": "D:ch",
+          "item": {
+            "kind": "text",
+            "value": "ch"
+          }
+        },
+        {
+          "id": "D:ng",
+          "item": {
+            "kind": "text",
+            "value": "ng"
+          }
+        }
+      ]
+    },
+    "answer": "D:th",
+    "hints": [
+      "Nghe lại thật kỹ nhé.",
+      "Chữ ghép được viết bằng hai chữ cái đứng cạnh nhau."
+    ],
+    "explanation": "Chữ ghép th đọc là thờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-016",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Nghe và chọn chữ ghép",
+    "voicePrompt": "Bé hãy chọn chữ ghép nhờ.",
+    "assetIds": [],
+    "payload": {
+      "options": [
+        {
+          "id": "D:tr",
+          "item": {
+            "kind": "text",
+            "value": "tr"
+          }
+        },
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        },
+        {
+          "id": "D:nh",
+          "item": {
+            "kind": "text",
+            "value": "nh"
+          }
+        }
+      ]
+    },
+    "answer": "D:nh",
+    "hints": [
+      "Nghe lại thật kỹ nhé.",
+      "Chữ ghép được viết bằng hai chữ cái đứng cạnh nhau."
+    ],
+    "explanation": "Chữ ghép nh đọc là nhờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-017",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Nghe và chọn chữ ghép",
+    "voicePrompt": "Bé hãy chọn chữ ghép trờ.",
+    "assetIds": [],
+    "payload": {
+      "options": [
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        },
+        {
+          "id": "D:ph",
+          "item": {
+            "kind": "text",
+            "value": "ph"
+          }
+        },
+        {
+          "id": "D:tr",
+          "item": {
+            "kind": "text",
+            "value": "tr"
+          }
+        }
+      ]
+    },
+    "answer": "D:tr",
+    "hints": [
+      "Nghe lại thật kỹ nhé.",
+      "Chữ ghép được viết bằng hai chữ cái đứng cạnh nhau."
+    ],
+    "explanation": "Chữ ghép tr đọc là trờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-018",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Nghe và chọn chữ ghép",
+    "voicePrompt": "Bé hãy chọn chữ ghép ngờ.",
+    "assetIds": [],
+    "payload": {
+      "options": [
+        {
+          "id": "D:kh",
+          "item": {
+            "kind": "text",
+            "value": "kh"
+          }
+        },
+        {
+          "id": "D:ng",
+          "item": {
+            "kind": "text",
+            "value": "ng"
+          }
+        },
+        {
+          "id": "D:tr",
+          "item": {
+            "kind": "text",
+            "value": "tr"
+          }
+        }
+      ]
+    },
+    "answer": "D:ng",
+    "hints": [
+      "Nghe lại thật kỹ nhé.",
+      "Chữ ghép được viết bằng hai chữ cái đứng cạnh nhau."
+    ],
+    "explanation": "Chữ ghép ng đọc là ngờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-019",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Nghe và chọn chữ ghép",
+    "voicePrompt": "Bé hãy chọn chữ ghép giờ.",
+    "assetIds": [],
+    "payload": {
+      "options": [
+        {
+          "id": "D:gi",
+          "item": {
+            "kind": "text",
+            "value": "gi"
+          }
+        },
+        {
+          "id": "D:ch",
+          "item": {
+            "kind": "text",
+            "value": "ch"
+          }
+        },
+        {
+          "id": "D:kh",
+          "item": {
+            "kind": "text",
+            "value": "kh"
+          }
+        }
+      ]
+    },
+    "answer": "D:gi",
+    "hints": [
+      "Nghe lại thật kỹ nhé.",
+      "Chữ ghép được viết bằng hai chữ cái đứng cạnh nhau."
+    ],
+    "explanation": "Chữ ghép gi đọc là giờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-020",
+    "subject": "vietnamese",
+    "type": "SELECT_ANSWER",
+    "skillId": "vi.digraph",
+    "difficulty": 3,
+    "prompt": "Nghe và chọn chữ ghép",
+    "voicePrompt": "Bé hãy chọn chữ ghép phờ.",
+    "assetIds": [],
+    "payload": {
+      "options": [
+        {
+          "id": "D:ng",
+          "item": {
+            "kind": "text",
+            "value": "ng"
+          }
+        },
+        {
+          "id": "D:ph",
+          "item": {
+            "kind": "text",
+            "value": "ph"
+          }
+        },
+        {
+          "id": "D:th",
+          "item": {
+            "kind": "text",
+            "value": "th"
+          }
+        }
+      ]
+    },
+    "answer": "D:ph",
+    "hints": [
+      "Nghe lại thật kỹ nhé.",
+      "Chữ ghép được viết bằng hai chữ cái đứng cạnh nhau."
+    ],
+    "explanation": "Chữ ghép ph đọc là phờ.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-021",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.digraph.build",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là con chim. Bé ghép các chữ để thành tiếng \"chim\" nhé!",
+    "assetIds": [
+      "object:bird"
+    ],
+    "payload": {
+      "objectId": "bird",
+      "target": "chim",
+      "onsets": [
+        "ch",
+        "ph",
+        "kh"
+      ],
+      "rhymes": [
+        "im",
+        "anh",
+        "ỏ"
+      ]
+    },
+    "answer": {
+      "onset": "ch",
+      "rhyme": "im"
+    },
+    "hints": [
+      "Đọc to \"chim\" từ từ.",
+      "Phần đầu là \"ch\", phần còn lại là \"im\"."
+    ],
+    "explanation": "ch + im = chim.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-022",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.digraph.build",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là quả chanh. Bé ghép các chữ để thành tiếng \"chanh\" nhé!",
+    "assetIds": [
+      "object:lemon"
+    ],
+    "payload": {
+      "objectId": "lemon",
+      "target": "chanh",
+      "onsets": [
+        "d",
+        "ch",
+        "l"
+      ],
+      "rhymes": [
+        "anh",
+        "ống",
+        "ao"
+      ]
+    },
+    "answer": {
+      "onset": "ch",
+      "rhyme": "anh"
+    },
+    "hints": [
+      "Đọc to \"chanh\" từ từ.",
+      "Phần đầu là \"ch\", phần còn lại là \"anh\"."
+    ],
+    "explanation": "ch + anh = chanh.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-023",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.digraph.build",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là quả chuối. Bé ghép các chữ để thành tiếng \"chuối\" nhé!",
+    "assetIds": [
+      "object:banana"
+    ],
+    "payload": {
+      "objectId": "banana",
+      "target": "chuối",
+      "onsets": [
+        "ch",
+        "nh",
+        "ph"
+      ],
+      "rhymes": [
+        "à",
+        "uối",
+        "anh"
+      ]
+    },
+    "answer": {
+      "onset": "ch",
+      "rhyme": "uối"
+    },
+    "hints": [
+      "Đọc to \"chuối\" từ từ.",
+      "Phần đầu là \"ch\", phần còn lại là \"uối\"."
+    ],
+    "explanation": "ch + uối = chuối.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-024",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.digraph.build",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là chiếc thuyền. Bé ghép các chữ để thành tiếng \"thuyền\" nhé!",
+    "assetIds": [
+      "object:yacht"
+    ],
+    "payload": {
+      "objectId": "yacht",
+      "target": "thuyền",
+      "onsets": [
+        "s",
+        "c",
+        "th"
+      ],
+      "rhymes": [
+        "uyền",
+        "ứng",
+        "uối"
+      ]
+    },
+    "answer": {
+      "onset": "th",
+      "rhyme": "uyền"
+    },
+    "hints": [
+      "Đọc to \"thuyền\" từ từ.",
+      "Phần đầu là \"th\", phần còn lại là \"uyền\"."
+    ],
+    "explanation": "th + uyền = thuyền.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-025",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.digraph.build",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là ngôi nhà. Bé ghép các chữ để thành tiếng \"nhà\" nhé!",
+    "assetIds": [
+      "object:house"
+    ],
+    "payload": {
+      "objectId": "house",
+      "target": "nhà",
+      "onsets": [
+        "v",
+        "nh",
+        "ng"
+      ],
+      "rhymes": [
+        "à",
+        "ống",
+        "im"
+      ]
+    },
+    "answer": {
+      "onset": "nh",
+      "rhyme": "à"
+    },
+    "hints": [
+      "Đọc to \"nhà\" từ từ.",
+      "Phần đầu là \"nh\", phần còn lại là \"à\"."
+    ],
+    "explanation": "nh + à = nhà.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-026",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.digraph.build",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là quả trứng. Bé ghép các chữ để thành tiếng \"trứng\" nhé!",
+    "assetIds": [
+      "object:egg"
+    ],
+    "payload": {
+      "objectId": "egg",
+      "target": "trứng",
+      "onsets": [
+        "v",
+        "nh",
+        "tr"
+      ],
+      "rhymes": [
+        "im",
+        "ó",
+        "ứng"
+      ]
+    },
+    "answer": {
+      "onset": "tr",
+      "rhyme": "ứng"
+    },
+    "hints": [
+      "Đọc to \"trứng\" từ từ.",
+      "Phần đầu là \"tr\", phần còn lại là \"ứng\"."
+    ],
+    "explanation": "tr + ứng = trứng.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-027",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.digraph.build",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là cái trống. Bé ghép các chữ để thành tiếng \"trống\" nhé!",
+    "assetIds": [
+      "object:drum"
+    ],
+    "payload": {
+      "objectId": "drum",
+      "target": "trống",
+      "onsets": [
+        "tr",
+        "h",
+        "s"
+      ],
+      "rhymes": [
+        "à",
+        "ống",
+        "ó"
+      ]
+    },
+    "answer": {
+      "onset": "tr",
+      "rhyme": "ống"
+    },
+    "hints": [
+      "Đọc to \"trống\" từ từ.",
+      "Phần đầu là \"tr\", phần còn lại là \"ống\"."
+    ],
+    "explanation": "tr + ống = trống.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-028",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.digraph.build",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là con ngựa gỗ. Bé ghép các chữ để thành tiếng \"ngựa\" nhé!",
+    "assetIds": [
+      "object:rocking-horse"
+    ],
+    "payload": {
+      "objectId": "rocking-horse",
+      "target": "ngựa",
+      "onsets": [
+        "kh",
+        "ng",
+        "ch"
+      ],
+      "rhymes": [
+        "ựa",
+        "ỏ",
+        "ứng"
+      ]
+    },
+    "answer": {
+      "onset": "ng",
+      "rhyme": "ựa"
+    },
+    "hints": [
+      "Đọc to \"ngựa\" từ từ.",
+      "Phần đầu là \"ng\", phần còn lại là \"ựa\"."
+    ],
+    "explanation": "ng + ựa = ngựa.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-029",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.digraph.build",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là chùm nho. Bé ghép các chữ để thành tiếng \"nho\" nhé!",
+    "assetIds": [
+      "object:grape"
+    ],
+    "payload": {
+      "objectId": "grape",
+      "target": "nho",
+      "onsets": [
+        "ch",
+        "ph",
+        "nh"
+      ],
+      "rhymes": [
+        "o",
+        "uối",
+        "ó"
+      ]
+    },
+    "answer": {
+      "onset": "nh",
+      "rhyme": "o"
+    },
+    "hints": [
+      "Đọc to \"nho\" từ từ.",
+      "Phần đầu là \"nh\", phần còn lại là \"o\"."
+    ],
+    "explanation": "nh + o = nho.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "vx-030",
+    "subject": "vietnamese",
+    "type": "BUILD_SYLLABLE",
+    "skillId": "vi.digraph.build",
+    "difficulty": 3,
+    "prompt": "Ghép thành tiếng",
+    "voicePrompt": "Đây là con lợn. Bé ghép các chữ để thành tiếng \"lợn\" nhé!",
+    "assetIds": [
+      "object:pig"
+    ],
+    "payload": {
+      "objectId": "pig",
+      "target": "lợn",
+      "onsets": [
+        "l",
+        "ng",
+        "nh"
+      ],
+      "rhymes": [
+        "uối",
+        "ợn",
+        "ây"
+      ]
+    },
+    "answer": {
+      "onset": "l",
+      "rhyme": "ợn"
+    },
+    "hints": [
+      "Đọc to \"lợn\" từ từ.",
+      "Phần đầu là \"l\", phần còn lại là \"ợn\"."
+    ],
+    "explanation": "l + ợn = lợn.",
+    "rewardCoins": 5,
+    "region": "north"
+  }
+]

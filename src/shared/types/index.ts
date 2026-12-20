@@ -1,5 +1,8 @@
 import type { MascotId } from '@/shared/lib/assets';
 
+/** Which Vietnamese the picture names follow: lợn / quả / ô (north) or heo / trái / dù (south). */
+export type Region = 'north' | 'south';
+
 export interface ChildProfile {
   id: string;
   displayName: string;
@@ -22,4 +25,6 @@ export interface ParentSettings {
   voices?: Partial<Record<MascotId, string>>;
   /** Local TTS preset voice for reading stories and đồng dao aloud. Undefined → built-in default narrator. */
   narratorVoice?: string;
+  /** Regional names for pictures (undefined → north). */
+  region?: Region;
 }

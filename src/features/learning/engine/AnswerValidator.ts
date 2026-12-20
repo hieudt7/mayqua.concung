@@ -1,4 +1,5 @@
 import type { Question } from '../types';
+import { equationHolds } from './equation';
 
 export type Response =
   | { type: 'COUNT_OBJECTS'; value: number }
@@ -10,7 +11,9 @@ export type Response =
   | { type: 'FIND_DIFFERENT'; value: number }
   | { type: 'TRACE_LETTER'; value: { coverage: number } }
   | { type: 'BUILD_SYLLABLE'; value: { onset: string; rhyme: string } }
-  | { type: 'MISSING_LETTER'; value: string };
+  | { type: 'MISSING_LETTER'; value: string }
+  | { type: 'EQUATION'; value: number }
+  | { type: 'EQUATION_FILL'; value: { x: number; y: number } };
 
 const sameArray = (a: number[], b: number[]) => a.length === b.length && a.every((x, i) => x === b[i]);
 
@@ -24,6 +27,7 @@ export function validateAnswer(q: Question, r: Response): boolean {
     case 'SELECT_ANSWER':
     case 'COMPARE_GROUPS':
     case 'MISSING_LETTER':
+    case 'EQUATION':
       return q.answer === (r as { value: unknown }).value;
     case 'SEQUENCE': {
       const v = (r as { value: number[] | number }).value;
@@ -34,6 +38,8 @@ export function validateAnswer(q: Question, r: Response): boolean {
       const keys = Object.keys(q.answer);
       return keys.length === Object.keys(v).length && keys.every((k) => v[k] === q.answer[k]);
     }
+    case 'EQUATION_FILL':
+      return equationHolds(q.payload.tokens, (r as { value: { x: number; y: number } }).value);
     case 'TRACE_LETTER':
       return (r as { value: { coverage: number } }).value.coverage >= q.answer.minCoverage;
     case 'BUILD_SYLLABLE': {

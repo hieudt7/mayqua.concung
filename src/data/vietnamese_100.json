@@ -4046,7 +4046,8 @@
       "Chữ đầu là \"h\", phần còn lại là \"eo\"."
     ],
     "explanation": "h + eo = heo.",
-    "rewardCoins": 5
+    "rewardCoins": 5,
+    "region": "south"
   },
   {
     "id": "v-090",

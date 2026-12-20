@@ -1,7 +1,8 @@
-import { useState } from 'react';
+import { useCallback, useState } from 'react';
 import { ring, shake } from '@/shared/fx/fx';
 import { speak, voiceFor } from '@/features/companion/audio/TextToSpeech';
 import { useCompanion } from '@/features/companion/CompanionProvider';
+import { selectRegion, useProfileStore } from '@/features/onboarding/profileStore';
 import { viLetter } from '@/features/learning/content/viLetters';
 import { MiniFrame2 } from '../kit/MiniFrame2';
 import { useMiniGame, type MiniGame } from '../components/MiniFrame';
@@ -13,7 +14,6 @@ import { miniById } from '../registry';
 import { SPEECH, fill } from '@/features/companion/speech';
 
 const def = miniById('find-letter')!;
-const make = (r: () => number) => makeFindLetter(r);
 
 /** Snap the 15 design picture boxes to a clean 5×3 grid of cell centres (rows by y, columns averaged over rows). */
 function gridCenters(pics: Box[]): { x: number; y: number }[] {
@@ -25,6 +25,8 @@ function gridCenters(pics: Box[]): { x: number; y: number }[] {
 }
 
 export default function FindLetter() {
+  const region = useProfileStore(selectRegion);
+  const make = useCallback((r: () => number) => makeFindLetter(r, 15, 1, region), [region]);
   const game = useMiniGame<FindLetterRound>(def.id, make);
   return (
     <MiniFrame2 gameId={def.id} def={def} game={game} voicePrompt={fill(SPEECH.minigames['find-letter'], { letter: viLetter(game.round.letter).spoken })}>

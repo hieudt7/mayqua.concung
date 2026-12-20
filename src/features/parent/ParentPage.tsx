@@ -2,11 +2,12 @@ import { MASCOT_IDS } from '@/shared/lib/assets';
 import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { BackButton, Page } from '@/shared/components/ui';
-import { selectActiveChild, useProfileStore } from '@/features/onboarding/profileStore';
+import { selectActiveChild, selectRegion, useProfileStore } from '@/features/onboarding/profileStore';
 import { useLearningStore } from '@/features/learning/services/learningStore';
 import { useEconomyStore } from '@/features/economy/economyStore';
 import { ALL_SKILLS } from '@/features/learning/types';
 import { questionsBySkill } from '@/features/learning/questionBank';
+import { REGIONS, questionsForRegion } from '@/features/learning/content/regional';
 import { NarratorVoiceSelect, VoiceSelect } from '@/features/companion/components/VoiceSelect';
 
 /** Simple arithmetic gate so a young child does not wander into settings. It is not a security boundary. */
@@ -42,15 +43,17 @@ export default function ParentPage() {
   const { children, settings, updateSettings, setActiveChild, deleteChild } = useProfileStore();
   const child = useProfileStore(selectActiveChild);
   const learning = useLearningStore((s) => (child ? s.byChild[child.id] : undefined));
+  const region = useProfileStore(selectRegion);
   const balance = useEconomyStore((s) => (child ? (s.balances[child.id] ?? 0) : 0));
 
   const rows = useMemo(
     () => ALL_SKILLS.map((sk) => {
-      const seen = questionsBySkill(sk.id).filter((q) => learning?.questions[q.id]).length;
+      const mine = questionsForRegion(questionsBySkill(sk.id), region);
+      const seen = mine.filter((q) => learning?.questions[q.id]).length;
       const p = learning?.skills[sk.id];
-      return { sk, seen, rate: p && p.attempts ? Math.round((p.firstTryCorrect / p.attempts) * 100) : null };
+      return { sk, seen, total: mine.length, rate: p && p.attempts ? Math.round((p.firstTryCorrect / p.attempts) * 100) : null };
     }),
-    [learning],
+    [learning, region],
   );
 
   if (!child) return null; // last profile deleted: the route guard redirects to onboarding
@@ -66,6 +69,15 @@ export default function ParentPage() {
           <Toggle label="Micro (nói tên bé)" hint="Tắt mặc định. Chỉ nghe khi bé bấm nút; không lưu bản ghi giọng nói." checked={settings.micEnabled} onChange={(v) => updateSettings({ micEnabled: v })} />
           <Toggle label="Chào theo thời tiết" hint="Bật mặc định. Khi bật, trình duyệt sẽ hỏi vị trí và game gửi tọa độ làm tròn (~11 km) tới dịch vụ thời tiết Open-Meteo; không lưu vị trí." checked={settings.weatherOn !== false} onChange={(v) => updateSettings({ weatherOn: v })} />
           <Toggle label="Trợ lý AI hỏi đáp" hint="Chưa có trong bản này. Khi ra mắt sẽ luôn cần phụ huynh bật." checked={false} disabled onChange={() => undefined} />
+          <h3 style={{ fontSize: 20, margin: '12px 0 6px' }}>Cách gọi tên đồ vật</h3>
+          <p className="subtitle" style={{ textAlign: 'left', fontSize: 16 }}>Tên đồ vật trong câu hỏi, bài tìm hình và lời đọc sẽ theo vùng miền bạn chọn.</p>
+          <div role="radiogroup" aria-label="Vùng miền" style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
+            {REGIONS.map((r) => (
+              <button key={r.id} type="button" role="radio" aria-checked={region === r.id} className={region === r.id ? 'btn mint' : 'btn ghost'} onClick={() => updateSettings({ region: r.id })}>
+                {r.label}<br /><span style={{ fontSize: 14, fontWeight: 400 }}>{r.example}</span>
+              </button>
+            ))}
+          </div>
           <h3 style={{ fontSize: 20, margin: '12px 0 6px' }}>Giọng nói của bạn đồng hành</h3>
           {MASCOT_IDS.map((m) => <VoiceSelect key={m} mascot={m} name={child.displayName} />)}
           <h3 style={{ fontSize: 20, margin: '12px 0 6px' }}>Giọng đọc truyện và đồng dao</h3>
@@ -78,8 +90,8 @@ export default function ParentPage() {
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 17 }}>
             <thead><tr style={{ textAlign: 'left' }}><th>Kỹ năng</th><th>Đã chơi</th><th>Đúng ngay lần đầu</th></tr></thead>
             <tbody>
-              {rows.map(({ sk, seen, rate }) => (
-                <tr key={sk.id} style={{ borderTop: '2px solid #f1e6ec' }}><td>{sk.name}</td><td>{seen}/{sk.count}</td><td>{rate === null ? '—' : `${rate}%`}</td></tr>
+              {rows.map(({ sk, seen, total, rate }) => (
+                <tr key={sk.id} style={{ borderTop: '2px solid #f1e6ec' }}><td>{sk.name}</td><td>{seen}/{total}</td><td>{rate === null ? '—' : `${rate}%`}</td></tr>
               ))}
             </tbody>
           </table>

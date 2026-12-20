@@ -1,14 +1,15 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Navigate, useNavigate, useParams } from 'react-router-dom';
 import { BackButton, CoinBadge, CountUp, IconButton, Page } from '@/shared/components/ui';
 import { Mascot } from '@/features/companion/components/Mascot';
 import { useCompanion } from '@/features/companion/CompanionProvider';
 import { lineFor } from '@/features/companion/lines';
 import { NEXT_QUESTION, QUESTION_HOW, encouragement, roundIntro } from '@/features/companion/coach';
-import { selectActiveChild, useProfileStore } from '@/features/onboarding/profileStore';
+import { selectActiveChild, selectRegion, useProfileStore } from '@/features/onboarding/profileStore';
 import { useBalance } from '@/features/economy/economyStore';
 import { uiSrc } from '@/shared/lib/assets';
 import { allQuestions } from './questionBank';
+import { questionsForRegion } from './content/regional';
 import { planSession } from './engine/sessionPlanner';
 import { completedAll, currentQuestion, next, retry, startSession, submit, type SessionState } from './engine/SessionController';
 import type { Response } from './engine/AnswerValidator';
@@ -48,10 +49,12 @@ function Session({ subjectKey, skillId }: { subjectKey: string; skillId?: string
   const nav = useNavigate();
   const cfg = SUBJECT_ROUTES[subjectKey];
   const child = useProfileStore(selectActiveChild)!;
+  const region = useProfileStore(selectRegion);
+  const bank = useMemo(() => questionsForRegion(allQuestions, region), [region]);
   const coins = useBalance(child.id);
   const { mascot, sprite, state, emit, say, silence, childName } = useCompanion();
   const [round, setRound] = useState(0);
-  const [session, setSession] = useState<SessionState>(() => startSession(newSessionId(), planSession({ questions: allQuestions, subject: cfg.subject, skillId, learning: getLearning(child.id) })));
+  const [session, setSession] = useState<SessionState>(() => startSession(newSessionId(), planSession({ questions: bank, subject: cfg.subject, skillId, learning: getLearning(child.id) })));
   const [earned, setEarned] = useState(0);
   const [lastGain, setLastGain] = useState(0);
   const vp = useViewport();
@@ -74,7 +77,7 @@ function Session({ subjectKey, skillId }: { subjectKey: string; skillId?: string
   const indexRef = useRef(session.index);
   indexRef.current = session.index;
   useEffect(() => {
-    const cur = qid ? allQuestions.find((x) => x.id === qid) : undefined;
+    const cur = qid ? bank.find((x) => x.id === qid) : undefined;
     if (cur) {
       // lead-in for later questions, and how to play the first time this kind of question shows up
       const lead = indexRef.current > 0 ? roundIntro(NEXT_QUESTION, nameRef.current) : '';
@@ -83,7 +86,7 @@ function Session({ subjectKey, skillId }: { subjectKey: string; skillId?: string
       sayRef.current([lead, cur.voicePrompt, how].filter(Boolean).join(' '), 'QUESTION_START');
     }
     return silence;
-  }, [qid, session.id, silence]);
+  }, [qid, session.id, silence, bank]);
 
   const finishIfDone = useCallback(
     (s: SessionState) => {
@@ -134,7 +137,7 @@ function Session({ subjectKey, skillId }: { subjectKey: string; skillId?: string
   };
   const again = () => {
     const sid = newSessionId();
-    setSession(startSession(sid, planSession({ questions: allQuestions, subject: cfg.subject, skillId, learning: getLearning(child.id) })));
+    setSession(startSession(sid, planSession({ questions: bank, subject: cfg.subject, skillId, learning: getLearning(child.id) })));
     setEarned(0);
     setLastGain(0);
     setRound((r) => r + 1);

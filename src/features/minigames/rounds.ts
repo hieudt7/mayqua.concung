@@ -1,4 +1,4 @@
-import { INITIAL_WORDS, SPELL_WORDS, initialLetter, soundsAlike, wordLetters, type PicWord } from './content/words';
+import { INITIAL_WORDS, initialLetter, soundsAlike, spellWordsFor, wordLetters, wordsFor, type PicWord, type Region } from './content/words';
 
 export type Rand = () => number;
 
@@ -36,7 +36,9 @@ export function numOptions(correct: number, min: number, max: number, count: num
 
 /** The kit only draws A–Z, so picture→letter games use words whose first letter is one of those (no Đ/Ê/Ô/Ă/Â/Ơ/Ư). */
 const kitInitial = (w: PicWord) => /^[A-Z]$/.test(initialLetter(w.word));
-export const KIT_INITIAL_WORDS = INITIAL_WORDS.filter(kitInitial);
+/** The picture words as this region names them, and the ones among them the kit can show a letter for. */
+export const initialWords = (region: Region = 'north'): PicWord[] => wordsFor(INITIAL_WORDS, region);
+export const kitInitialWords = (region: Region = 'north'): PicWord[] => initialWords(region).filter(kitInitial);
 
 // ───────── Match Letters ─────────
 export interface MatchLettersRound {
@@ -44,9 +46,9 @@ export interface MatchLettersRound {
   /** Pictures in display order (shuffled independently of the letters). */
   pictures: { letter: string; word: string; objectId: string }[];
 }
-export function makeMatchLetters(rand: Rand, size = 6): MatchLettersRound {
+export function makeMatchLetters(rand: Rand, size = 6, region: Region = 'north'): MatchLettersRound {
   const byLetter = new Map<string, PicWord[]>();
-  for (const w of KIT_INITIAL_WORDS) {
+  for (const w of kitInitialWords(region)) {
     const l = initialLetter(w.word);
     byLetter.set(l, [...(byLetter.get(l) ?? []), w]);
   }
@@ -65,13 +67,14 @@ export interface FindLetterRound {
   targets: number;
 }
 /** The design asks for "the picture whose name begins with the letter": exactly one target among 15 pictures. */
-export function makeFindLetter(rand: Rand, total = 15, maxTargets = 1): FindLetterRound {
-  const letters = [...new Set(KIT_INITIAL_WORDS.map((w) => initialLetter(w.word)))];
+export function makeFindLetter(rand: Rand, total = 15, maxTargets = 1, region: Region = 'north'): FindLetterRound {
+  const words = initialWords(region);
+  const letters = [...new Set(kitInitialWords(region).map((w) => initialLetter(w.word)))];
   const letter = pick(letters, rand);
-  const right = INITIAL_WORDS.filter((w) => initialLetter(w.word) === letter);
+  const right = words.filter((w) => initialLetter(w.word) === letter);
   const targets = Math.min(right.length, int(1, maxTargets, rand));
   const chosen = shuffle(right, rand).slice(0, targets);
-  const wrong = shuffle(INITIAL_WORDS.filter((w) => !soundsAlike(initialLetter(w.word), letter)), rand).slice(0, total - targets);
+  const wrong = shuffle(words.filter((w) => !soundsAlike(initialLetter(w.word), letter)), rand).slice(0, total - targets);
   const tiles = shuffle([...chosen.map((w) => ({ ...w, correct: true })), ...wrong.map((w) => ({ ...w, correct: false }))], rand);
   return { letter, tiles, targets };
 }
@@ -82,15 +85,15 @@ export interface SpellRound {
   objectId: string;
   letters: string[];
 }
-export function makeBuildWord(rand: Rand, avoid?: string): SpellRound {
-  const w = pick(SPELL_WORDS.filter((x) => x.word !== avoid && wordLetters(x.word).every((l) => /^[A-Z]$/.test(l))), rand);
+export function makeBuildWord(rand: Rand, avoid?: string, region: Region = 'north'): SpellRound {
+  const w = pick(spellWordsFor(region).filter((x) => x.word !== avoid && wordLetters(x.word).every((l) => /^[A-Z]$/.test(l))), rand);
   return { word: w.word, objectId: w.objectId, letters: wordLetters(w.word) };
 }
 export interface MissingRound extends SpellRound {
   missingIndex: number;
 }
-export function makeMissingLetter(rand: Rand, avoid?: string): MissingRound {
-  const r = makeBuildWord(rand, avoid);
+export function makeMissingLetter(rand: Rand, avoid?: string, region: Region = 'north'): MissingRound {
+  const r = makeBuildWord(rand, avoid, region);
   return { ...r, missingIndex: Math.floor(rand() * r.letters.length) };
 }
 

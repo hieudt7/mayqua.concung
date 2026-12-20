@@ -343,7 +343,9 @@
    "FIND_DIFFERENT": "Bé nhìn kỹ các hình, rồi chạm vào hình khác với các hình còn lại nhé.",
    "TRACE_LETTER": "Bé đặt ngón tay lên chữ rồi kéo theo các nét chấm nhé.",
    "BUILD_SYLLABLE": "Bé chọn chữ cái đầu và phần vần để ghép thành tên của hình nhé.",
-   "MISSING_LETTER": "Bé nhìn hình, rồi chạm vào chữ cái còn thiếu nhé."
+   "MISSING_LETTER": "Bé nhìn hình, rồi chạm vào chữ cái còn thiếu nhé.",
+   "EQUATION": "Bé nhìn phép tính, tìm số đang bị che, rồi chạm vào số đúng nhé.",
+   "EQUATION_FILL": "Bé chạm hoặc kéo các số trong hàng bên dưới vào ô x và ô y cho phép tính đúng nhé."
   }
  },
  "minigames": {

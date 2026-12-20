@@ -18,7 +18,7 @@ export const loopSteps = (t: Tune) => t.melody.length * 8;
 const mtof = (m: number) => 440 * 2 ** ((m - 69) / 12);
 
 type Ctx = AudioContext;
-export type Sfx = 'jump' | 'correct' | 'trip' | 'finish' | 'reward' | 'pop' | 'home';
+export type Sfx = 'jump' | 'correct' | 'trip' | 'finish' | 'reward' | 'pop' | 'home' | 'squish' | 'star' | 'bump' | 'door';
 
 export class ChiptunePlayer {
   private volume = 0.17;
@@ -171,7 +171,7 @@ export class ChiptunePlayer {
   }
 
   /** Short effects on top of the music. */
-  sfx(name: Sfx) {
+  sfx(name: Sfx, pitch = 0) {
     const ctx = this.unlock();
     if (!ctx || !this.fx) return;
     const t = ctx.currentTime + 0.01;
@@ -196,6 +196,24 @@ export class ChiptunePlayer {
     } else if (name === 'correct') [72, 76, 79, 84].forEach((m, k) => this.tone('square', m, t + k * 0.07, 0.22, 0.28, fx, 3000));
     else if (name === 'finish') [72, 76, 79, 84, 79, 84].forEach((m, k) => this.tone('square', m, t + k * 0.13, k > 3 ? 0.5 : 0.2, 0.3, fx, 3200));
     else if (name === 'pop') sweep('square', 520, 780, 0.08, 0.2);
+    // a jelly step: a soft sine that bends up, and a lower one that wobbles back (`pitch` in semitones, so steps can climb)
+    else if (name === 'squish') {
+      const k = 2 ** (pitch / 12);
+      sweep('sine', 240 * k, 420 * k, 0.09, 0.4);
+      sweep('sine', 380 * k, 250 * k, 0.1, 0.25, t + 0.07);
+    }
+    // a star: a quick sparkle that climbs with `pitch` (collect them one after another and it goes higher)
+    else if (name === 'star') [84, 88, 91, 96].forEach((m, k) => this.tone('triangle', m + pitch, t + k * 0.055, 0.2, 0.4, fx));
+    // the mascot bumps a wall: a soft low thud and a small sad blip
+    else if (name === 'bump') {
+      sweep('triangle', 190, 80, 0.14, 0.5);
+      sweep('sine', 520, 330, 0.12, 0.2, t + 0.05);
+    }
+    // the door of the house: a creak that rises into a chime
+    else if (name === 'door') {
+      sweep('sawtooth', 140, 260, 0.35, 0.12);
+      [79, 84, 88, 91, 96].forEach((m, k) => this.tone('triangle', m, t + 0.25 + k * 0.1, 0.5, 0.4, fx));
+    }
     else if (name === 'home') [67, 72, 76, 79, 84].forEach((m, k) => this.tone('triangle', m, t + k * 0.1, 0.4, 0.45, fx));
     else [84, 88, 91, 96].forEach((m, k) => this.tone('triangle', m, t + k * 0.09, 0.35, 0.4, fx));
   }

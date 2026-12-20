@@ -1,4 +1,5 @@
-import { useRef, useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
+import { selectRegion, useProfileStore } from '@/features/onboarding/profileStore';
 import { ring, shake } from '@/shared/fx/fx';
 import { speak, voiceFor } from '@/features/companion/audio/TextToSpeech';
 import { useCompanion } from '@/features/companion/CompanionProvider';
@@ -12,9 +13,10 @@ import { miniById } from '../registry';
 import { SPEECH } from '@/features/companion/speech';
 
 const def = miniById('build-word')!;
-const make = (r: () => number, prev?: SpellRound) => makeBuildWord(r, prev?.word);
 
 export default function BuildWord() {
+  const region = useProfileStore(selectRegion);
+  const make = useCallback((r: () => number, prev?: SpellRound) => makeBuildWord(r, prev?.word, region), [region]);
   const game = useMiniGame<SpellRound>(def.id, make);
   return (
     <MiniFrame2 gameId={def.id} def={def} game={game} voicePrompt={SPEECH.minigames["build-word"]}>

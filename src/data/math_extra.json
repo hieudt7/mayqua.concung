@@ -1,0 +1,4482 @@
+[
+  {
+    "id": "mx-001",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x + 7 = 18",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng bảy bằng mười tám.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        7,
+        "=",
+        18
+      ],
+      "options": [
+        9,
+        12,
+        11,
+        10
+      ]
+    },
+    "answer": 11,
+    "hints": [
+      "Số cần tìm cộng với 7 để được 18.",
+      "Lấy 18 trừ 7 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 11. 11 + 7 = 18.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-002",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "16 = x + 10",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười sáu bằng ích xì cộng mười.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        16,
+        "=",
+        "x",
+        "+",
+        10
+      ],
+      "options": [
+        6,
+        7,
+        8,
+        4
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Số cần tìm cộng với 10 để được 16.",
+      "Lấy 16 trừ 10 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 6. 16 = 6 + 10.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-003",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "11 + 1 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười một cộng một bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        11,
+        "+",
+        1,
+        "=",
+        "x"
+      ],
+      "options": [
+        13,
+        12,
+        9,
+        15
+      ]
+    },
+    "answer": 12,
+    "hints": [
+      "Tính 11 cộng 1 trước.",
+      "11 cộng 1 bằng 12."
+    ],
+    "explanation": "Số x là 12. 11 + 1 = 12.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-004",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "2 + 15 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Hai cộng mười lăm bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        2,
+        "+",
+        15,
+        "=",
+        "x"
+      ],
+      "options": [
+        18,
+        19,
+        17,
+        15
+      ]
+    },
+    "answer": 17,
+    "hints": [
+      "Tính 2 cộng 15 trước.",
+      "2 cộng 15 bằng 17."
+    ],
+    "explanation": "Số x là 17. 2 + 15 = 17.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-005",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "6 − 1 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Sáu trừ một bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        6,
+        "-",
+        1,
+        "=",
+        "x"
+      ],
+      "options": [
+        6,
+        8,
+        4,
+        5
+      ]
+    },
+    "answer": 5,
+    "hints": [
+      "Tính 6 trừ 1 trước.",
+      "6 trừ 1 bằng 5."
+    ],
+    "explanation": "Số x là 5. 6 − 1 = 5.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-006",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x + 2 = 7",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng hai bằng bảy.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        2,
+        "=",
+        7
+      ],
+      "options": [
+        5,
+        7,
+        2,
+        3
+      ]
+    },
+    "answer": 5,
+    "hints": [
+      "Số cần tìm cộng với 2 để được 7.",
+      "Lấy 7 trừ 2 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 5. 5 + 2 = 7.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-007",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "12 + 1 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười hai cộng một bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        12,
+        "+",
+        1,
+        "=",
+        "x"
+      ],
+      "options": [
+        15,
+        14,
+        16,
+        13
+      ]
+    },
+    "answer": 13,
+    "hints": [
+      "Tính 12 cộng 1 trước.",
+      "12 cộng 1 bằng 13."
+    ],
+    "explanation": "Số x là 13. 12 + 1 = 13.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-008",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x + 7 = 12",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng bảy bằng mười hai.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        7,
+        "=",
+        12
+      ],
+      "options": [
+        2,
+        8,
+        5,
+        3
+      ]
+    },
+    "answer": 5,
+    "hints": [
+      "Số cần tìm cộng với 7 để được 12.",
+      "Lấy 12 trừ 7 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 5. 5 + 7 = 12.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-009",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "3 − 1 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ba trừ một bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        3,
+        "-",
+        1,
+        "=",
+        "x"
+      ],
+      "options": [
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    "answer": 2,
+    "hints": [
+      "Tính 3 trừ 1 trước.",
+      "3 trừ 1 bằng 2."
+    ],
+    "explanation": "Số x là 2. 3 − 1 = 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-010",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "12 + 6 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười hai cộng sáu bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        12,
+        "+",
+        6,
+        "=",
+        "x"
+      ],
+      "options": [
+        19,
+        16,
+        15,
+        18
+      ]
+    },
+    "answer": 18,
+    "hints": [
+      "Tính 12 cộng 6 trước.",
+      "12 cộng 6 bằng 18."
+    ],
+    "explanation": "Số x là 18. 12 + 6 = 18.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-011",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "9 + 7 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Chín cộng bảy bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        9,
+        "+",
+        7,
+        "=",
+        "x"
+      ],
+      "options": [
+        19,
+        16,
+        17,
+        15
+      ]
+    },
+    "answer": 16,
+    "hints": [
+      "Tính 9 cộng 7 trước.",
+      "9 cộng 7 bằng 16."
+    ],
+    "explanation": "Số x là 16. 9 + 7 = 16.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-012",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "5 + x = 17",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Năm cộng ích xì bằng mười bảy.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        5,
+        "+",
+        "x",
+        "=",
+        17
+      ],
+      "options": [
+        15,
+        13,
+        11,
+        12
+      ]
+    },
+    "answer": 12,
+    "hints": [
+      "Số cần tìm cộng với 5 để được 17.",
+      "Lấy 17 trừ 5 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 12. 5 + 12 = 17.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-013",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "8 − 6 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Tám trừ sáu bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        8,
+        "-",
+        6,
+        "=",
+        "x"
+      ],
+      "options": [
+        5,
+        2,
+        4,
+        1
+      ]
+    },
+    "answer": 2,
+    "hints": [
+      "Tính 8 trừ 6 trước.",
+      "8 trừ 6 bằng 2."
+    ],
+    "explanation": "Số x là 2. 8 − 6 = 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-014",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "11 = x + 2",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười một bằng ích xì cộng hai.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        11,
+        "=",
+        "x",
+        "+",
+        2
+      ],
+      "options": [
+        6,
+        9,
+        8,
+        12
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Số cần tìm cộng với 2 để được 11.",
+      "Lấy 11 trừ 2 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 9. 11 = 9 + 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-015",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x − 14 = 2",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì trừ mười bốn bằng hai.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "-",
+        14,
+        "=",
+        2
+      ],
+      "options": [
+        14,
+        17,
+        16,
+        19
+      ]
+    },
+    "answer": 16,
+    "hints": [
+      "Số cần tìm trừ 14 thì còn 2.",
+      "Lấy 2 cộng 14 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 16. 16 − 14 = 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-016",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "1 + 10 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Một cộng mười bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        1,
+        "+",
+        10,
+        "=",
+        "x"
+      ],
+      "options": [
+        11,
+        8,
+        13,
+        12
+      ]
+    },
+    "answer": 11,
+    "hints": [
+      "Tính 1 cộng 10 trước.",
+      "1 cộng 10 bằng 11."
+    ],
+    "explanation": "Số x là 11. 1 + 10 = 11.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-017",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "2 + 9 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Hai cộng chín bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        2,
+        "+",
+        9,
+        "=",
+        "x"
+      ],
+      "options": [
+        11,
+        9,
+        14,
+        13
+      ]
+    },
+    "answer": 11,
+    "hints": [
+      "Tính 2 cộng 9 trước.",
+      "2 cộng 9 bằng 11."
+    ],
+    "explanation": "Số x là 11. 2 + 9 = 11.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-018",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "4 + 5 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Bốn cộng năm bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        4,
+        "+",
+        5,
+        "=",
+        "x"
+      ],
+      "options": [
+        6,
+        11,
+        9,
+        10
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Tính 4 cộng 5 trước.",
+      "4 cộng 5 bằng 9."
+    ],
+    "explanation": "Số x là 9. 4 + 5 = 9.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-019",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "12 − x = 6",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười hai trừ ích xì bằng sáu.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        12,
+        "-",
+        "x",
+        "=",
+        6
+      ],
+      "options": [
+        6,
+        3,
+        7,
+        5
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "12 trừ số cần tìm thì còn 6.",
+      "Lấy 12 trừ 6 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 6. 12 − 6 = 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-020",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "14 − 5 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười bốn trừ năm bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        14,
+        "-",
+        5,
+        "=",
+        "x"
+      ],
+      "options": [
+        8,
+        12,
+        6,
+        9
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Tính 14 trừ 5 trước.",
+      "14 trừ 5 bằng 9."
+    ],
+    "explanation": "Số x là 9. 14 − 5 = 9.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-021",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x = 5 + 7",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì bằng năm cộng bảy.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "=",
+        5,
+        "+",
+        7
+      ],
+      "options": [
+        14,
+        12,
+        10,
+        11
+      ]
+    },
+    "answer": 12,
+    "hints": [
+      "Tính 5 cộng 7 trước.",
+      "5 cộng 7 bằng 12."
+    ],
+    "explanation": "Số x là 12. 12 = 5 + 7.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-022",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "15 − 10 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười lăm trừ mười bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        15,
+        "-",
+        10,
+        "=",
+        "x"
+      ],
+      "options": [
+        6,
+        5,
+        4,
+        7
+      ]
+    },
+    "answer": 5,
+    "hints": [
+      "Tính 15 trừ 10 trước.",
+      "15 trừ 10 bằng 5."
+    ],
+    "explanation": "Số x là 5. 15 − 10 = 5.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-023",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "9 + 8 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Chín cộng tám bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        9,
+        "+",
+        8,
+        "=",
+        "x"
+      ],
+      "options": [
+        19,
+        15,
+        14,
+        17
+      ]
+    },
+    "answer": 17,
+    "hints": [
+      "Tính 9 cộng 8 trước.",
+      "9 cộng 8 bằng 17."
+    ],
+    "explanation": "Số x là 17. 9 + 8 = 17.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-024",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "7 + 7 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Bảy cộng bảy bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        7,
+        "+",
+        7,
+        "=",
+        "x"
+      ],
+      "options": [
+        14,
+        16,
+        17,
+        15
+      ]
+    },
+    "answer": 14,
+    "hints": [
+      "Tính 7 cộng 7 trước.",
+      "7 cộng 7 bằng 14."
+    ],
+    "explanation": "Số x là 14. 7 + 7 = 14.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-025",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "17 − 9 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười bảy trừ chín bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        17,
+        "-",
+        9,
+        "=",
+        "x"
+      ],
+      "options": [
+        9,
+        6,
+        11,
+        8
+      ]
+    },
+    "answer": 8,
+    "hints": [
+      "Tính 17 trừ 9 trước.",
+      "17 trừ 9 bằng 8."
+    ],
+    "explanation": "Số x là 8. 17 − 9 = 8.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-026",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "13 + x = 17",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười ba cộng ích xì bằng mười bảy.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        13,
+        "+",
+        "x",
+        "=",
+        17
+      ],
+      "options": [
+        4,
+        1,
+        7,
+        3
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Số cần tìm cộng với 13 để được 17.",
+      "Lấy 17 trừ 13 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 4. 13 + 4 = 17.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-027",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "10 − 4 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười trừ bốn bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        10,
+        "-",
+        4,
+        "=",
+        "x"
+      ],
+      "options": [
+        7,
+        8,
+        9,
+        6
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Tính 10 trừ 4 trước.",
+      "10 trừ 4 bằng 6."
+    ],
+    "explanation": "Số x là 6. 10 − 4 = 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-028",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x = 10 + 4",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì bằng mười cộng bốn.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "=",
+        10,
+        "+",
+        4
+      ],
+      "options": [
+        14,
+        12,
+        16,
+        11
+      ]
+    },
+    "answer": 14,
+    "hints": [
+      "Tính 10 cộng 4 trước.",
+      "10 cộng 4 bằng 14."
+    ],
+    "explanation": "Số x là 14. 14 = 10 + 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-029",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "4 + x = 13",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Bốn cộng ích xì bằng mười ba.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        4,
+        "+",
+        "x",
+        "=",
+        13
+      ],
+      "options": [
+        8,
+        9,
+        11,
+        7
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Số cần tìm cộng với 4 để được 13.",
+      "Lấy 13 trừ 4 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 9. 4 + 9 = 13.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-030",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "8 + x = 19",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Tám cộng ích xì bằng mười chín.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        8,
+        "+",
+        "x",
+        "=",
+        19
+      ],
+      "options": [
+        11,
+        12,
+        8,
+        13
+      ]
+    },
+    "answer": 11,
+    "hints": [
+      "Số cần tìm cộng với 8 để được 19.",
+      "Lấy 19 trừ 8 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 11. 8 + 11 = 19.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-031",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x − 6 = 12",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì trừ sáu bằng mười hai.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "-",
+        6,
+        "=",
+        12
+      ],
+      "options": [
+        15,
+        18,
+        16,
+        19
+      ]
+    },
+    "answer": 18,
+    "hints": [
+      "Số cần tìm trừ 6 thì còn 12.",
+      "Lấy 12 cộng 6 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 18. 18 − 6 = 12.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-032",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "3 = x + 1",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ba bằng ích xì cộng một.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        3,
+        "=",
+        "x",
+        "+",
+        1
+      ],
+      "options": [
+        2,
+        3,
+        4,
+        0
+      ]
+    },
+    "answer": 2,
+    "hints": [
+      "Số cần tìm cộng với 1 để được 3.",
+      "Lấy 3 trừ 1 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 2. 3 = 2 + 1.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-033",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "13 + x = 19",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười ba cộng ích xì bằng mười chín.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        13,
+        "+",
+        "x",
+        "=",
+        19
+      ],
+      "options": [
+        6,
+        4,
+        5,
+        7
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Số cần tìm cộng với 13 để được 19.",
+      "Lấy 19 trừ 13 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 6. 13 + 6 = 19.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-034",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "7 = x − 3",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Bảy bằng ích xì trừ ba.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        7,
+        "=",
+        "x",
+        "-",
+        3
+      ],
+      "options": [
+        9,
+        11,
+        10,
+        8
+      ]
+    },
+    "answer": 10,
+    "hints": [
+      "Số cần tìm trừ 3 thì còn 7.",
+      "Lấy 7 cộng 3 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 10. 7 = 10 − 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-035",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "11 = x − 5",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười một bằng ích xì trừ năm.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        11,
+        "=",
+        "x",
+        "-",
+        5
+      ],
+      "options": [
+        16,
+        14,
+        13,
+        18
+      ]
+    },
+    "answer": 16,
+    "hints": [
+      "Số cần tìm trừ 5 thì còn 11.",
+      "Lấy 11 cộng 5 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 16. 11 = 16 − 5.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-036",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x = 11 + 3",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì bằng mười một cộng ba.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "=",
+        11,
+        "+",
+        3
+      ],
+      "options": [
+        14,
+        16,
+        13,
+        12
+      ]
+    },
+    "answer": 14,
+    "hints": [
+      "Tính 11 cộng 3 trước.",
+      "11 cộng 3 bằng 14."
+    ],
+    "explanation": "Số x là 14. 14 = 11 + 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-037",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "11 − x = 8",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười một trừ ích xì bằng tám.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        11,
+        "-",
+        "x",
+        "=",
+        8
+      ],
+      "options": [
+        6,
+        1,
+        4,
+        3
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "11 trừ số cần tìm thì còn 8.",
+      "Lấy 11 trừ 8 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 3. 11 − 3 = 8.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-038",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "15 + 1 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười lăm cộng một bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        15,
+        "+",
+        1,
+        "=",
+        "x"
+      ],
+      "options": [
+        15,
+        18,
+        14,
+        16
+      ]
+    },
+    "answer": 16,
+    "hints": [
+      "Tính 15 cộng 1 trước.",
+      "15 cộng 1 bằng 16."
+    ],
+    "explanation": "Số x là 16. 15 + 1 = 16.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-039",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "15 + x = 18",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười lăm cộng ích xì bằng mười tám.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        15,
+        "+",
+        "x",
+        "=",
+        18
+      ],
+      "options": [
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "Số cần tìm cộng với 15 để được 18.",
+      "Lấy 18 trừ 15 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 3. 15 + 3 = 18.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-040",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "3 + x = 9",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ba cộng ích xì bằng chín.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        3,
+        "+",
+        "x",
+        "=",
+        9
+      ],
+      "options": [
+        7,
+        6,
+        5,
+        8
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Số cần tìm cộng với 3 để được 9.",
+      "Lấy 9 trừ 3 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 6. 3 + 6 = 9.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-041",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "15 − x = 14",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười lăm trừ ích xì bằng mười bốn.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        15,
+        "-",
+        "x",
+        "=",
+        14
+      ],
+      "options": [
+        3,
+        1,
+        4,
+        0
+      ]
+    },
+    "answer": 1,
+    "hints": [
+      "15 trừ số cần tìm thì còn 14.",
+      "Lấy 15 trừ 14 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 1. 15 − 1 = 14.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-042",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "18 − x = 8",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười tám trừ ích xì bằng tám.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        18,
+        "-",
+        "x",
+        "=",
+        8
+      ],
+      "options": [
+        7,
+        11,
+        13,
+        10
+      ]
+    },
+    "answer": 10,
+    "hints": [
+      "18 trừ số cần tìm thì còn 8.",
+      "Lấy 18 trừ 8 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 10. 18 − 10 = 8.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-043",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x − 6 = 2",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì trừ sáu bằng hai.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "-",
+        6,
+        "=",
+        2
+      ],
+      "options": [
+        5,
+        6,
+        8,
+        10
+      ]
+    },
+    "answer": 8,
+    "hints": [
+      "Số cần tìm trừ 6 thì còn 2.",
+      "Lấy 2 cộng 6 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 8. 8 − 6 = 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-044",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "14 + x = 19",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười bốn cộng ích xì bằng mười chín.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        14,
+        "+",
+        "x",
+        "=",
+        19
+      ],
+      "options": [
+        7,
+        5,
+        3,
+        8
+      ]
+    },
+    "answer": 5,
+    "hints": [
+      "Số cần tìm cộng với 14 để được 19.",
+      "Lấy 19 trừ 14 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 5. 14 + 5 = 19.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-045",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "15 + x = 19",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười lăm cộng ích xì bằng mười chín.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        15,
+        "+",
+        "x",
+        "=",
+        19
+      ],
+      "options": [
+        4,
+        5,
+        1,
+        6
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Số cần tìm cộng với 15 để được 19.",
+      "Lấy 19 trừ 15 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 4. 15 + 4 = 19.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-046",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x = 15 − 1",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì bằng mười lăm trừ một.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "=",
+        15,
+        "-",
+        1
+      ],
+      "options": [
+        13,
+        14,
+        11,
+        12
+      ]
+    },
+    "answer": 14,
+    "hints": [
+      "Tính 15 trừ 1 trước.",
+      "15 trừ 1 bằng 14."
+    ],
+    "explanation": "Số x là 14. 14 = 15 − 1.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-047",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "1 + x = 2",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Một cộng ích xì bằng hai.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        1,
+        "+",
+        "x",
+        "=",
+        2
+      ],
+      "options": [
+        3,
+        1,
+        0,
+        4
+      ]
+    },
+    "answer": 1,
+    "hints": [
+      "Số cần tìm cộng với 1 để được 2.",
+      "Lấy 2 trừ 1 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 1. 1 + 1 = 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-048",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "3 = x − 9",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ba bằng ích xì trừ chín.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        3,
+        "=",
+        "x",
+        "-",
+        9
+      ],
+      "options": [
+        14,
+        12,
+        15,
+        13
+      ]
+    },
+    "answer": 12,
+    "hints": [
+      "Số cần tìm trừ 9 thì còn 3.",
+      "Lấy 3 cộng 9 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 12. 3 = 12 − 9.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-049",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "6 = x + 3",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Sáu bằng ích xì cộng ba.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        6,
+        "=",
+        "x",
+        "+",
+        3
+      ],
+      "options": [
+        2,
+        3,
+        5,
+        4
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "Số cần tìm cộng với 3 để được 6.",
+      "Lấy 6 trừ 3 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 3. 6 = 3 + 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-050",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x + 9 = 16",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng chín bằng mười sáu.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        9,
+        "=",
+        16
+      ],
+      "options": [
+        4,
+        7,
+        6,
+        5
+      ]
+    },
+    "answer": 7,
+    "hints": [
+      "Số cần tìm cộng với 9 để được 16.",
+      "Lấy 16 trừ 9 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 7. 7 + 9 = 16.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-051",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "8 + 7 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Tám cộng bảy bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        8,
+        "+",
+        7,
+        "=",
+        "x"
+      ],
+      "options": [
+        12,
+        14,
+        15,
+        16
+      ]
+    },
+    "answer": 15,
+    "hints": [
+      "Tính 8 cộng 7 trước.",
+      "8 cộng 7 bằng 15."
+    ],
+    "explanation": "Số x là 15. 8 + 7 = 15.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-052",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "15 = 1 + x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười lăm bằng một cộng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        15,
+        "=",
+        1,
+        "+",
+        "x"
+      ],
+      "options": [
+        12,
+        14,
+        11,
+        13
+      ]
+    },
+    "answer": 14,
+    "hints": [
+      "Số cần tìm cộng với 1 để được 15.",
+      "Lấy 15 trừ 1 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 14. 15 = 1 + 14.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-053",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x + 2 = 9",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng hai bằng chín.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        2,
+        "=",
+        9
+      ],
+      "options": [
+        8,
+        7,
+        6,
+        9
+      ]
+    },
+    "answer": 7,
+    "hints": [
+      "Số cần tìm cộng với 2 để được 9.",
+      "Lấy 9 trừ 2 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 7. 7 + 2 = 9.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-054",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "18 − 16 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười tám trừ mười sáu bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        18,
+        "-",
+        16,
+        "=",
+        "x"
+      ],
+      "options": [
+        3,
+        2,
+        1,
+        4
+      ]
+    },
+    "answer": 2,
+    "hints": [
+      "Tính 18 trừ 16 trước.",
+      "18 trừ 16 bằng 2."
+    ],
+    "explanation": "Số x là 2. 18 − 16 = 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-055",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "18 = 16 + x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười tám bằng mười sáu cộng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        18,
+        "=",
+        16,
+        "+",
+        "x"
+      ],
+      "options": [
+        3,
+        0,
+        5,
+        2
+      ]
+    },
+    "answer": 2,
+    "hints": [
+      "Số cần tìm cộng với 16 để được 18.",
+      "Lấy 18 trừ 16 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 2. 18 = 16 + 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-056",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x = 9 − 8",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì bằng chín trừ tám.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "=",
+        9,
+        "-",
+        8
+      ],
+      "options": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    "answer": 1,
+    "hints": [
+      "Tính 9 trừ 8 trước.",
+      "9 trừ 8 bằng 1."
+    ],
+    "explanation": "Số x là 1. 1 = 9 − 8.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-057",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x + 2 = 3",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng hai bằng ba.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        2,
+        "=",
+        3
+      ],
+      "options": [
+        4,
+        2,
+        1,
+        0
+      ]
+    },
+    "answer": 1,
+    "hints": [
+      "Số cần tìm cộng với 2 để được 3.",
+      "Lấy 3 trừ 2 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 1. 1 + 2 = 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-058",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "11 = 2 + x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười một bằng hai cộng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        11,
+        "=",
+        2,
+        "+",
+        "x"
+      ],
+      "options": [
+        9,
+        6,
+        10,
+        12
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Số cần tìm cộng với 2 để được 11.",
+      "Lấy 11 trừ 2 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 9. 11 = 2 + 9.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-059",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x = 8 − 5",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì bằng tám trừ năm.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "=",
+        8,
+        "-",
+        5
+      ],
+      "options": [
+        4,
+        2,
+        6,
+        3
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "Tính 8 trừ 5 trước.",
+      "8 trừ 5 bằng 3."
+    ],
+    "explanation": "Số x là 3. 3 = 8 − 5.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-060",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation",
+    "difficulty": 3,
+    "prompt": "x + 7 = 15",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng bảy bằng mười lăm.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        7,
+        "=",
+        15
+      ],
+      "options": [
+        8,
+        7,
+        10,
+        9
+      ]
+    },
+    "answer": 8,
+    "hints": [
+      "Số cần tìm cộng với 7 để được 15.",
+      "Lấy 15 trừ 7 sẽ ra số cần tìm."
+    ],
+    "explanation": "Số x là 8. 8 + 7 = 15.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-061",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "x + 6 + 5 = 15",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng sáu cộng năm bằng mười lăm.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        6,
+        "+",
+        5,
+        "=",
+        15
+      ],
+      "options": [
+        2,
+        4,
+        1,
+        3
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 4. 4 + 6 + 5 = 15.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-062",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "6 + x − 5 = 9",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Sáu cộng ích xì trừ năm bằng chín.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        6,
+        "+",
+        "x",
+        "-",
+        5,
+        "=",
+        9
+      ],
+      "options": [
+        6,
+        5,
+        9,
+        8
+      ]
+    },
+    "answer": 8,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 8. 6 + 8 − 5 = 9.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-063",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "1 + 6 − 6 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Một cộng sáu trừ sáu bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        1,
+        "+",
+        6,
+        "-",
+        6,
+        "=",
+        "x"
+      ],
+      "options": [
+        0,
+        4,
+        1,
+        2
+      ]
+    },
+    "answer": 1,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Tính hai số đầu trước, rồi tính tiếp với số còn lại."
+    ],
+    "explanation": "Số x là 1. 1 + 6 − 6 = 1.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-064",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "x + 4 + 5 = 15",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng bốn cộng năm bằng mười lăm.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        4,
+        "+",
+        5,
+        "=",
+        15
+      ],
+      "options": [
+        7,
+        6,
+        3,
+        4
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 6. 6 + 4 + 5 = 15.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-065",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "14 = 4 + x + 8",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười bốn bằng bốn cộng ích xì cộng tám.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        14,
+        "=",
+        4,
+        "+",
+        "x",
+        "+",
+        8
+      ],
+      "options": [
+        0,
+        4,
+        3,
+        2
+      ]
+    },
+    "answer": 2,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 2. 14 = 4 + 2 + 8.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-066",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "x + 2 − 2 = 6",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng hai trừ hai bằng sáu.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        2,
+        "-",
+        2,
+        "=",
+        6
+      ],
+      "options": [
+        6,
+        5,
+        7,
+        4
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 6. 6 + 2 − 2 = 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-067",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "2 = 4 + x − 8",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Hai bằng bốn cộng ích xì trừ tám.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        2,
+        "=",
+        4,
+        "+",
+        "x",
+        "-",
+        8
+      ],
+      "options": [
+        8,
+        9,
+        6,
+        7
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 6. 2 = 4 + 6 − 8.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-068",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "3 + 8 − 4 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ba cộng tám trừ bốn bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        3,
+        "+",
+        8,
+        "-",
+        4,
+        "=",
+        "x"
+      ],
+      "options": [
+        10,
+        5,
+        7,
+        9
+      ]
+    },
+    "answer": 7,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Tính hai số đầu trước, rồi tính tiếp với số còn lại."
+    ],
+    "explanation": "Số x là 7. 3 + 8 − 4 = 7.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-069",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "4 + 5 + 5 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Bốn cộng năm cộng năm bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        4,
+        "+",
+        5,
+        "+",
+        5,
+        "=",
+        "x"
+      ],
+      "options": [
+        17,
+        12,
+        14,
+        11
+      ]
+    },
+    "answer": 14,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Tính hai số đầu trước, rồi tính tiếp với số còn lại."
+    ],
+    "explanation": "Số x là 14. 4 + 5 + 5 = 14.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-070",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "9 + x − 6 = 7",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Chín cộng ích xì trừ sáu bằng bảy.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        9,
+        "+",
+        "x",
+        "-",
+        6,
+        "=",
+        7
+      ],
+      "options": [
+        5,
+        7,
+        4,
+        3
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 4. 9 + 4 − 6 = 7.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-071",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "6 − 1 + 1 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Sáu trừ một cộng một bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        6,
+        "-",
+        1,
+        "+",
+        1,
+        "=",
+        "x"
+      ],
+      "options": [
+        9,
+        6,
+        5,
+        8
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Tính hai số đầu trước, rồi tính tiếp với số còn lại."
+    ],
+    "explanation": "Số x là 6. 6 − 1 + 1 = 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-072",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "2 + x + 1 = 7",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Hai cộng ích xì cộng một bằng bảy.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        2,
+        "+",
+        "x",
+        "+",
+        1,
+        "=",
+        7
+      ],
+      "options": [
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 4. 2 + 4 + 1 = 7.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-073",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "5 + x + 5 = 13",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Năm cộng ích xì cộng năm bằng mười ba.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        5,
+        "+",
+        "x",
+        "+",
+        5,
+        "=",
+        13
+      ],
+      "options": [
+        6,
+        0,
+        3,
+        2
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 3. 5 + 3 + 5 = 13.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-074",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "5 − 1 + 2 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Năm trừ một cộng hai bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        5,
+        "-",
+        1,
+        "+",
+        2,
+        "=",
+        "x"
+      ],
+      "options": [
+        7,
+        3,
+        6,
+        9
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Tính hai số đầu trước, rồi tính tiếp với số còn lại."
+    ],
+    "explanation": "Số x là 6. 5 − 1 + 2 = 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-075",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "x = 7 + 8 − 3",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì bằng bảy cộng tám trừ ba.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "=",
+        7,
+        "+",
+        8,
+        "-",
+        3
+      ],
+      "options": [
+        11,
+        13,
+        10,
+        12
+      ]
+    },
+    "answer": 12,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Tính hai số đầu trước, rồi tính tiếp với số còn lại."
+    ],
+    "explanation": "Số x là 12. 12 = 7 + 8 − 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-076",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "7 = 7 + 4 − x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Bảy bằng bảy cộng bốn trừ ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        7,
+        "=",
+        7,
+        "+",
+        4,
+        "-",
+        "x"
+      ],
+      "options": [
+        4,
+        3,
+        7,
+        5
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 4. 7 = 7 + 4 − 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-077",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "x = 8 − 8 + 4",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì bằng tám trừ tám cộng bốn.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "=",
+        8,
+        "-",
+        8,
+        "+",
+        4
+      ],
+      "options": [
+        1,
+        4,
+        3,
+        2
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Tính hai số đầu trước, rồi tính tiếp với số còn lại."
+    ],
+    "explanation": "Số x là 4. 4 = 8 − 8 + 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-078",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "10 = 9 + x − 4",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười bằng chín cộng ích xì trừ bốn.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        10,
+        "=",
+        9,
+        "+",
+        "x",
+        "-",
+        4
+      ],
+      "options": [
+        2,
+        5,
+        6,
+        8
+      ]
+    },
+    "answer": 5,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 5. 10 = 9 + 5 − 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-079",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "3 + x + 4 = 10",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ba cộng ích xì cộng bốn bằng mười.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        3,
+        "+",
+        "x",
+        "+",
+        4,
+        "=",
+        10
+      ],
+      "options": [
+        6,
+        2,
+        0,
+        3
+      ]
+    },
+    "answer": 3,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 3. 3 + 3 + 4 = 10.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-080",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "3 = 4 + 8 − x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ba bằng bốn cộng tám trừ ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        3,
+        "=",
+        4,
+        "+",
+        8,
+        "-",
+        "x"
+      ],
+      "options": [
+        11,
+        10,
+        12,
+        9
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 9. 3 = 4 + 8 − 9.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-081",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "8 − x + 5 = 5",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Tám trừ ích xì cộng năm bằng năm.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        8,
+        "-",
+        "x",
+        "+",
+        5,
+        "=",
+        5
+      ],
+      "options": [
+        9,
+        6,
+        7,
+        8
+      ]
+    },
+    "answer": 8,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 8. 8 − 8 + 5 = 5.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-082",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "x + 1 + 6 = 13",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng một cộng sáu bằng mười ba.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        1,
+        "+",
+        6,
+        "=",
+        13
+      ],
+      "options": [
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 6. 6 + 1 + 6 = 13.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-083",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "x + 9 − 3 = 15",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng chín trừ ba bằng mười lăm.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        9,
+        "-",
+        3,
+        "=",
+        15
+      ],
+      "options": [
+        6,
+        9,
+        7,
+        8
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 9. 9 + 9 − 3 = 15.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-084",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "6 − x + 6 = 11",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Sáu trừ ích xì cộng sáu bằng mười một.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        6,
+        "-",
+        "x",
+        "+",
+        6,
+        "=",
+        11
+      ],
+      "options": [
+        2,
+        3,
+        4,
+        1
+      ]
+    },
+    "answer": 1,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 1. 6 − 1 + 6 = 11.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-085",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "9 = 3 − x + 7",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Chín bằng ba trừ ích xì cộng bảy.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        9,
+        "=",
+        3,
+        "-",
+        "x",
+        "+",
+        7
+      ],
+      "options": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "answer": 1,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 1. 9 = 3 − 1 + 7.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-086",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "7 + x + 3 = 14",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Bảy cộng ích xì cộng ba bằng mười bốn.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        7,
+        "+",
+        "x",
+        "+",
+        3,
+        "=",
+        14
+      ],
+      "options": [
+        3,
+        6,
+        7,
+        4
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 4. 7 + 4 + 3 = 14.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-087",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "8 + x − 5 = 9",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Tám cộng ích xì trừ năm bằng chín.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        8,
+        "+",
+        "x",
+        "-",
+        5,
+        "=",
+        9
+      ],
+      "options": [
+        3,
+        9,
+        6,
+        5
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 6. 8 + 6 − 5 = 9.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-088",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "x + 3 − 6 = 6",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng ba trừ sáu bằng sáu.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        3,
+        "-",
+        6,
+        "=",
+        6
+      ],
+      "options": [
+        10,
+        11,
+        6,
+        9
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 9. 9 + 3 − 6 = 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-089",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "8 − x + 9 = 11",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Tám trừ ích xì cộng chín bằng mười một.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        8,
+        "-",
+        "x",
+        "+",
+        9,
+        "=",
+        11
+      ],
+      "options": [
+        9,
+        8,
+        5,
+        6
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 6. 8 − 6 + 9 = 11.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-090",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "8 − 2 + x = 14",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Tám trừ hai cộng ích xì bằng mười bốn.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        8,
+        "-",
+        2,
+        "+",
+        "x",
+        "=",
+        14
+      ],
+      "options": [
+        10,
+        8,
+        7,
+        5
+      ]
+    },
+    "answer": 8,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 8. 8 − 2 + 8 = 14.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-091",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "3 + 2 − 3 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ba cộng hai trừ ba bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        3,
+        "+",
+        2,
+        "-",
+        3,
+        "=",
+        "x"
+      ],
+      "options": [
+        5,
+        2,
+        3,
+        0
+      ]
+    },
+    "answer": 2,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Tính hai số đầu trước, rồi tính tiếp với số còn lại."
+    ],
+    "explanation": "Số x là 2. 3 + 2 − 3 = 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-092",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "x + 2 − 3 = 8",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì cộng hai trừ ba bằng tám.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        2,
+        "-",
+        3,
+        "=",
+        8
+      ],
+      "options": [
+        10,
+        8,
+        7,
+        9
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 9. 9 + 2 − 3 = 8.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-093",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "3 − 2 + 3 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ba trừ hai cộng ba bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        3,
+        "-",
+        2,
+        "+",
+        3,
+        "=",
+        "x"
+      ],
+      "options": [
+        3,
+        7,
+        4,
+        1
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Tính hai số đầu trước, rồi tính tiếp với số còn lại."
+    ],
+    "explanation": "Số x là 4. 3 − 2 + 3 = 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-094",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "x = 4 + 1 + 4",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì bằng bốn cộng một cộng bốn.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "=",
+        4,
+        "+",
+        1,
+        "+",
+        4
+      ],
+      "options": [
+        9,
+        6,
+        12,
+        7
+      ]
+    },
+    "answer": 9,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Tính hai số đầu trước, rồi tính tiếp với số còn lại."
+    ],
+    "explanation": "Số x là 9. 9 = 4 + 1 + 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-095",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "3 + 7 − x = 2",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ba cộng bảy trừ ích xì bằng hai.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        3,
+        "+",
+        7,
+        "-",
+        "x",
+        "=",
+        2
+      ],
+      "options": [
+        8,
+        9,
+        7,
+        5
+      ]
+    },
+    "answer": 8,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 8. 3 + 7 − 8 = 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-096",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "x = 9 − 6 + 7",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì bằng chín trừ sáu cộng bảy.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "=",
+        9,
+        "-",
+        6,
+        "+",
+        7
+      ],
+      "options": [
+        12,
+        11,
+        8,
+        10
+      ]
+    },
+    "answer": 10,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Tính hai số đầu trước, rồi tính tiếp với số còn lại."
+    ],
+    "explanation": "Số x là 10. 10 = 9 − 6 + 7.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-097",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "5 + x − 8 = 1",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Năm cộng ích xì trừ tám bằng một.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        5,
+        "+",
+        "x",
+        "-",
+        8,
+        "=",
+        1
+      ],
+      "options": [
+        4,
+        2,
+        7,
+        6
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 4. 5 + 4 − 8 = 1.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-098",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "x = 2 + 8 − 6",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Ích xì bằng hai cộng tám trừ sáu.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "=",
+        2,
+        "+",
+        8,
+        "-",
+        6
+      ],
+      "options": [
+        7,
+        2,
+        1,
+        4
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Tính hai số đầu trước, rồi tính tiếp với số còn lại."
+    ],
+    "explanation": "Số x là 4. 4 = 2 + 8 − 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-099",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "19 = 8 + x + 7",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Mười chín bằng tám cộng ích xì cộng bảy.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        19,
+        "=",
+        8,
+        "+",
+        "x",
+        "+",
+        7
+      ],
+      "options": [
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    "answer": 4,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Thử từng số trong các đáp án, xem số nào làm phép tính đúng."
+    ],
+    "explanation": "Số x là 4. 19 = 8 + 4 + 7.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-100",
+    "subject": "math",
+    "type": "EQUATION",
+    "skillId": "math.equation3",
+    "difficulty": 3,
+    "prompt": "1 + 6 − 1 = x",
+    "voicePrompt": "Bé tìm số ích xì còn thiếu nhé! Một cộng sáu trừ một bằng ích xì.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        1,
+        "+",
+        6,
+        "-",
+        1,
+        "=",
+        "x"
+      ],
+      "options": [
+        5,
+        8,
+        4,
+        6
+      ]
+    },
+    "answer": 6,
+    "hints": [
+      "Làm từng phép tính một, từ trái sang phải.",
+      "Tính hai số đầu trước, rồi tính tiếp với số còn lại."
+    ],
+    "explanation": "Số x là 6. 1 + 6 − 1 = 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-101",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "9 = x + y + 4",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Chín bằng ích xì cộng i dài cộng bốn.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        9,
+        "=",
+        "x",
+        "+",
+        "y",
+        "+",
+        4
+      ],
+      "options": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "x": 1,
+      "y": 4
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 9 = 1 + 4 + 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-102",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "6 = 7 + x − y",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Sáu bằng bảy cộng ích xì trừ i dài.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        6,
+        "=",
+        7,
+        "+",
+        "x",
+        "-",
+        "y"
+      ],
+      "options": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    "answer": {
+      "x": 5,
+      "y": 6
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 6 = 7 + 5 − 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-103",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "12 = x + 9 + y",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Mười hai bằng ích xì cộng chín cộng i dài.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        12,
+        "=",
+        "x",
+        "+",
+        9,
+        "+",
+        "y"
+      ],
+      "options": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "x": 2,
+      "y": 1
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 12 = 2 + 9 + 1.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-104",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "7 + x − y = 8",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Bảy cộng ích xì trừ i dài bằng tám.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        7,
+        "+",
+        "x",
+        "-",
+        "y",
+        "=",
+        8
+      ],
+      "options": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "answer": {
+      "x": 6,
+      "y": 5
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 7 + 6 − 5 = 8.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-105",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "5 + x + y = 12",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Năm cộng ích xì cộng i dài bằng mười hai.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        5,
+        "+",
+        "x",
+        "+",
+        "y",
+        "=",
+        12
+      ],
+      "options": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "x": 5,
+      "y": 2
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 5 + 5 + 2 = 12.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-106",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "10 = 6 + x + y",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Mười bằng sáu cộng ích xì cộng i dài.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        10,
+        "=",
+        6,
+        "+",
+        "x",
+        "+",
+        "y"
+      ],
+      "options": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ]
+    },
+    "answer": {
+      "x": 3,
+      "y": 1
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 10 = 6 + 3 + 1.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-107",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "18 = x + 4 + y",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Mười tám bằng ích xì cộng bốn cộng i dài.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        18,
+        "=",
+        "x",
+        "+",
+        4,
+        "+",
+        "y"
+      ],
+      "options": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "x": 8,
+      "y": 6
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 18 = 8 + 4 + 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-108",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "7 + x − y = 4",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Bảy cộng ích xì trừ i dài bằng bốn.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        7,
+        "+",
+        "x",
+        "-",
+        "y",
+        "=",
+        4
+      ],
+      "options": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "x": 3,
+      "y": 6
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 7 + 3 − 6 = 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-109",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "x − 4 + y = 12",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Ích xì trừ bốn cộng i dài bằng mười hai.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "-",
+        4,
+        "+",
+        "y",
+        "=",
+        12
+      ],
+      "options": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        9
+      ]
+    },
+    "answer": {
+      "x": 7,
+      "y": 9
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 7 − 4 + 9 = 12.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-110",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "5 − x + y = 4",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Năm trừ ích xì cộng i dài bằng bốn.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        5,
+        "-",
+        "x",
+        "+",
+        "y",
+        "=",
+        4
+      ],
+      "options": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "answer": {
+      "x": 5,
+      "y": 4
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 5 − 5 + 4 = 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-111",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "x + y + 7 = 18",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Ích xì cộng i dài cộng bảy bằng mười tám.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        "y",
+        "+",
+        7,
+        "=",
+        18
+      ],
+      "options": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ]
+    },
+    "answer": {
+      "x": 7,
+      "y": 4
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 7 + 4 + 7 = 18.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-112",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "x − 5 + y = 5",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Ích xì trừ năm cộng i dài bằng năm.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "-",
+        5,
+        "+",
+        "y",
+        "=",
+        5
+      ],
+      "options": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9
+      ]
+    },
+    "answer": {
+      "x": 5,
+      "y": 5
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 5 − 5 + 5 = 5.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-113",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "3 + x − y = 3",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Ba cộng ích xì trừ i dài bằng ba.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        3,
+        "+",
+        "x",
+        "-",
+        "y",
+        "=",
+        3
+      ],
+      "options": [
+        0,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "x": 2,
+      "y": 2
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 3 + 2 − 2 = 3.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-114",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "x + 9 + y = 19",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Ích xì cộng chín cộng i dài bằng mười chín.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        9,
+        "+",
+        "y",
+        "=",
+        19
+      ],
+      "options": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "x": 2,
+      "y": 8
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 2 + 9 + 8 = 19.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-115",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "x + y − 6 = 5",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Ích xì cộng i dài trừ sáu bằng năm.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        "y",
+        "-",
+        6,
+        "=",
+        5
+      ],
+      "options": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "x": 9,
+      "y": 2
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 9 + 2 − 6 = 5.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-116",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "2 = x + y − 5",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Hai bằng ích xì cộng i dài trừ năm.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        2,
+        "=",
+        "x",
+        "+",
+        "y",
+        "-",
+        5
+      ],
+      "options": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "x": 4,
+      "y": 3
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 2 = 4 + 3 − 5.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-117",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "5 + x + y = 16",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Năm cộng ích xì cộng i dài bằng mười sáu.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        5,
+        "+",
+        "x",
+        "+",
+        "y",
+        "=",
+        16
+      ],
+      "options": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "x": 7,
+      "y": 4
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 5 + 7 + 4 = 16.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-118",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "x − y + 8 = 2",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Ích xì trừ i dài cộng tám bằng hai.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "-",
+        "y",
+        "+",
+        8,
+        "=",
+        2
+      ],
+      "options": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "answer": {
+      "x": 1,
+      "y": 7
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 1 − 7 + 8 = 2.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-119",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "12 = x + 1 + y",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Mười hai bằng ích xì cộng một cộng i dài.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        12,
+        "=",
+        "x",
+        "+",
+        1,
+        "+",
+        "y"
+      ],
+      "options": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ]
+    },
+    "answer": {
+      "x": 7,
+      "y": 4
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 12 = 7 + 1 + 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-120",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "x + y + 7 = 17",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Ích xì cộng i dài cộng bảy bằng mười bảy.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        "y",
+        "+",
+        7,
+        "=",
+        17
+      ],
+      "options": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        9
+      ]
+    },
+    "answer": {
+      "x": 9,
+      "y": 1
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 9 + 1 + 7 = 17.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-121",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "x + y + 4 = 11",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Ích xì cộng i dài cộng bốn bằng mười một.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        "y",
+        "+",
+        4,
+        "=",
+        11
+      ],
+      "options": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "answer": {
+      "x": 6,
+      "y": 1
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 6 + 1 + 4 = 11.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-122",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "x + y + 2 = 17",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Ích xì cộng i dài cộng hai bằng mười bảy.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        "y",
+        "+",
+        2,
+        "=",
+        17
+      ],
+      "options": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "x": 6,
+      "y": 9
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 6 + 9 + 2 = 17.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-123",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "13 = x + y + 1",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Mười ba bằng ích xì cộng i dài cộng một.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        13,
+        "=",
+        "x",
+        "+",
+        "y",
+        "+",
+        1
+      ],
+      "options": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "answer": {
+      "x": 7,
+      "y": 5
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 13 = 7 + 5 + 1.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-124",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "x + y + 6 = 15",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Ích xì cộng i dài cộng sáu bằng mười lăm.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        "y",
+        "+",
+        6,
+        "=",
+        15
+      ],
+      "options": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "x": 7,
+      "y": 2
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 7 + 2 + 6 = 15.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-125",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "x + y + 5 = 17",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Ích xì cộng i dài cộng năm bằng mười bảy.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        "y",
+        "+",
+        5,
+        "=",
+        17
+      ],
+      "options": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ]
+    },
+    "answer": {
+      "x": 4,
+      "y": 8
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 4 + 8 + 5 = 17.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-126",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "4 + x − y = 6",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Bốn cộng ích xì trừ i dài bằng sáu.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        4,
+        "+",
+        "x",
+        "-",
+        "y",
+        "=",
+        6
+      ],
+      "options": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        9
+      ]
+    },
+    "answer": {
+      "x": 3,
+      "y": 1
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 4 + 3 − 1 = 6.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-127",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "x + y + 2 = 14",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Ích xì cộng i dài cộng hai bằng mười bốn.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        "x",
+        "+",
+        "y",
+        "+",
+        2,
+        "=",
+        14
+      ],
+      "options": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ]
+    },
+    "answer": {
+      "x": 7,
+      "y": 5
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 7 + 5 + 2 = 14.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-128",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "4 = 4 + x − y",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Bốn bằng bốn cộng ích xì trừ i dài.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        4,
+        "=",
+        4,
+        "+",
+        "x",
+        "-",
+        "y"
+      ],
+      "options": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9
+      ]
+    },
+    "answer": {
+      "x": 4,
+      "y": 4
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 4 = 4 + 4 − 4.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-129",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "6 + x − y = 8",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Sáu cộng ích xì trừ i dài bằng tám.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        6,
+        "+",
+        "x",
+        "-",
+        "y",
+        "=",
+        8
+      ],
+      "options": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "answer": {
+      "x": 6,
+      "y": 4
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 6 + 6 − 4 = 8.",
+    "rewardCoins": 5
+  },
+  {
+    "id": "mx-130",
+    "subject": "math",
+    "type": "EQUATION_FILL",
+    "skillId": "math.equation2x",
+    "difficulty": 3,
+    "prompt": "8 + x + y = 19",
+    "voicePrompt": "Bé chọn hai số điền vào ô ích xì và ô i dài nhé! Tám cộng ích xì cộng i dài bằng mười chín.",
+    "assetIds": [],
+    "payload": {
+      "tokens": [
+        8,
+        "+",
+        "x",
+        "+",
+        "y",
+        "=",
+        19
+      ],
+      "options": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "x": 3,
+      "y": 8
+    },
+    "hints": [
+      "Làm phép tính với các số đã biết trước.",
+      "Thử từng số trong hàng bên dưới, xem hai số nào làm phép tính đúng."
+    ],
+    "explanation": "Ví dụ 8 + 3 + 8 = 19.",
+    "rewardCoins": 5
+  }
+]

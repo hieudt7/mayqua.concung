@@ -19,6 +19,24 @@ describe('pickRaceQuestions', () => {
       expect(pickRaceQuestions(age).some((q) => ['TRACE_LETTER', 'MATCH_PAIRS', 'BUILD_SYLLABLE'].includes(q.type))).toBe(false);
     }
   });
+  it('gives 5–6 year olds numerals only (no counting, no pictured sums), the new x sums and letter pairs, and never the easiest questions', () => {
+    const seen = new Set<string>();
+    for (let i = 0; i < 20; i++) for (const q of pickRaceQuestions('5-6')) { seen.add(q.type); expect(q.difficulty).toBeGreaterThanOrEqual(2); expect(['COUNT_OBJECTS', 'VISUAL_ARITHMETIC']).not.toContain(q.type); }
+    expect(seen.has('EQUATION')).toBe(true);
+    expect(seen.has('EQUATION_FILL')).toBe(true);
+    // most of the maths questions are the new sums (an average over many races, as each race is random)
+    const races = Array.from({ length: 50 }, () => pickRaceQuestions('5-6').filter((q) => q.subject === 'math'));
+    const share = races.flat().filter((q) => q.type === 'EQUATION' || q.type === 'EQUATION_FILL').length / races.flat().length;
+    expect(share).toBeGreaterThan(0.6);
+  });
+  it('keeps the new x sums out of the younger bands', () => {
+    for (const age of ['3-4', '4-5'] as AgeId[]) for (let i = 0; i < 20; i++) expect(pickRaceQuestions(age).some((q) => q.type === 'EQUATION')).toBe(false);
+  });
+  it('follows the region: lợn or heo in the questions, and never the other', () => {
+    const text = (region: 'north' | 'south') => Array.from({ length: 60 }, () => pickRaceQuestions('4-5', Math.random, undefined, 15, region)).flat().map((q) => q.voicePrompt + q.explanation).join(' ');
+    expect(text('north')).not.toContain('con heo');
+    expect(text('south')).not.toContain('con lợn');
+  });
   it('tops up from the other subject when one runs short', () => {
     const onlyMath = pickRaceQuestions('5-6', Math.random, pickRaceQuestions('5-6', Math.random, undefined, 15).filter((q) => q.subject === 'math'), 5);
     expect(onlyMath).toHaveLength(5);

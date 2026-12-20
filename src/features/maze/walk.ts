@@ -28,7 +28,7 @@ export interface MapDef {
 export const PICTURE = { w: 1672, h: 941 };
 export const ASPECT = PICTURE.h / PICTURE.w;
 
-interface RawMap { w: number; h: number; bits: string; start: number[]; plaque: number; sign?: number[]; houses: { label: number[]; door: number[] }[] }
+export interface RawMap { w: number; h: number; bits: string; start: number[]; plaque: number; sign?: number[]; houses: { label: number[]; door: number[] }[] }
 const pt = (a: number[]): Pt => ({ x: a[0], y: a[1] });
 
 function decode(raw: RawMap): Uint8Array {
@@ -38,13 +38,18 @@ function decode(raw: RawMap): Uint8Array {
   return cells;
 }
 
+/** A map from its raw form (the grid is a bit string): used for the letter maze's pictures here and by the other mazes. */
+export function mapFromRaw(n: number, raw: RawMap): MapDef {
+  return { n, w: raw.w, h: raw.h, cells: decode(raw), start: pt(raw.start), plaque: raw.plaque, sign: raw.sign ? { x: raw.sign[0], y: raw.sign[1], w: raw.sign[2] } : null, houses: raw.houses.map((h) => ({ label: pt(h.label), door: pt(h.door) })) };
+}
+
 const cache = new Map<number, MapDef>();
 export function getMap(n: number): MapDef {
   let m = cache.get(n);
   if (!m) {
     const raw = (data as unknown as Record<string, RawMap>)[String(n)];
     if (!raw) throw new Error(`Unknown maze map ${n}`);
-    m = { n, w: raw.w, h: raw.h, cells: decode(raw), start: pt(raw.start), plaque: raw.plaque, sign: raw.sign ? { x: raw.sign[0], y: raw.sign[1], w: raw.sign[2] } : null, houses: raw.houses.map((h) => ({ label: pt(h.label), door: pt(h.door) })) };
+    m = mapFromRaw(n, raw);
     cache.set(n, m);
   }
   return m;

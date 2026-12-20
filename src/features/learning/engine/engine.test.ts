@@ -11,7 +11,7 @@ import type { Question } from '../types';
 const correctResponse = (q: Question): Response => ({ type: q.type, value: q.type === 'TRACE_LETTER' ? { coverage: 0.9 } : (q.answer as never) }) as Response;
 const wrongResponse = (q: Question): Response => {
   switch (q.type) {
-    case 'COUNT_OBJECTS': case 'VISUAL_ARITHMETIC': return { type: q.type, value: (q.answer as number) + 1 };
+    case 'COUNT_OBJECTS': case 'VISUAL_ARITHMETIC': case 'EQUATION': return { type: q.type, value: (q.answer as number) + 1 };
     case 'SELECT_ANSWER': return { type: q.type, value: 'nope' };
     case 'MATCH_PAIRS': return { type: q.type, value: { x: 'y' } };
     case 'COMPARE_GROUPS': return { type: q.type, value: q.answer === 'left' ? 'right' : 'left' };
@@ -20,11 +20,12 @@ const wrongResponse = (q: Question): Response => {
     case 'TRACE_LETTER': return { type: q.type, value: { coverage: 0.1 } };
     case 'BUILD_SYLLABLE': return { type: q.type, value: { onset: 'zz', rhyme: 'zz' } };
     case 'MISSING_LETTER': return { type: q.type, value: '?' };
+    case 'EQUATION_FILL': return { type: q.type, value: { x: 1000, y: 0 } };
   }
 };
 
 describe('AnswerValidator', () => {
-  it('accepts the stored answer and rejects a wrong one for all 200 questions', () => {
+  it('accepts the stored answer and rejects a wrong one for every question in the bank', () => {
     for (const q of allQuestions) {
       expect(validateAnswer(q, correctResponse(q)), `${q.id} correct`).toBe(true);
       expect(validateAnswer(q, wrongResponse(q)), `${q.id} wrong`).toBe(false);

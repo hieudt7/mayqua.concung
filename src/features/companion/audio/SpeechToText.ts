@@ -19,6 +19,9 @@ interface RecognitionLike {
   onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null;
   onerror: ((e: { error: string }) => void) | null;
   onend: (() => void) | null;
+  onaudiostart: (() => void) | null;
+  onspeechstart: (() => void) | null;
+  onnomatch: (() => void) | null;
   start: () => void;
   stop: () => void;
 }
@@ -31,6 +34,8 @@ const getCtor = (): RecognitionCtor | null => {
 
 export const sttSupported = () => typeof window !== 'undefined' && getCtor() !== null;
 
+const LISTEN_LIMIT_MS = 10_000;
+
 export function startListening(cb: SttCallbacks): SttSession | null {
   const Ctor = getCtor();
   if (!Ctor) {
@@ -42,9 +47,35 @@ export function startListening(cb: SttCallbacks): SttSession | null {
   rec.lang = 'vi-VN';
   rec.interimResults = false;
   rec.maxAlternatives = 1;
-  rec.onresult = (e) => cb.onResult(e.results[0]?.[0]?.transcript?.trim() ?? '');
-  rec.onerror = (e) => cb.onError(e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'denied' : e.error === 'no-speech' ? 'no-speech' : 'failed');
-  rec.onend = () => cb.onEnd();
+  // Some browsers (iPad Safari/Chrome without Dictation, a page on a self-signed certificate) start listening and then never
+  // report anything: give up after a while so the child is not left staring at "listening".
+  let settled = false;
+  const log = (what: string) => console.debug('[stt]', what);
+  const giveUp = setTimeout(() => {
+    if (settled) return;
+    log('timeout: no result');
+    settled = true;
+    cb.onError('no-speech');
+    try { rec.stop(); } catch { /* already stopped */ }
+  }, LISTEN_LIMIT_MS);
+  rec.onaudiostart = () => log('audio started');
+  rec.onspeechstart = () => log('speech started');
+  rec.onnomatch = () => log('no match');
+  rec.onresult = (e) => {
+    settled = true;
+    clearTimeout(giveUp);
+    cb.onResult(e.results[0]?.[0]?.transcript?.trim() ?? '');
+  };
+  rec.onerror = (e) => {
+    log('error ' + e.error);
+    settled = true;
+    clearTimeout(giveUp);
+    cb.onError(e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'denied' : e.error === 'no-speech' ? 'no-speech' : 'failed');
+  };
+  rec.onend = () => {
+    clearTimeout(giveUp);
+    cb.onEnd();
+  };
   try {
     rec.start();
   } catch {

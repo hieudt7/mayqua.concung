@@ -10,7 +10,7 @@ describe('coach', () => {
     }
   });
   it('has a how-to for every question type', () => {
-    expect(Object.keys(QUESTION_HOW)).toHaveLength(10);
+    expect(Object.keys(QUESTION_HOW)).toHaveLength(12);
   });
   it('fills in the name', () => {
     expect(encouragement('Mai', () => 0)).toContain('Mai');

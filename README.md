@@ -7,10 +7,11 @@ Web/PWA cho bé 4–6 tuổi: học số/chữ tiếng Việt, kiếm xu, trang 
 npm install
 npm run dev       # http://localhost:5173
 npm test          # 101 test
-npm run tts       # giọng Việt cục bộ (VieNeu-TTS) tại 127.0.0.1:8808; chạy song song với npm run dev
+npm run tts:vps   # giọng Việt từ VieNeu-TTS trên VPS (SSH tunnel → 127.0.0.1:8808); cần TTS_SSH + TTS_API_KEY trong .env.local
+npm run tts       # hoặc: VieNeu-TTS chạy ngay trên máy tại 127.0.0.1:8808; chạy song song với npm run dev
 npm run build
 npm run assets    # tạo lại public/assets + src/data/asset-manifest.json từ docs/ (CraftPix)
-npm run questions # tạo lại src/data/math_100.json, vietnamese_100.json (xác định, seed cố định)
+npm run questions # tạo lại src/data/math_100.json, vietnamese_100.json, math_extra.json, vietnamese_extra.json (xác định, seed cố định)
 ```
 
 ## Trạng thái so với plan (xem báo cáo trong chat)
@@ -27,6 +28,13 @@ Cần xác nhận: giấy phép CraftPix (đã chỉnh sửa SVG: bỏ caption t
 - Phần động (chữ, hình, số, thẻ) đặt đúng tọa độ thiết kế: `src/features/minigames/games/*`, sân khấu: `kit/KitStage.tsx`.
 - Khác thiết kế (bắt buộc): chữ tiêu đề/hướng dẫn tiếng Việt viết lại bằng Baloo 2 (font kit không có dấu tiếng Việt); mascot là mascot bé đã chọn đặt đúng vị trí mascot trong thiết kế; bàn phím chỉ có A–Z như kit nên từ ghép không dấu; thẻ lật 8 thẻ (ô giữa trống); điện thoại dọc hiện lời nhắc xoay ngang.
 - Thưởng: 3 xu nếu không sai, 2 xu nếu có sai, trần 20 xu/ngày cho mini game, chống trả thưởng lặp theo mã màn.
+
+## Câu hỏi nâng cao cho bé 5–6 tuổi và tên theo vùng miền
+
+- `math_extra.json`: 130 câu **phép tính bằng chữ số** (không đếm hình), số đến 19: `1 + x = 10`, `x + 5 = 9`, `5 − x = 1`, `10 = 1 + x`, `1 + 2 + 3 = x`, `6 + x − 5 = 9`… (loại `EQUATION`, bé chạm số trong hàng đáp án; x ở đầu, giữa hoặc là kết quả; tính từ trái sang phải, không ra số âm hay quá 19). 30 câu hai ẩn (loại `EQUATION_FILL`), ví dụ `1 + x + y = 5`: hiện một dãy số, bé chạm hoặc kéo số vào ô x và ô y; cặp số nào làm phép tính đúng đều được chấp nhận.
+- `vietnamese_extra.json`: 30 câu **chữ ghép** (ch, kh, th, nh, tr, ng, gi, ph): nhìn hình chọn chữ ghép, nghe chọn chữ ghép, ghép tiếng. Mini game "Ghép từ" / "Chữ còn thiếu" có thêm từ bắt đầu bằng chữ ghép (chó, khỉ, thỏ, nhà, chanh…). Chữ ghép `ch` và `tr` không bao giờ đứng cạnh nhau trong các lựa chọn (miền Nam đọc giống nhau).
+- Thỏ con vượt chướng ngại vật: nhóm 5–6 tuổi chỉ lấy câu độ khó 2–3, không còn câu đếm hình hay cộng trừ bằng hình; các nhóm nhỏ hơn không gặp câu `EQUATION`.
+- **Vùng miền** (Phụ huynh → Cách gọi tên đồ vật, mặc định Miền Bắc): `lợn`/`heo`, `quả`/`trái`, `ô`/`dù`, `mũ`/`nón`, `bút`/`viết`, `vở`/`tập`… Chữ cái đầu đổi theo từ (Miền Bắc "lợn" → L, Miền Nam "heo" → H). Bảng tên ở `learning/content/objectNames.ts` (ngân hàng câu hỏi) và `minigames/content/words.ts` (mini game); cần người bản ngữ duyệt.
 
 ## Nhà của bé (Dollhouse)
 

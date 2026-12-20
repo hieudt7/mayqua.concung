@@ -10,6 +10,8 @@ import { FindDifferentGame } from '../games/FindDifferentGame';
 import { TraceLetterGame } from '../games/TraceLetterGame';
 import { BuildSyllableGame } from '../games/BuildSyllableGame';
 import { MissingLetterGame } from '../games/MissingLetterGame';
+import { EquationGame } from '../games/EquationGame';
+import { EquationFillGame } from '../games/EquationFillGame';
 
 interface Props {
   question: Question;
@@ -17,7 +19,7 @@ interface Props {
   onSubmit: (r: Response) => void;
 }
 
-/** One component per game type (10), not per question. Selection is by `question.type`. */
+/** One component per game type (12), not per question. Selection is by `question.type`. */
 export function QuestionRenderer({ question: q, locked, onSubmit }: Props) {
   const common = { locked, onSubmit: onSubmit as never };
   switch (q.type) {
@@ -31,5 +33,7 @@ export function QuestionRenderer({ question: q, locked, onSubmit }: Props) {
     case 'TRACE_LETTER': return <TraceLetterGame q={q} {...common} />;
     case 'BUILD_SYLLABLE': return <BuildSyllableGame q={q} {...common} />;
     case 'MISSING_LETTER': return <MissingLetterGame q={q} {...common} />;
+    case 'EQUATION': return <EquationGame q={q} {...common} />;
+    case 'EQUATION_FILL': return <EquationFillGame q={q} {...common} />;
   }
 }

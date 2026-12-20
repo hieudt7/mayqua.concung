@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { ChildProfile, ParentSettings } from '@/shared/types';
+import type { ChildProfile, ParentSettings, Region } from '@/shared/types';
 import { MASCOT_IDS, type MascotId } from '@/shared/lib/assets';
 
 interface ProfileState {
@@ -53,3 +53,5 @@ export const useProfileStore = create<ProfileState>()(
 );
 
 export const selectActiveChild = (s: ProfileState): ChildProfile | null => s.children.find((c) => c.id === s.activeChildId) ?? null;
+
+export const selectRegion = (s: ProfileState): Region => s.settings.region ?? 'north';
