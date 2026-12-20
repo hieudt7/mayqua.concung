@@ -20,6 +20,7 @@ export const GAMES: GameDef[] = [
   { id: 'bunny-race', title: 'Thỏ con vượt chướng ngại vật', blurb: 'Thỏ chạy thi, bé trả lời câu hỏi để nhảy qua chướng ngại vật', route: '/games/bunny-race', emoji: '🐰', tint: 'var(--sun)' },
   { id: 'maze', title: 'Mê cung chữ cái', blurb: 'Kéo chữ cái theo đường đi trong khu vườn để về đúng nhà', route: '/games/maze', emoji: '🏡', tint: 'var(--mint)' },
   { id: 'mascot-maze', title: 'Mê cung bánh bao', blurb: 'Kéo bạn Bánh Bao qua mê cung trên đảo mây để về nhà, nhặt thật nhiều sao', route: '/games/mascot-maze', emoji: '🥟', tint: 'var(--lilac)' },
+  { id: 'xep-meo', title: 'Xếp mèo', blurb: 'Kéo các bé mèo vào nằm kín tấm thảm, mỗi bé một chỗ ngủ', route: '/games/xep-meo', emoji: '🐱', tint: 'var(--pink)' },
   { id: 'statue', title: 'Tô tượng', blurb: 'Pha màu, chấm cọ và tô tượng thạch cao 3D', route: '/creative/statue', emoji: '🗿', tint: 'var(--mint)' },
 ];
 
